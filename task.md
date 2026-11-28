@@ -742,3 +742,46 @@ Repository: https://github.com/Dani-Devlop/edit-master-skill
       ingest + yt-dlp bot-block since 26.04) -> match%% NOT fabricated
 - [x] 33.12 LIVE delivery (caption "Test Edit Skill") + push (credential
       helper, token never in URL/log) + badge audit + cleanup + final report
+
+## Phase 34 — BOOT + v26c FIX-LAYER AUDIT + RE-RENDER STANDBY (source missing)
+### (new sandbox same day as Ph33; the WELCOME clip did NOT arrive with this session)
+- [x] 34.01 BOOT: repo cloned @d656b95 (Ph33 head); env verified: ffmpeg 7.1.5,
+      python3.12 venv, PIL 11.3.0 (pin held), numpy/cv2/librosa/pytesseract/
+      moviepy; rembg 2.0.69 + onnxruntime 1.32.0 installed this session with
+      the Pillow pin honored + isnet-general-use model pre-warmed (171MB
+      cache); blender MISSING — honest note, not required (proven pipeline =
+      pil/numpy/persp3d/ffmpeg)
+- [x] 34.02 SOURCE: workspace upload scan + 5x10s poll -> NO WELCOME clip
+      (upload dir empty; no mp4/mov/webm/m4v/avi >100k anywhere writable; the
+      Ph33 copy lived in the prior sandbox /tmp, purged with it). ONE Telegram
+      re-upload ask sent LIVE (msg 828, private owner chat; NO scheduler). NO
+      Mixkit/typography substitute (banned without explicit permission)
+- [x] 34.03 STEP-4 v26c AUDIT — verification NOT re-patch (re-patching
+      already-verified code = drift risk): G1 present (p33_gfixes space_gap +
+      audit_caption/audit_slam render-time asserts; renderer FULL_TEXT
+      join-vs-source line 152); G2 present (banned-string OCR sweep in gates;
+      caption text only in TG send scripts, never drawn); G3/G4 present
+      (renderer imports p33_gfixes line 44; PENDING_PERSON_BOXES drained per
+      frame lines 73-76; eval_ui_vs_person; sticker-vs-head always a
+      violation); G5 present (MARK_TARGETS registry line 93 + eval_marks);
+      G6 present (3x3 endcard coverage census, p33_gfixes); F1 present (gates
+      B8 lines 520-588: targeted scribble/lemon/heart/endcard windows +
+      strict invert = mono negative + volt band only, else FAIL); F2 present
+      (v22kit.paste_person lines 145-155: contact shadow rendered on a
+      transparent patch + canvas.alpha_composite); F3 present (gates B9 lines
+      594-654: tesseract psm7 whitelist, sim>=0.8; slam natural advance +
+      track per 32.05). HEAD d656b95 commit message documents the same layer
+      verified on the delivered v26b master (29 PASS / LF6 honest FAIL 7.2)
+      -> no new patch, no gate drift
+- [~] 34.04 v26c RENDER: HONESTLY BLOCKED on 34.02 (no source clip). Engine
+      note for next run: the renderer is env-driven (EMS_WORK/EMS_MV +
+      assets/ + plan JSON), NOT --input/--output/--ph* CLI flags; turnkey
+      path on re-supply: save upload -> regen assets (isnet cutouts from the
+      LIVE MV; fonts in-repo assets/fonts) -> scripts/render_t1_v25.py ->
+      gates -> TG LIVE delivery
+- [~] 34.05 GATES + BLIND CRITIC + LOUDNORM + LIVE delivery: queued on 34.04
+      (nothing to measure this session — no fabricated results)
+- [x] 34.06 PUSH + HYGIENE: task.md + CONTEXT.md Ph34 state; secret-scan of
+      the staged diff clean; push via credential helper (token never in URL
+      or repo); badge audit Verified-or-none (unsigned fallback); TEMP
+      /tmp/ems-work/p34 deleted after output; final report -> Telegram LIVE

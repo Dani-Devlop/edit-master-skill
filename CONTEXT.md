@@ -82,6 +82,21 @@ admin:gpg_key scope -> intentional unsigned fallback. Only Dani-Devlop, only mai
   texture. Ph25 frozen gate ledger + binary B1-B6 + WC1-WC4 provided code +
   10s showcase-first + stop-loss (commit 348423f).
 
+## CURRENT STATE AT PH34 (2026-11-28, new sandbox)
+- Boot: repo @d656b95 (Ph33 head). Env verified: ffmpeg 7.1.5, python3.12,
+  PIL 11.3.0 (pin held), numpy/cv2/librosa/pytesseract/moviepy; rembg 2.0.69 +
+  onnxruntime 1.32.0 + isnet-general-use model cached (171MB). Blender absent
+  (not needed by the proven pil/numpy/persp3d/ffmpeg pipeline).
+- STEP-4 v26c audit: G1-G6 + F1-F3 fix layer VERIFIED PRESENT at HEAD (code
+  sites logged in task.md 34.03) — no re-patch, no gate drift.
+- WELCOME clip MISSING this session (prior sandbox /tmp purged; upload empty
+  after 5x10s poll). ONE re-upload ask sent (TG msg 828, LIVE, no scheduler).
+  v26c re-render + gates + LIVE delivery fire the moment the clip lands:
+  save upload -> regen assets (cutouts from the LIVE MV via isnet; fonts
+  in-repo) -> scripts/render_t1_v25.py (env-driven EMS_WORK/EMS_MV, NOT
+  --input/--output flags) -> gates -> LIVE delivery. NO substitution, NO
+  fabricated results.
+
 ## CURRENT STATE AT PH32-R2 (2026-11-28)
 - F1-F3 v26 residuals FIXED in code+gates (palette census targets + invert rule;
   alpha_composite shadow discipline x4; hook natural advance + B9 OCR gate).

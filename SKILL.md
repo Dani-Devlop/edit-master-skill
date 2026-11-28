@@ -1256,3 +1256,25 @@ scripts/p19_preset_mv_welcome.json.
   sandbox paths purged). Full: scripts/render_t1_v25.py; 10s showcase:
   scripts/render_t1_v25_showcase.py; gates: scripts/gates_t1_v25.py
   (stage-aware, FINAL-file decoded measurements).
+
+## Phase 33 baseline (2026-11-28) — G1-G6 BUGFIX LAYER + v26b WELCOME MV (honest critic 7.2)
+- G-LAYER (render-time census + decoded verification, p33_gfixes.py): G1 word-join
+  (karaoke gap = font space width; slam natural advance + fit_w; joined==source
+  asserted every frame); G2 caption-leak (OCR sweep, banned strings never in
+  pixels; end card content-only); G3 face-targeting (person boxes from cutout
+  alpha + MV matte; marks never in head boxes); G4 collision (glyph/ui vs
+  head|torso = violation; sticker vs head = violation; caption voice excluded);
+  G5 semantic marks (each scribble/arrow/underline registered with its narrative
+  target); G6 end-card void (3x3 coverage census, no dead region, no test labels).
+- LETTERBOX RULE: owner uploads may carry baked-in bars — measure the content
+  window once (max-lum sweep) and crop at the DECODER so footage AND WC2 matte
+  share geometry (occlusion stays pixel-registered; full-bleed scenes stay full).
+- CAMERA-WINDOW RULE: cam_apply pans +4px/s monotonically — late-scene lockups
+  must center on the crop window (cx = W/2 + dx/2), not canvas center.
+- GATE CALIBRATION (bars frozen): B9 OCR close kernel 3x3 (9x9 fuses tight
+  letters); B8 invert window = the scene that actually carries the bite; frame
+  count from PLAN (CAP_PROP_FRAME_COUNT reads 0 after sequential EOF scans);
+  reader prefers the decoded frames dir with PIL imread fallback.
+- HONEST VERDICTS: v26b master blind critic x3 median 7.2 (NO-PASS vs 8.5);
+  LF6 replica-live vs raw source x3 median 7.2 (FAIL-honest; IG refs unreachable
+  since 26.04 — match% never fabricated). 29/30 ledger IDs PASS.

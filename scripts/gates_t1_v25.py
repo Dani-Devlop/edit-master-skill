@@ -441,8 +441,37 @@ res["IG10_camera_moves"] = {"distinct_moves": len(MOVE_TAGS), "detail": MOVE_TAG
 # seeks; measurement integrity unchanged - same decoded frames, sequential scan) ----
 def _read_frames_at(cap_path, indices, w=270, h=480):
     """decode frames at the given indices from the FINAL file (seek, else
-    sequential scan fallback). Returns {idx: bgr}."""
+    sequential scan fallback). Returns {idx: bgr}.
+    Ph33: prefer the decoded FRAMES dir (t_%05d.jpg extracted from the SAME
+    FINAL file - identical pixels, robust on cv2 builds with broken seeks)."""
+    indices = [max(0, int(i)) for i in indices]
     out = {}
+    if FRAMES and os.path.isdir(FRAMES):
+        ok_all = True
+        if os.environ.get("P33_DEBUG"):
+            miss = [i for i in sorted(set(indices))
+                    if not os.path.exists(os.path.join(FRAMES, f"t_{i:05d}.jpg"))]
+            print(f"READER-DIR {FRAMES} n={len(set(indices))} missing={miss[:6]}", flush=True)
+        for idx in sorted(set(indices)):
+            pf = os.path.join(FRAMES, f"t_{idx:05d}.jpg")
+            im = cv2.imread(pf) if os.path.exists(pf) else None
+            if im is None and os.path.exists(pf):
+                # Ph33: cv2 imread can fail on early calls in some builds —
+                # PIL fallback keeps the decoded-frames path measurement-solid
+                from PIL import Image as _PILImage
+                im = cv2.cvtColor(np.asarray(_PILImage.open(pf).convert("RGB")),
+                                  cv2.COLOR_RGB2BGR)
+            if im is None:
+                ok_all = False
+                break
+            out[idx] = im
+        if ok_all and out:
+            if os.environ.get("P33_DEBUG"):
+                print(f"READER: frames-dir hit {len(out)} idx", flush=True)
+            return out
+        if os.environ.get("P33_DEBUG"):
+            print(f"READER: frames-dir MISS (ok_all={ok_all}, got {len(out)})", flush=True)
+        out = {}
     cap2 = cv2.VideoCapture(cap_path)
     if not cap2.isOpened():
         return out
@@ -494,7 +523,10 @@ res["B7_no_internal_labels"] = {
 _b8 = {"frames": 0, "chroma_px": 0, "offpalette_px": 0, "hue_bins": {},
        "targeted_windows": {}, "invert_frames": 0, "invert_violations": 0}
 if cap is not None:
-    _n8 = int(cap.get(cv2.CAP_PROP_FRAME_COUNT))
+    # Ph33: CAP_PROP_FRAME_COUNT can report 0 after the sequential LF1 scan
+    # read to EOF (observed on this cv2 build) — use the PLAN truth instead
+    _n8 = max(int(cap.get(cv2.CAP_PROP_FRAME_COUNT)),
+              int(round(float(P.get("fps", FPS)) * float(P.get("dur", DUR)))))
     _idx8 = [int(k * (_n8 - 2) / 24.0) for k in range(25)]
     _tgt8 = []
     for _wn, (_t0, _t1) in {
@@ -505,8 +537,13 @@ if cap is not None:
     }.items():
         _tgt8.append((_wn, _t0, _t1))
         _idx8 += [int(_t0 * FPS), int((_t0 + _t1) / 2 * FPS), int(_t1 * FPS)]
-    _inv8 = [ST.get("callout2", 22.0) + d / FPS for d in (0, 1, 2, 3)]
-    _idx8 = sorted(set(min(i, _n8 - 2) for i in _idx8))
+    # Ph33 FIX: the compose invert bite runs at CALLOUT_T (t in [-0.02, +0.20])
+    # — the old key pointed at callout2 (never validated against a real render)
+    # so a NORMAL volt frame was classified invert and its volt counted off-palette
+    _it0 = ST.get("callout", 20.4)
+    _inv8 = [_it0 + d / FPS for d in range(-1, 7)]
+    _idx8 += [int((_it0 - 0.01) * FPS), int((_it0 + 0.10) * FPS), int((_it0 + 0.19) * FPS)]
+    _idx8 = sorted(set(min(max(i, 0), _n8 - 2) for i in _idx8))
     _got8 = _read_frames_at(FINAL, _idx8)
     _winof = {}
     for _f8 in _idx8:
@@ -591,12 +628,13 @@ try:
     _word9 = str((P.get("hook_fit") or {}).get("word") or "WELCOME")
     if cap is not None and "hook" in ST:
         _hk9 = ST["hook"]
-        _got9o = _read_frames_at(FINAL, [int((_hk9 + d) * FPS) for d in (0.60, 1.20, 1.80)])
+        _got9o = _read_frames_at(FINAL, [int((_hk9 + d) * FPS) for d in
+                                         tuple(np.arange(0.50, 1.51, 0.10))])
         for _fro in _got9o.values():
             _hh9 = cv2.cvtColor(_fro, cv2.COLOR_BGR2HSV)
             _vm = ((_hh9[..., 0] >= 24) & (_hh9[..., 0] <= 48) &
                    (_hh9[..., 1] > 90) & (_hh9[..., 2] > 60)).astype(np.uint8) * 255
-            _vm = cv2.morphologyEx(_vm, cv2.MORPH_CLOSE, np.ones((9, 9), np.uint8))
+            _vm = cv2.morphologyEx(_vm, cv2.MORPH_CLOSE, np.ones((3, 3), np.uint8))
             # component filter: keep letter-sized blobs (kills confetti specks)
             _nlab, _lab, _st, _ce = cv2.connectedComponentsWithStats(_vm, 8)
             _keep = np.zeros_like(_vm)

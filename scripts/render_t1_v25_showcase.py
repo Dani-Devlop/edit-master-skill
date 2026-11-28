@@ -31,6 +31,10 @@ import renderlib as R
 from renderlib import VOLT, INK, listicle_bars, volt_pill
 import ig24kit as IG
 IG.bind_renderlib(R)
+try:
+    import p33_gfixes as _P33      # Phase 33 G-layer
+except Exception:
+    _P33 = None
 import v22kit as K
 from v22kit import (W, H, FPS, canvas, cam_apply, sticker_hourglass, sticker_coin,
                     sticker_appicons, bracket_corners, scene_label, ghost_word,
@@ -164,13 +168,14 @@ def draw_hook(t, src_start, scene_t0, rate=1.0, slam_word="WELCOME", slam_t0=Non
         # type band offset UP to H*0.385 so performer occlusion hides <=1 letter
         # descender edge and the full word OCR-reads (B9 OCR gate).
         size_big = 210
-        while R.montserrat(size_big, 900).getlength("WELCOME") > int(W * 0.66) and size_big > 70:
-            size_big -= 8
         IG.slam_text(img, (W / 2, int(H * 0.385)), "WELCOME",
                      lambda s: R.montserrat(s, 900), t,
                      slam_t0 if slam_t0 is not None else s0,
-                     per_letter=0.045, size=size_big, base=True, track=-2)
-        tw = R.montserrat(size_big, 900).getlength("WELCOME")
+                     per_letter=0.045, size=size_big, base=True, track=-2,
+                     fit_w=int(W * 0.66))   # Ph33 G1: fit == drawn metric
+        _ls = getattr(IG, "LAST_SLAM", None) or {}
+        tw = _ls.get("drawn_w", 0) or R.montserrat(size_big, 900).getlength("WELCOME")
+        size_big = _ls.get("size", size_big)   # Ph33: honest post-fit metrics
         SHOW_HOOK_FIT.update({"word": "WELCOME", "type_width_px": int(tw),
                               "ratio_plan": round(float(tw) / W, 3), "bar_max": 0.92,
                               "note": "pre-camera plan width; B9 measures decoded frames"})
@@ -184,13 +189,11 @@ def draw_hook(t, src_start, scene_t0, rate=1.0, slam_word="WELCOME", slam_t0=Non
         # DIES slam: same decoded-fit discipline as WELCOME (0.66W pre-camera
         # vs 1.30x measured camera envelope; B9 measures decoded frames)
         size_big = 240
-        while R.montserrat(size_big, 900).getlength("DIES") > int(W * 0.66) and size_big > 70:
-            size_big -= 8
         IG.slam_text(img, (W / 2, int(H * 0.42)), "DIES",
                      lambda s: R.montserrat(s, 900), t,
                      slam_t0 if slam_t0 is not None else t,
                      per_letter=0.05, size=size_big, base=True, track=-2,
-                     stroke=(10, 10, 12, 235))
+                     stroke=(10, 10, 12, 235), fit_w=int(W * 0.66))
         f2 = R.playfair(92, 900)
         bb = d.textbbox((0, 0), "at the end", font=f2)
         d.text(((W - bb[2] + bb[0]) / 2, int(H * 0.52)), "at the end",
@@ -212,6 +215,10 @@ def draw_hook(t, src_start, scene_t0, rate=1.0, slam_word="WELCOME", slam_t0=Non
     # ---- WC2 performer alpha ON TOP of type (occlusion: head covers type) ----
     if perf is not None:
         img.alpha_composite(perf)
+        if _P33 is not None:
+            _bx = _P33.matte_person_box(perf)      # Ph33 G3/G4: performer head proxy
+            if _bx:
+                _P33.push_person_box("hook:performer", _bx)
     if hourglass:
         sticker_hourglass(d, W - 170, int(H * 0.655), 150, t)
     if appicons:

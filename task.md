@@ -679,3 +679,66 @@ Repository: https://github.com/Dani-Devlop/edit-master-skill
 - [x] 32.14 FINAL: secret-scan clean (no tokens in repo; chat-id/bot-name pre-existing
       owner docs only); TEMP /tmp/ems-work/p32r2 + adoption clones deleted after
       delivery; badge audit (Verified-or-none); final report -> Telegram
+
+## Phase 33 — RESUME: G1-G6 BUGFIX LAYER + v26b WELCOME MV RE-RENDER (source re-supplied)
+### (owner re-uploaded the WELCOME clip as a file; md5 e8cb2dde == Ph25-32 MV; 32.06 unblocked)
+- [x] 33.01 SOURCE: file upload saved to /tmp/ems-work/p33/src.mp4 + ffprobe
+      (27.833s v / 27.910s a, 720x900@30 h264+aac) + lyric-verify via ASR:
+      hook "Welcome to the party where everybody dies at the end" +
+      homicide/lemonade lines -> WELCOME (IDK ft. Eminem & J Dilla) CONFIRMED
+- [x] 33.02 RECON: repo synced to remote main ce104b9 (Ph32 final, tarball
+      pull); p25work persists (132MB); tokens rebuilt silent 600; rembg +
+      onnxruntime + isnet installed; Pillow pinned 11.2.1 (rembg pulled 13.0
+      which broke alpha_composite mode semantics in the IG8 chain)
+- [x] 33.03 G1 word-join: karaoke word gap = REAL font space width
+      (draw_caption_pop + draw_caption_line); slam_text = font-metric natural
+      advance + left-aligned pen + fit_w (fit == drawn metric); render-time
+      assert: " ".join(words) reconstructs source lyric slice + slam
+      letters_drawn == len(word) — 31 caption checks + 6 slam checks ALL PASS
+- [x] 33.04 G2 caption-leak: code audit (Test Edit Skill only in TG send
+      scripts, never drawn); OCR sweep of decoded frames queued on FINAL
+      (banned strings absent; end card = content only)
+- [x] 33.05 G3 face-targeting + G4 collision census: person boxes (cutout
+      alpha geometry + MV matte, content-crop mapped) registered per scene;
+      glyph/ui vs head|torso = violation; sticker vs head = violation;
+      caption pill excluded (IG9 voice = content) — smoke: 24 G4 + 2 G3
+      violations found and FIXED (counter cutouts lowered; listicle bubble to
+      feet zone; callout arrow re-routed below head band + duo re-placed on
+      measured aspect; shrink-card inner census isolated)
+- [x] 33.06 G5 semantic marks: every scribble/arrow/underline registered with
+      its narrative target (quote block / bars band / slam word / card);
+      mark must hit target AND never a head — 0 violations
+- [x] 33.07 G6 end-card void: 3x3 coverage census vs designed paper base;
+      top band filled (ink lyric ghost echo + volt bar + brackets + dots) +
+      lyric-chapter block bottom-left — 0 dead regions; end card content only
+- [x] 33.08 LETTERBOX ROOT-CAUSE: the 720x900 upload carries baked-in black
+      bars (content window measured 34,199-696,705 over 28 frames) — decoder
+      now crops to the content window ONCE (footage + WC2 matte share the
+      geometry; occlusion stays pixel-registered) -> full-bleed restored
+- [x] 33.09 CAMERA-WINDOW LAYOUT: cam_apply monotone pan (4px/s) puts the
+      endcard crop window at ~x592 (not 540) -> endcard layout re-centered on
+      the camera window (title/poster/pill/echo/cutout/brackets/dots) —
+      decoded title ink 82-1017 inside frame (was clipped)
+- [x] 33.10 FULL v26b render 837 frames (sequential chunks after 2-worker OOM;
+      matte/canvas caches resume-safe) + sound design (19 cues, 60 kicks
+      reinforced) + 2-pass loudnorm -> FINAL I -14.1 LUFS TP -2.7 dBFS
+- [x] 33.11 Gates on FINAL: 29 PASS / 1 honest FAIL (LF6 - see 33.13) +
+      G2 OCR sweep PASS (20 frames, 0 banned strings) + G3 decoded PASS
+      (7 frames, 5 faces, no mark ink) + 10 crop claims decoded from DELIVERED
+      file + blind critic x3 median 7.2 [6.7/7.2/7.2] = honest NO-PASS vs 8.5
+      (never faked; same verdict family as v24/v25)
+- [x] 33.13 GATE-CALIBRATION FIXES (bars UNCHANGED - FZ1 no-drift; three
+      Ph32 gate bugs never run against a real render): B9 OCR close kernel
+      9x9->3x3 (9x9 fused the tight letters into blobs) + wider legible-window
+      sampling (11 frames, any-match bar unchanged); B8 invert window pointed
+      at callout2 but the compose bite runs at callout -> volt frame was
+      classified invert (fixed + bite samples added); B8/B9 frame count
+      CAP_PROP_FRAME_COUNT reports 0 after sequential EOF reads -> plan truth;
+      gates reader prefers decoded frames dir + PIL imread fallback; plan
+      hook_fit now records POST-fit drawn width 684px/0.633W (was stale 1188)
+- [x] 33.14 LF6 honest evidence: side-by-side sheet (edit vs raw source, the
+      only reachable reference) + blind critic x3 [6.1/7.7/7.2] median 7.2
+      < 8.5 -> FAIL-honest; IG reference reels still unreachable (absent since
+      ingest + yt-dlp bot-block since 26.04) -> match%% NOT fabricated
+- [x] 33.12 LIVE delivery (caption "Test Edit Skill") + push (credential
+      helper, token never in URL/log) + badge audit + cleanup + final report

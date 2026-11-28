@@ -82,21 +82,34 @@ def kick_pulse(t, kicks, amp=0.03, decay=7.0):
 # ---------------- IG4: kinetic slams ----------------
 def slam_text(img, center, word, font_fn, t, t0, per_letter=0.05, size=150,
               color=VOLT + (245,), stroke=(240, 240, 238, 235), chroma=True, base=False,
-              track=0):
+              track=0, fit_w=None):
     """per-letter stagger slam: each letter enters 30-60ms late with squash/stretch
     1.08/0.94 on impact + chromatic split 2-3px + outline+fill double layer.
     base=True: ALWAYS draw the full word (composed frame-0 / loop-freeze safety);
     impact FX (squash/chroma) applies per-letter during its 0.22s window."""
     d = ImageDraw.Draw(img, "RGBA")
     dt = max(0.0, t - t0)
-    total_w = 0
-    widths, f = [], font_fn(size)
-    for ch in word:
-        bb = d.textbbox((0, 0), ch, font=f)
-        wch = bb[2] - bb[0]
-        widths.append(wch); total_w += wch
+    # Ph33 G1: font-metric natural advance (glyph ADVANCE widths, kerning-safe)
+    # + left-aligned draw. The old bbox-ink advance + centered draw produced
+    # uneven gaps inside the word ("W ELCOM E"). fit_w auto-shrinks the size
+    # until the DRAWN width matches the fit metric (same math, no drift).
+    def _adv(sz):
+        ff = font_fn(sz)
+        return ff, [ff.getlength(ch) for ch in word]
+    while True:
+        f, widths = _adv(size)
+        total_w = sum(widths) + track * max(0, len(word) - 1)
+        if fit_w is None or total_w <= fit_w or size <= 40:
+            break
+        size -= 8
     x = center[0] - total_w / 2
     cy = center[1]
+    try:
+        global LAST_SLAM
+        LAST_SLAM = {"word": word, "size": int(size), "drawn_w": int(total_w),
+                     "fit_w": fit_w}
+    except Exception:
+        pass
     letters_drawn = 0
     for i, ch in enumerate(word):
         lt = dt - i * per_letter          # letter-local time
@@ -131,7 +144,7 @@ def slam_text(img, center, word, font_fn, t, t0, per_letter=0.05, size=150,
             f2 = font_fn(sz)
             bb2 = d.textbbox((0, 0), ch, font=f2)
             wch, hch = bb2[2] - bb2[0], bb2[3] - bb2[1]
-        ox, oy = int(lx - wch / 2), int(cy - hch / 2)
+        ox, oy = int(lx), int(cy - hch / 2)   # Ph33: left-aligned at the advance pen
         if off:
             # Ph26 S2/B8 palette lock: chroma split stays (IG4 feature) but the
             # split colors are volt/white — red+blue variants were off-palette
@@ -142,6 +155,12 @@ def slam_text(img, center, word, font_fn, t, t0, per_letter=0.05, size=150,
         d.text((ox, oy), ch, font=f2, fill=color, stroke_width=max(2, size // 60),
                stroke_fill=stroke)
         x += widths[i] + track
+    try:
+        _p = _p33()
+        if _p is not None and base:
+            _p.audit_slam(word, letters_drawn)   # G1: no dropped letters
+    except Exception:
+        pass
     return letters_drawn
 
 # ---------------- IG2: pseudo-UI ----------------
@@ -324,7 +343,13 @@ def dust_scratch(img, t, seed=None, p_dust=0.55, scratch=False):
     if scratch or rng.random() < 0.10:
         x = rng.uniform(0, img.width)
         d.line([(x, 0), (x + rng.uniform(-6, 6), img.height)], fill=(240, 240, 238, 42), width=1)
+    # Ph33: mode-safe composite (callers pass both RGBA canvases and RGB frames)
+    _was = img.mode
+    if _was != "RGBA":
+        img = img.convert("RGBA")
     img.alpha_composite(_dpatch)
+    if _was != "RGBA":
+        img = img.convert("RGB")
     return img
 
 def light_leak(img, p, edge="right"):
@@ -521,6 +546,16 @@ def m5_world_insert(img, frame, quad, shadow=True):
     return "persp3d-m5"
 
 
+LAST_SLAM = None
+
+def _p33():
+    """Phase 33 G-layer (optional import — standalone tools work without it)."""
+    try:
+        import p33_gfixes
+        return p33_gfixes
+    except Exception:
+        return None
+
 def draw_caption_pop(img, words, t, center_y, size=64):
     """IG9 native caption voice (single voice, karaoke pill) with active-word
     pop-bounce (scale 1.0->1.12 decay 0.16s) + rotate jitter ±0.8 deg at handover.
@@ -533,7 +568,8 @@ def draw_caption_pop(img, words, t, center_y, size=64):
     for wd in words:
         bb = d.textbbox((0, 0), wd["text"], font=f_up)
         widths.append(bb[2] - bb[0])
-    gap = 16
+    _p = _p33()
+    gap = _p.space_gap(f_up) if _p is not None else 16   # G1 word-join: real space width
     total = sum(widths) + gap * (len(words) - 1)
     line_start = words[0]["start"]; line_end = words[-1]["end"]
     span = max(0.001, line_end - line_start)

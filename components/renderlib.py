@@ -425,7 +425,11 @@ def draw_caption_line(base, words, t, center_y):
         for wd in words:
             bb = d.textbbox((0, 0), wd["text"], font=f_up)
             widths.append(bb[2] - bb[0])
-        gap = 16
+        try:
+            import p33_gfixes as _p33
+            gap = _p33.space_gap(f_up)              # G1 word-join: real space width
+        except Exception:
+            gap = 16
         total = sum(widths) + gap * (len(words) - 1)
         if total <= 800 or size <= 40:
             break

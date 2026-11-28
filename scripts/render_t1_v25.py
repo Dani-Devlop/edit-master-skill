@@ -41,6 +41,7 @@ IG.bind_renderlib(R)
 import v22kit as K
 import wc25kit as WC
 WC.bind_renderlib(K)
+import p33_gfixes as P33          # Phase 33 G1-G6 bugfix layer
 from v22kit import (W, H, FPS, load_persons, paste_person, canvas, cam_apply,
                     sticker_hourglass, sticker_coin, sticker_lemon, sticker_confetti,
                     sticker_caution, sticker_arrow, sticker_starburst, sticker_appicons,
@@ -68,15 +69,29 @@ def occ_census(scene, boxes):
         FRAME_OCC.append((f"{scene}:{nm}", bx, kd))
     return []
 def occ_frame_eval():
-    """evaluate one frame's registry (call after compose returns)."""
+    """evaluate one frame's registry (call after compose returns).
+    Ph33: also drains pending person boxes and runs G3/G4/G5 censuses."""
+    if P33.PENDING_PERSON_BOXES:
+        FRAME_OCC.extend(P33.PENDING_PERSON_BOXES)
+        P33.PENDING_PERSON_BOXES.clear()
     if FRAME_OCC:
+        boxes = [(nm, tuple(bx), kd) for nm, bx, kd in FRAME_OCC]
         WC.occ_reset()
-        for nm, bx, kd in FRAME_OCC:
+        for nm, bx, kd in boxes:
             WC.occ_add(nm, bx, kind=kd)
         v = WC.occ_violations()
         COLL["checked"] += 1
         for x in v:
             COLL["violations"].append(x)
+        for x in P33.eval_ui_vs_person(boxes):
+            P33.G4_VIOLATIONS.append(x)
+        g3, g5 = P33.eval_marks(boxes)
+        for x in g3:
+            P33.G3_VIOLATIONS.append(x)
+        for x in g5:
+            P33.G5_VIOLATIONS.append(x)
+    P33.MARKS_ALL.extend(P33.MARK_TARGETS)   # Ph33: persistent mark evidence
+    P33.MARK_TARGETS.clear()
     FRAME_OCC.clear()
     return COLL["violations"]
 
@@ -133,6 +148,26 @@ for (s, e, txt) in SEGS:
         wd_dur = dur * (len(wd) + 1) / wsum
         LYRIC_WORDS.append({"text": wd, "start": round(acc, 2), "end": round(acc + wd_dur, 2)})
         acc += wd_dur
+
+P33.FULL_TEXT = " ".join(txt for (_s, _e, txt) in SEGS)   # G1 join-vs-source source text
+
+# ---------------- Ph33: footage person boxes (matte-based, cached) -----------
+_FOOT_PERSON = {}
+def footage_person_box(key, src_t, mapfn):
+    """person bbox in CANVAS coords from the MV matte at src_t; mapfn maps
+    720x900 src coords -> canvas coords for the scene's footage placement."""
+    if key in _FOOT_PERSON:
+        return _FOOT_PERSON[key]
+    m = WC.matte_frame(src_t)
+    b = P33.matte_person_box(m) if m is not None else None
+    if b is None:
+        _FOOT_PERSON[key] = None
+        return None
+    x0, y0, x1, y1 = b
+    (ax0, ay0), (ax1, ay1) = mapfn(x0, y0), mapfn(x1, y1)
+    box = (min(ax0, ax1), min(ay0, ay1), max(ax0, ax1), max(ay0, ay1))
+    _FOOT_PERSON[key] = box
+    return box
 
 def words_window(t, back=3.0):
     return [w for w in LYRIC_WORDS if w["start"] <= t < w["end"] + back][-3:]
@@ -209,15 +244,25 @@ def canvas_cached(kind, ghost=None):
     return _CANVAS[key].copy()
 
 # ---------------- F2 shrink-card transitions (ui_tap / zoomthrough) ---------------
+def _census_isolate(fn, *a, **kw):
+    """Ph33: census boxes/pending persons registered INSIDE a shrink-card's
+    inner draw_scene calls belong to the card layers, not the transition
+    frame -> discard them (prevents cross-layer false G4 pairs)."""
+    n_occ, n_pen = len(FRAME_OCC), len(P33.PENDING_PERSON_BOXES)
+    out = fn(*a, **kw)
+    del FRAME_OCC[n_occ:]
+    del P33.PENDING_PERSON_BOXES[n_pen:]
+    return out
+
 def shrink_card(prev_idx, next_idx, p, t_abs, tap_fx=False, wobble=True):
     base = Image.new("RGBA", (W, H), (0, 0, 0, 255))
-    nxt, _, _, _ = draw_scene(next_idx, t_abs)
+    nxt, _, _, _ = _census_isolate(draw_scene, next_idx, t_abs)
     nxt = nxt.convert("RGBA")
     ns = 0.80 + 0.20 * p
     nw, nh = int(W * ns), int(H * ns)
     n2 = nxt.resize((nw, nh), Image.BILINEAR)
     base.alpha_composite(n2, ((W - nw) // 2, (H - nh) // 2))
-    prv, _, _, _ = draw_scene(prev_idx, SCENES[prev_idx][0])
+    prv, _, _, _ = _census_isolate(draw_scene, prev_idx, SCENES[prev_idx][0])
     prv = prv.convert("RGBA")
     ps = 0.82 - 0.40 * p
     rot = -8.0 * p + (IG.rot_jitter(t_abs, 3, 1.4) if wobble else 0.0)
@@ -250,9 +295,11 @@ def draw_scene(idx, t):
     pulse = IG.kick_pulse(t, KICKS, 0.03)  # IG1 kick-synced scale pulse
 
     if kind == "hook":  # WC2 full-bleed LIVE occlusion + IG4 slam (v25)
+        # Ph33 IG3: src_start offset so src_t(t=0) == src_t(t=HOOK_T) -> the
+        # loop freeze and frame 0 use the SAME live source frame (corr >= 0.9)
         img, eng, tag, cam_log = v25_hook(
-            t, src_start=0.30, scene_t0=s0, rate=0.95, slam_word="WELCOME",
-            slam_t0=s0, confetti=True, appicons=False)
+            t, src_start=0.30 + 0.07 * 0.95, scene_t0=s0, rate=0.95,
+            slam_word="WELCOME", slam_t0=s0, confetti=True, appicons=False)
         return img, "pil-wc2", "WC2 full-bleed occlusion + IG4 slam", cam_log
 
     elif kind == "ui_tap":  # IG2 cursor tap triggers next scene + IG8 light-leak
@@ -282,7 +329,12 @@ def draw_scene(idx, t):
         sc = R.spring_scale(max(0.0, t - s0 - 0.12), 0.32)
         if sc > 0.5:
             sticker_hourglass(d, W - 190, int(H * 0.30), 150, t)
-            paste_person(img, (170, int(H * 0.62)), 420 * min(1.0, sc), "church", rot=-2, alpha=0.92)
+            # Ph33 G4 (full-run census): lowered 0.62H->0.645H so the head clears
+            # the quote_dies glyph bottom (y989) by ~39px at full entrance scale
+            paste_person(img, (170, int(H * 0.645)), 420 * min(1.0, sc), "church", rot=-2, alpha=0.92)
+            _pb = P33.person_box_from_cutout(K.PERSONS, "church", 170, int(H * 0.645),
+                                             420 * min(1.0, sc))
+            P33.push_person_box("ghost:person_church", _pb)   # Ph33 G4
         d.rectangle([0, int(H * 0.845), W, int(H * 0.845) + 6], fill=VOLT + (200,))
         scene_label(img, (86, int(H * 0.80)), "ghost / quote lockup")
         _q1 = d.textbbox((0, 0), "everybody", font=f_g)
@@ -311,9 +363,15 @@ def draw_scene(idx, t):
         bb2 = d.textbbox((0, 0), "dies at the end", font=f_g)
         d.text(((W - bb2[2] + bb2[0]) / 2, H * 0.30), "dies at the end", font=f_g, fill=VOLT + (240,))
         paste_person(img, (W - 240, int(H * 0.60)), 460, "duo", rot=2)
+        P33.push_person_box("ghost2:person_duo",
+                            P33.person_box_from_cutout(K.PERSONS, "duo", W - 240,
+                                                       int(H * 0.60), 460))  # Ph33 G4
         IG.sticker_scribble if False else None
         # Ph26 S4: scribble moved below the quote band (was overlapping glyphs)
         K.sticker_scribble(d, 250, int(H * 0.435), 200, seed=5)
+        # Ph33 G5: scribble annotates the quote block (band + under-band zone)
+        P33.register_mark("ghost2", "scribble", (150, int(H * 0.435), 350, int(H * 0.435) + 160),
+                          "quote_dies2", ((W - 900) / 2, int(H * 0.30), (W + 900) / 2, int(H * 0.435) + 170))
         d.rectangle([0, int(H * 0.845), W, int(H * 0.845) + 6], fill=VOLT + (200,))
         scene_label(img, (86, int(H * 0.80)), "jump cut / punch-in (IG10)")
         occ_census("ghost2", [
@@ -348,7 +406,16 @@ def draw_scene(idx, t):
         scene_label(img, (796, 440), "scene index")
         sticker_coin(d, 880, int(H * 0.88), 74)
         sticker_coin(d, 1000, int(H * 0.93), 54)
-        IG.comment_bubble(img, int(W * 0.05), int(H * 0.70), "beat on homicide scene",
+        # Ph33 G4: footage subject box (matte of the static listicle frame) + UI census
+        _fp = footage_person_box("listicle", 7.0, lambda x, y: (x * 760 / 662, y * H / 506))
+        P33.push_person_box("listicle:person_subject", _fp)
+        # Ph33 G4 (content-crop geometry): bubble at bottom-left over the feet
+        # zone (torso band ends ~y1571; bubble 1582-1644; head band 190-639 clear)
+        _btxt = "beat on homicide scene"
+        _bw = d.textbbox((0, 0), _btxt, font=R.mono(30, bold=True))[2] + 46
+        _cbx = (int(W * 0.05), int(H * 0.84) - 31, int(W * 0.05) + _bw, int(H * 0.84) + 31)
+        occ_census("listicle", [("comment_bubble", _cbx, "ui")])
+        IG.comment_bubble(img, int(W * 0.05), int(H * 0.84), _btxt,
                           t, IG.snap(s0 + 0.30, ONSETS, 0.30)[0], who="comment", kw="homicide")  # IG2 (onset-quantized)
         img, z, dx, dy = cam_apply(img, t, s0, punch=0.06, drift=16)
         cam_log = (z * pulse, dx, dy)
@@ -374,6 +441,12 @@ def draw_scene(idx, t):
         d.text(((W - _bb[2] + _bb[0]) / 2, int(H * 0.115)), "homicide",
                font=f_kw, fill=(250, 246, 242, 245))
         K.highlight_mark(d, 796, int(H * 0.30), 250, 12)
+        # Ph33 G5: underline accent targets the listicle bars band (its narrative object)
+        P33.register_mark("listicle2", "highlight_mark", (796, int(H * 0.30), 1046, int(H * 0.30) + 12),
+                          "listicle_bars", (796, 560, W - 20, 560 + 4 * 130 + 20))
+        P33.push_person_box("listicle2:person_subject",
+                            footage_person_box("listicle2", 9.5,
+                                               lambda x, y: (x * 760 / 662, y * H / 506)))  # Ph33 G4
         items = [("01", "party"), ("02", "everybody"), ("03", "homicide"), ("04", "paid")]
         R.listicle_bars(img, 800, 560, items, R.montserrat(44, 900), active_idx=2, bar_w=110, gap=130)
         scene_label(img, (796, 440), "zoom punch / lyric stress (IG10)")
@@ -402,8 +475,16 @@ def draw_scene(idx, t):
         val = int(ent_c * 8137)
         WC.odometer(d, (W / 2, int(H * 0.38)), val, t, size=84, digits=5)
         IG.m3_counter_ring(img, (W / 2, int(H * 0.53)), val, t, s0, r=230)  # M3 persp3d
-        WC.paste_person_v25(img, (W / 2 + 320, int(H * 0.735)), 320, "stair", rot=2, seed=2)
-        WC.paste_person_v25(img, (W / 2 - 320, int(H * 0.745)), 290, "rock22", rot=-2, seed=3)
+        occ_census("counter", [("m3_ring", (W / 2 - 230, int(H * 0.53) - 230, W / 2 + 230, int(H * 0.53) + 230), "ui")])  # Ph33 G4
+        # Ph33 G4: cutouts lowered so heads clear the "2 MCs" pill bottom (y 1361)
+        WC.paste_person_v25(img, (W / 2 + 320, int(H * 0.800)), 320, "stair", rot=2, seed=2)
+        WC.paste_person_v25(img, (W / 2 - 320, int(H * 0.805)), 290, "rock22", rot=-2, seed=3)
+        P33.push_person_box("counter:person_stair",
+                            P33.person_box_from_cutout(K.PERSONS, "stair", W / 2 + 320,
+                                                       int(H * 0.800), 320, parallax=1.02))
+        P33.push_person_box("counter:person_rock22",
+                            P33.person_box_from_cutout(K.PERSONS, "rock22", W / 2 - 320,
+                                                       int(H * 0.805), 290, parallax=1.02))  # Ph33 G4
         R.volt_pill(img, (W / 2, H * 0.69), "2 MCs / 1 take / 0 fear", R.montserrat(40, 900), rot=-2)
         cc = WC.wc1_card(graded_mv(20.6 + (t - s0) * 1.0), 320, 360, rot=2.0, border="ink")
         cc = WC.wc1_card_shadow(cc)
@@ -452,6 +533,9 @@ def draw_scene(idx, t):
         if sc > 0.25:
             WC.paste_person_v25(img, (W / 2 - 10, int(H * 0.575)), 900, "man", rot=-1,
                                 alpha=0.96, shadow_boost=1.7, seed=11)
+            P33.push_person_box("paint:person_man",
+                                P33.person_box_from_cutout(K.PERSONS, "man", W / 2 - 10,
+                                                           int(H * 0.575), 900, parallax=1.02))  # Ph33 G4
         pc = WC.wc1_card(graded_mv(2.6 + (t - s0) * 1.1), 320, 360, rot=-2.6, border="polaroid")
         pc = WC.wc1_card_shadow(pc)
         ps_ = WC.spring_stagger(0, t, s0 + 0.15)
@@ -477,6 +561,9 @@ def draw_scene(idx, t):
         # Ph26 S5/S6: HERO cutout behind the M2 polaroids (footage-led light scene)
         WC.paste_person_v25(img, (W / 2 + 250, int(H * 0.585)), 880, "duo", rot=1,
                             alpha=0.96, shadow_boost=1.7, seed=12)
+        P33.push_person_box("paint2:person_duo",
+                            P33.person_box_from_cutout(K.PERSONS, "duo", W / 2 + 250,
+                                                       int(H * 0.585), 880, parallax=1.02))  # Ph33 G4
         IG.m2_polaroids_parallax(img, frames, t, s0, base_c=(W / 2, int(H * 0.42)))  # M2
         scene_label(img, (86, int(H * 0.90)), "floating polaroids / M2 persp3d")
         img, z, dx, dy = cam_apply(img, t, s0, punch=0.07, drift=18)
@@ -502,10 +589,18 @@ def draw_scene(idx, t):
             # Ph26 S5/S6: HERO cutout on the light paper (painting = accent only)
             WC.paste_person_v25(img, (W / 2 - 280, int(H * 0.585)), 880, "church", rot=-2,
                                 alpha=0.96, shadow_boost=1.7, seed=13)
+            P33.push_person_box("cascade:person_church",
+                                P33.person_box_from_cutout(K.PERSONS, "church", W / 2 - 280,
+                                                           int(H * 0.585), 880, parallax=1.02))  # Ph33 G4
         d.line([W / 2 - 170, int(H * 0.50), W / 2 + 190, int(H * 0.56)], fill=VOLT + (220,), width=3)
         d.line([W / 2 + 190, int(H * 0.56), W / 2 - 40, int(H * 0.68)], fill=VOLT + (220,), width=3)
         R.volt_pill(img, (W / 2 + 310, H * 0.70), "raw cuts", R.montserrat(40, 900), rot=6)
-        sticker_arrow(d, 140, int(H * 0.22), 320, int(H * 0.16))
+        # Ph33 G5: arrow RE-TARGETED to card c1 (was dangling top-left, pointed at nothing)
+        _ax0, _ay0, _ax1, _ay1 = 120, int(H * 0.245), int(W / 2 - 170 - 120), int(H * 0.36) - 110
+        sticker_arrow(d, _ax0, _ay0, _ax1, _ay1)
+        P33.register_mark("cascade", "arrow", (_ax0 - 30, _ay0 - 30, _ax1 + 30, _ay1 + 30),
+                          "wc1_card_c1", (int(W / 2 - 170 - 120), int(H * 0.36) - 120,
+                                          int(W / 2 - 170 + 120), int(H * 0.36) + 120))
         scene_label(img, (86, int(H * 0.90)), "cascade / M5 world insert")
         img, z, dx, dy = cam_apply(img, t, s0, punch=0.05, drift=18)
         cam_log = (z * pulse, dx, dy)
@@ -520,13 +615,20 @@ def draw_scene(idx, t):
         R.polaroid(img, PAINTING.resize((pw - 24, ph - 24)), (W / 2 - 80, H * 0.38), pw - 24, rot=-2)
         WC.paste_person_v25(img, (W / 2 - 290, int(H * 0.585)), 880, "man", rot=1,
                             alpha=0.96, shadow_boost=1.7, seed=14)  # Ph26 S5 HERO + S6
+        P33.push_person_box("isol:person_man",
+                            P33.person_box_from_cutout(K.PERSONS, "man", W / 2 - 290,
+                                                       int(H * 0.585), 880, parallax=1.02))  # Ph33 G4
         R.pixel_dots(img, 8, (W - 330, int(H * 0.16), W - 80, int(H * 0.24)),
                      seed=int(t * 5) + 4, size=8)  # Ph26 S5 density
         sticker_coin(d, W / 2 + 250, int(H * 0.62), 110)
         sticker_coin(d, W / 2 - 240, int(H * 0.66), 74)
         f_t = R.playfair(96, 900)
         _tbb = d.textbbox((0, 0), "volt only", font=f_t)
-        d.text((max(12, 90 - _tbb[0]), int(H * 0.78)), "volt only", font=f_t, fill=(24, 24, 26, 245))  # C.5b no left glyph cut
+        # Ph33 G4: headline right-aligned onto paper (left half sat on the black
+        # jacket = zero contrast; right side is clear paper, no person overlap)
+        _tx = W - (_tbb[2] - _tbb[0]) - 60
+        d.text((_tx, int(H * 0.78)), "volt only", font=f_t, fill=(24, 24, 26, 245))
+        occ_census("isol", [("volt_only_headline", (_tx, int(H * 0.78), _tx + _tbb[2] - _tbb[0], int(H * 0.78) + _tbb[3] - _tbb[1]), "glyph")])
         scene_label(img, (86, int(H * 0.90)), "selective color / volt only (IG6)")
         comp = img.convert("RGB")
         res, chroma_out, chroma_in = IG.selective_color(comp, keep=(58, 100))
@@ -615,15 +717,27 @@ def draw_scene(idx, t):
                             radius=4, fill=VOLT + (235,))
         # Ph31 B10: arrow relocated from 0.80H band (caption pill overlap, 41 frames)
         # to the free left column (below caution tape, above homicide slam)
-        sticker_arrow(d, 100, int(H * 0.32), 240, int(H * 0.50))
-        paste_person(img, (W / 2 + 300, int(H * 0.74)), 330, "duo", rot=-2, alpha=0.94)  # C.6 cutout presence
+        # Ph33 G5: arrow extended to REACH the homicide slam glyph (target = the word)
+        # Ph33 G5: arrow RE-ROUTED below the footage head band (y>=776), still targets the slam
+        sticker_arrow(d, 90, int(H * 0.42), 290, int(H * 0.565) + 30)
+        P33.register_mark("callout", "arrow", (60, int(H * 0.42) - 30, 330, int(H * 0.565) + 60),
+                          "slam_homicide", ((W / 2 - 240, int(H * 0.60) - 90, W / 2 + 240, int(H * 0.60) + 90)))
+        # Ph33 G4 (measured duo aspect 0.864): h=300 @ (W/2+400, 0.76H) puts the
+        # head clear of volt_bar (y<=1300) and its box left edge (x>=810) clear of bar x1=780
+        paste_person(img, (W / 2 + 400, int(H * 0.76)), 300, "duo", rot=-2, alpha=0.94)  # C.6 + Ph33
+        P33.push_person_box("callout:person_duo",
+                            P33.person_box_from_cutout(K.PERSONS, "duo", W / 2 + 400,
+                                                       int(H * 0.76), 300))  # Ph33 G4
+        P33.push_person_box("callout:person_footage",
+                            footage_person_box("callout", 22.0,
+                                               lambda x, y: (x * 1080 / 662, y * 1350 / 506)))  # content-crop geometry
         scene_label(img, (86, int(H * 0.90)), "keyword callout / freeze+slam (IG10)")
         _hb = d.textbbox((0, 0), "homicide", font=R.playfair(150, 900))
         occ_census("callout", [
             ("caution_tape", (110, int(H * 0.185), 970, int(H * 0.30)), "sticker"),
             ("slam_homicide", ((W - (_hb[2] - _hb[0])) / 2, int(H * 0.60) - (_hb[3] - _hb[1]) / 2 - 6, (W + (_hb[2] - _hb[0])) / 2, int(H * 0.60) + (_hb[3] - _hb[1]) / 2 + 6), "glyph"),
             ("volt_bar", (W / 2 - 240, int(H * 0.665), W / 2 + 240, int(H * 0.677)), "glyph"),
-            ("arrow", (80, int(H * 0.31), 300, int(H * 0.52)), "sticker"),
+            ("arrow", (60, int(H * 0.42) - 30, 330, int(H * 0.565) + 60), "sticker"),  # Ph33 rerouted
         ])
         # freeze+slam: source frozen, scale spikes at entry
         fz = 1.0 if t < s0 + 0.30 else 1.0 + 0.10 * math.sin(min(1.0, (t - s0 - 0.30) / 0.25) * math.pi)
@@ -639,7 +753,15 @@ def draw_scene(idx, t):
         f_kw = R.playfair(150, 900)
         bb = d.textbbox((0, 0), "homicide", font=f_kw)
         d.text(((W - bb[2] + bb[0]) / 2, H * 0.60), "homicide", font=f_kw, fill=(250, 246, 242, 245))
+        P33.push_person_box("callout2:person_footage",
+                            footage_person_box("callout2", 22.0,
+                                               lambda x, y: (x * 1080 / 662, y * 1350 / 506)))  # content-crop geometry
         IG.m4_callout_orbit(img, (W / 2, int(H * 0.63)), "scene 03", t, s0, rx=300, ry=90)  # M4
+        # Ph33 G5: M4 orbit labels the homicide keyword band (its narrative object)
+        _hb2 = d.textbbox((0, 0), "homicide", font=f_kw)
+        _kx0, _kx1 = (W - (_hb2[2] - _hb2[0])) / 2, (W + (_hb2[2] - _hb2[0])) / 2
+        P33.register_mark("callout2", "m4_orbit", (W / 2 - 90, int(H * 0.63) - 60, W / 2 + 90, int(H * 0.63) + 60),
+                          "keyword_homicide", (_kx0, int(H * 0.60) - 90, _kx1, int(H * 0.60) + 90))
         scene_label(img, (86, int(H * 0.90)), "callout orbit / M4 persp3d")
         img, z, dx, dy = cam_apply(img, t, s0, punch=0.06, drift=16)
         cam_log = (z * pulse, dx, dy)
@@ -661,6 +783,9 @@ def draw_scene(idx, t):
             sc = R.spring_scale(max(0.0, t - s0 - 0.06), 0.30)
             if sc > 0.2:
                 paste_person(img, (W / 2 + 310, H * 0.66), int(380 * sc), "stair", rot=2)
+                P33.push_person_box("m1:person_stair",
+                                    P33.person_box_from_cutout(K.PERSONS, "stair", W / 2 + 310,
+                                                               int(H * 0.66), int(380 * sc)))  # Ph33 G4
         mc = WC.wc1_card(graded_mv(6.2 + (t - s0) * 1.0), 320, 360, rot=2.4, border="polaroid")
         mc = WC.wc1_card_shadow(mc)
         ms_ = WC.spring_stagger(0, t, s0 + 0.25)
@@ -677,12 +802,17 @@ def draw_scene(idx, t):
     elif kind == "endcard":  # LB10 loop echo + tissue
         img = canvas_cached("paper", ghost=None)  # C.6 critic fix: closing void -> designed paper canvas
         d = ImageDraw.Draw(img, "RGBA")
+        # Ph33: cam_apply pans +4px/s monotonically -> at 25.6-27.6s the crop
+        # window centers at ~x592 (not 540) with width <=951. All endcard
+        # elements center on _ecx so NOTHING clips in decoded frames (G6).
+        _ecx = int(W / 2 + 52)
         f_g = R.playfair(170, 900)
         bb = d.textbbox((0, 0), "WELCOME", font=f_g)
         while bb[2] - bb[0] > 880 and f_g.size > 60:
             f_g = R.playfair(f_g.size - 10, 900)
             bb = d.textbbox((0, 0), "WELCOME", font=f_g)
-        ox, oy = (W - bb[2] + bb[0]) / 2, H * 0.30
+        ox, oy = (_ecx - (bb[2] - bb[0]) / 2 + bb[0] / 2 - bb[0] / 2) - (bb[0]), H * 0.30
+        ox = _ecx - (bb[2] - bb[0]) / 2   # Ph33: ink-centered on the camera window
         # F2 (Ph32): translucent drop-shadow via alpha_composite patch — the old
         # direct draw overwrite-alpha caused the end-card white ghost smear
         _tw, _th = bb[2] - bb[0], bb[3] - bb[1]
@@ -693,16 +823,46 @@ def draw_scene(idx, t):
         img.alpha_composite(_sh, (int(ox - _shpad), int(oy - _shpad)))
         d.text((ox, oy), "WELCOME", font=f_g, fill=(16, 17, 20, 245))
         d.text((ox + 6, oy + bb[3] - bb[1] + 40), "to the party", font=R.playfair(84, 900), fill=(150, 165, 30, 235))
+        _sw = d.textbbox((0, 0), "to the party", font=R.playfair(84, 900))[2]
         sc = R.spring_scale(max(0.0, t - s0 - 0.10), 0.32)
         if sc > 0.3:
-            R.volt_pill(img, (W / 2, H * 0.545), "IDK x EMINEM x J DILLA", R.montserrat(44, 900), rot=0)
+            R.volt_pill(img, (_ecx, H * 0.545), "IDK x EMINEM x J DILLA", R.montserrat(44, 900), rot=0)
             echo = graded_mv(1.0 + (t - s0) * 0.8).resize((420, 525))
             ew = Image.new("RGBA", (444, 549), (0, 0, 0, 0))
             ew.alpha_composite(echo.convert("RGBA"), (12, 12))
             ImageDraw.Draw(ew).rectangle([0, 0, 443, 548], outline=VOLT + (200,), width=3)
-            img.alpha_composite(ew, (int(W / 2 - 222), int(H * 0.60)))
-            paste_person(img, (W / 2 + 330, int(H * 0.68)), 360 * min(1.0, sc), "stair", rot=2)  # C.6 cutout presence
-        R.pixel_dots(img, 9, (100, int(H * 0.88), W - 100, int(H * 0.95)), seed=int(t * 6) + 3, size=10)
+            img.alpha_composite(ew, (_ecx - 222, int(H * 0.60)))
+            paste_person(img, (_ecx + 280, int(H * 0.68)), 360 * min(1.0, sc), "stair", rot=2)  # C.6 + Ph33 cam-center
+            P33.push_person_box("endcard:person_stair",
+                                P33.person_box_from_cutout(K.PERSONS, "stair", _ecx + 280,
+                                                           int(H * 0.68), 360 * min(1.0, sc)))  # Ph33 G4
+        # Ph33 G6: fill the dead top band with designed content (lyric ghost echo
+        # + ink corner brackets + dot row) — end card carries NO test labels
+        _gf = R.playfair(96, 900)
+        while d.textbbox((0, 0), "dies at the end", font=_gf)[2] > 880 and _gf.size > 50:
+            _gf = R.playfair(_gf.size - 8, 900)
+        _gbb = d.textbbox((0, 0), "dies at the end", font=_gf)
+        _gw2, _gh2 = _gbb[2] - _gbb[0], _gbb[3] - _gbb[1]
+        _gp2 = Image.new("RGBA", (_gw2 + 16, _gh2 + 16), (0, 0, 0, 0))
+        ImageDraw.Draw(_gp2).text((8 - _gbb[0], 8 - _gbb[1]), "dies at the end",
+                                  font=_gf, fill=(16, 17, 20, 92))  # ink echo: real L-shift vs paper
+        img.alpha_composite(_gp2, (_ecx - _gw2 // 2 - 8, int(H * 0.085) - 8))
+        d.rounded_rectangle([_ecx - 180, int(H * 0.185), _ecx + 180, int(H * 0.185) + 8],
+                            radius=4, fill=VOLT + (235,))      # volt underline bar (solid, on-palette)
+        bracket_corners(d, (_ecx - 440, int(H * 0.045), _ecx + 440, int(H * 0.045) + 300), color=INK, L=44, w=6)
+        occ_census("endcard", [("top_brackets", (_ecx - 440, int(H * 0.045), _ecx + 440, int(H * 0.045) + 300), "sticker")])
+        R.pixel_dots(img, 6, (_ecx - 440, int(H * 0.045), _ecx + 440, int(H * 0.115)), seed=int(t * 5) + 9, size=9)
+        # Ph33 G6: lyric-chapter block fills the bottom-left quadrant (designed
+        # content, on-palette; sits inside the camera window at endcard times)
+        _fm2 = R.mono(26, bold=True)
+        d.text((_ecx - 440, int(H * 0.855)), "01  welcome to the party", font=_fm2, fill=(24, 24, 26, 235))
+        d.text((_ecx - 440, int(H * 0.895)), "02  dies at the end", font=_fm2, fill=(24, 24, 26, 235))
+        d.rounded_rectangle([_ecx - 440, int(H * 0.842), _ecx - 290, int(H * 0.842) + 6],
+                            radius=3, fill=VOLT + (235,))
+        occ_census("endcard", [("chapter_block", (_ecx - 440, int(H * 0.842), _ecx - 160, int(H * 0.895) + 40), "glyph")])
+        R.pixel_dots(img, 9, (_ecx - 460, int(H * 0.88), _ecx + 460, int(H * 0.95)), seed=int(t * 6) + 3, size=10)
+        if t > s0 + 0.60:
+            P33.audit_endcard(t, img, canvas_cached("paper", ghost=None))   # Ph33 G6 coverage census
         img, z, dx, dy = cam_apply(img, t, s0, punch=0.03)
         return img, "pil", "LB10 loop echo window (IG3)", (z, dx, dy)
 
@@ -742,6 +902,7 @@ def compose(fi):
         img = img.convert("RGB")
         words0 = words_window(HOOK_T)
         if words0:
+            P33.audit_caption(HOOK_T, words0)                               # Ph33 G1
             _pb = IG.draw_caption_pop(img, words0, HOOK_T, int(H * 0.80))
             if _pb:
                 FRAME_OCC.append(("caption_pill", _pb, "glyph"))
@@ -762,6 +923,7 @@ def compose(fi):
         if SCENES[si][1] not in ("m1", "endcard", "ui_tap", "zoomthrough"):
             words = words_window(t)
             if words:
+                P33.audit_caption(t, words)                               # Ph33 G1
                 _pb = IG.draw_caption_pop(img, words, t, int(H * 0.80))  # IG9 single voice
                 if _pb:
                     FRAME_OCC.append(("caption_pill", _pb, "glyph"))
@@ -787,6 +949,7 @@ def compose(fi):
     return img, engine, tag, log_cam
 
 if __name__ == "__main__":
+    P33.reset_runtime()
     a = sys.argv
     START = int(a[a.index("--start") + 1]) if "--start" in a else 0
     END = int(a[a.index("--end") + 1]) if "--end" in a else N - 1
@@ -831,10 +994,19 @@ if __name__ == "__main__":
         "collision_census": COLL,                                 # Ph26 S4/B10
         "hook_fit": dict(getattr(_SHOW, "SHOW_HOOK_FIT", {})),    # Ph26 S3/B9
         "light_phase_density": LIGHT_PHASE})                      # Ph26 S5
+    meta["p33_gledger"] = {"g1_checks": len(P33.LEDGER["g1"]),
+                           "g4_violations": len(P33.G4_VIOLATIONS),
+                           "g3_violations": len(P33.G3_VIOLATIONS),
+                           "g5_violations": len(P33.G5_VIOLATIONS),
+                           "g6_violations": len(P33.G6_VIOLATIONS)}   # Ph33
     if START == 0:
         json.dump(meta, open(f"{K.EMS_WORK}/t1_v26_plan.json", "w"), indent=1)
     else:
         json.dump({"camera_log": cam_deltas, "chunk": [START, END],
                    "collision_census": COLL},
                   open(f"{K.EMS_WORK}/t1_v26_chunk_{START}.json", "w"), indent=1)
+    _nv = P33.finalize(K.EMS_WORK)   # Ph33 G-ledger evidence + violation count
     print("T1 v24 FRAMES DONE", START, END, flush=True)
+    if _nv:
+        print(f"P33 G-VIOLATIONS: {_nv}", flush=True)
+        sys.exit(3)

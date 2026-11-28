@@ -11,7 +11,7 @@ parallax (cutout 1.02x vs bg 1.0x) + rim-light edge; never flat pasted.
 WC4 tissue fill: halftone + ghost + gradient + particles behind card/type;
 DOF blur helper for back layers; no empty box.
 Imported by render_t1_v25_showcase / render_t1_v25."""
-import os, math, glob
+import os, math, glob, json
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter
 
@@ -45,6 +45,11 @@ def occ_violations(min_gap=2):
             a, b = bs[i], bs[j]
             if a["kind"] == "sticker" and b["kind"] == "sticker":
                 continue  # collage stacking between stickers is allowed
+            # Ph33 G4: person boxes are census-only (evaluated by p33_gfixes
+            # against glyph/ui/sticker with head/torso semantics); they never
+            # participate in the B10 element-overlap census itself
+            if a["kind"] == "person" or b["kind"] == "person":
+                continue
             ax0, ay0, ax1, ay1 = a["box"]
             bx0, by0, bx1, by1 = b["box"]
             ox = min(ax1, bx1) - max(ax0, bx0)
@@ -63,15 +68,37 @@ def matte_session():
         _SESS = new_session("isnet-general-use")
     return _SESS
 
+MV_CONTENT_BOX = (34, 199, 696, 705)   # Ph33: measured over 28 frames (max-lum>16);
+                                       # the 720x900 upload letterboxes the MV inside
+                                       # black bars — crop to the real content window
+                                       # ONCE so footage AND matte share the geometry
+
 def mv_source_frame(t):
-    """decode ONE MV source frame at native 720x900 (ffmpeg, cached)"""
+    """decode ONE MV source frame, cropped to the content window (bars removed).
+    Ph33: the raw 720x900 upload carries baked-in letterbox (rows 0-199 / 704-900,
+    cols 0-34 / 695-720) — full-bleed scenes showed black bands. Cropping at the
+    decoder keeps footage, WC2 matte and every consumer pixel-registered."""
     png = f"{EMS_WORK}/mv/src_{int(t * 1000):05d}.png"
     if not os.path.exists(png):
         os.makedirs(os.path.dirname(png), exist_ok=True)
         import subprocess
         subprocess.run(["ffmpeg", "-y", "-v", "error", "-ss", str(max(0.02, t)),
                         "-i", MV, "-frames:v", "1", png], check=True)
-    return Image.open(png).convert("RGB")
+        _log_mv_box()
+    return Image.open(png).convert("RGB").crop(MV_CONTENT_BOX)
+
+_BOX_LOGGED = False
+def _log_mv_box():
+    global _BOX_LOGGED
+    if not _BOX_LOGGED:
+        try:
+            json.dump({"mv_content_box": list(MV_CONTENT_BOX),
+                       "measured": "max-luminance>16 over 28 frames sampled @1s",
+                       "note": "letterbox bars removed at decoder; footage+matte shared geometry"},
+                      open(f"{EMS_WORK}/mv_content_box.json", "w"), indent=1)
+        except Exception:
+            pass
+        _BOX_LOGGED = True
 
 def matte_frame(t, force=False):
     """WC2: performer_rgba for MV source time t (cached; matte fps == use fps).

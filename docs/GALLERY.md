@@ -85,3 +85,10 @@ keyframes each, no internal labels. Captons: "Test Edit Skill — preset <genre>
   exceed v36; target = the IG/YT reference look (side-by-side >= 8/10)
 - engine chain locked: Remotion > Blender > FilmCraft > EffectCraft > HyperFrames >
   Playwright > PIL (honest logging, never claim an engine that did not run)
+
+## v37 EKKO CAST talking-head edit (PHASE 37)
+- master 81.97s 720x1280@30 · cold-open hook reorder + full playbook render (Remotion 4.0.547)
+- loudness MEASURED on final: **-14.5 LUFS / TP -1.7** (contract met), LRA 4.3
+- blind critic stills rubric: r1 4.9 → r2 5.0 (2 render iterations; residual items owner-decision,
+  see docs/p37/PHASE37.md); single-accent discipline + natural grade scored 8 by critic
+- evidence: docs/p37/evidence/ (15-scene contact sheet, [source|ours] pairs, 11 V-fix crops)

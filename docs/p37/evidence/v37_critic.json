@@ -1,0 +1,33 @@
+{
+  "critic_type": "blind agent rubric on decoded frames from delivered master (round 2)",
+  "scores_1_to_10": {
+    "hook_impact": 6,
+    "caption_system": 5,
+    "kinetic_text": 5,
+    "ui_scenes": 4,
+    "scene_logic": 6,
+    "layout_safety": 4,
+    "grade_palette": 8,
+    "motion_design_quality": 4,
+    "outro_endcard": 3,
+    "overall_IGYT_match": 5
+  },
+  "overall_motion_language_match": "5/10 (blind critic; owner decides)",
+  "strengths": [
+    "Genuine scene-variety toolkit in ~80s: hook lockup/slam, DM bubbles, listicle badge, lower-third, BEFORE TALK→AFTER DO card, counter ring, comments UI, full-screen quote card, B&W pattern interrupt, thesis graph, B-roll breather, brand outro — not 15 static talking heads.",
+    "Single red accent (#E00000) discipline is the strongest asset: red lands on exactly one semantic element per frame (ACTION./EXECUTION., CHANGES., DO, counter ring, UNCOMFORTABLE, CHANGING bar, lower-third bar, outro wordmark) with zero rogue blue/green/orange accents.",
+    "Grade is natural and restrained — skin tones match the raw footage in all 4 source-vs-ours pairs, no casts, no crush; the red is the only stylistic color added.",
+    "Two-font caption logic is present and internally consistent in most caption frames (heavy sans body + serif italic keywords like 'change'/'talk'), with clean line breaks, no hyphenation, and no face occlusion anywhere in the 15 sheet tiles.",
+    "Antithesis slam grammar is on-genre: 'NO ACTION. / NO EXECUTION.' size-step lockup and the 27.9s strikethrough 'NO.' → 'NOTHING CHANGES.' are scannable in under a second; pair 2's one-word red 'action' chip is reference-level kinetic emphasis."
+  ],
+  "weaknesses": [
+    "Layout safety fails in FULL frames (not crop artifacts): DM bubble clipped by the right frame edge at 11.6s; counter disc physically overlaps the mic/head area at 50.4s; hook 'ACTION.' crowds the right edge; lower-third sits flush to the bottom-left corner — inside IG's username/progress UI zone; slam text tangles with mic body, cable and hand.",
+    "Pseudo-UI scenes are semantically hollow: listicle shows ONE item with the rhombus badge bleeding off the left edge (reads as a title card, not a list); counter is a filled disc with a thin red border, no progress arc, no unit ('82'→'100 ACTION' communicates nothing); graph has no values, no baseline, and its tall red 'CHANGING' bar contradicts the caption's own thesis; the white ball marker is unexplained.",
+    "Caption QC broke at 65.6s: garbled mistranscription ('…higher up on us going about a steel shadow, Michael'), serif-italic keyword system absent in that frame — a mid-reel system violation. A ghost 'IO' artifact also floats near the shoulder in the 1.1s hook tile.",
+    "Karaoke active-word treatment is underpowered: 'expect' gets a low-contrast gray pill with NO red anywhere in that frame, the punch word 'yourself' is the smallest and least-styled line (inverted emphasis), and stepped line sizes read accidental rather than designed.",
+    "Zero defensive typography: no scrim/stroke/plate insurance anywhere — white 'NOTHING.' survives on a near-white shirt by luck, grey ghost-tail words collapse into mush in multiple frames, and graphics sit flat with no grain/surface separation (pasted-on look).",
+    "Identity QC error: the same speaker framing is tagged 'NUNO / EKKO ATHLETE × VOICE' at 11.6s but 'JACOB / EKKO ATHLETE' at 28.9s — if not a deliberate host/guest device, this is a credibility-level error.",
+    "Outro is a placeholder, not an endcard: bare red 'EKKO CAST' wordmark below optical center on banded black, no @handle, no CTA, no platform logos; and the 76.8s shrink-to-card beat shows a bare, unstyled B-roll frame with zero card, brand anchor, or reserved landing zone."
+  ],
+  "worst_frame_note": "76.8s 'shrink card' beat: a completely raw talking-head frame (guest on leather chair, boom mic clipped at the left edge, dead space above, awkward lap-heavy crop) with NO card, NO logo, NO red accent, NO reserved landing area — at the exact money moment where a shrink-to-card should read, the brand vanishes. Dishonorable mention: 11.6s DM scene, which stacks a frame-edge-clipped bubble, a caption/lower-third collision zone, cluttered multi-card layout, and the NUNO/JACOB name contradiction in a single frame."
+}

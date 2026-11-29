@@ -35,3 +35,10 @@ Security: zero network-capable file banked (find on sh/py/js = empty); all clone
 shallow depth-1; grade-before-install honored; stop-loss 0 modules this phase.
 All banked for FUTURE renders (product-demo / explainer / hand-drawn / Vox genres);
 nothing integrated into p37-render or p39 render path (M3 additive-only).
+
+## PHASE 41 (2026-11-30) — video-shotcraft FIRST PRODUCTION USE
+- `components/adopted/video-shotcraft` (Apache-2.0, banked Ph39) drove the v41
+  Porsche 911 GT3 cinematic reel: shot grammar (beat-synced cuts on the native
+  grid, 2.5D push/pull/pan camera, whip-blur transitions, film SFX placement).
+- New additive render path `components/p41-car-render/` (car/product genre);
+  p37-render + p39-render untouched (M3).

@@ -127,3 +127,19 @@ keyframes each, no internal labels. Captons: "Test Edit Skill — preset <genre>
   P4 karaoke plate dark+white on light worlds · P5 quote/graph margins + labels legible
 - M4 regression guard [proven r2 | v39.1 r3]: 0 regressions; hook/F2-fill/F3-fill
   axes improved; outro EKKO CAST clean
+
+## v41 cinematic car reel — Porsche 911 GT3 (PHASE 41)
+- master 13.035s 720x1280@30 `sha256:f762af987f0e7e03` · Remotion 4.0.547
+- source: 13.02s b-roll, 11 native cuts used AS the beat grid; no speech -> no karaoke
+- graphics: GT3 kinetic lockup hook, PORSCHE 911 GT3 name card, leader-line spec
+  chips (0-100 3.4S / 4.0L FLAT-6 / 20"21" FORGED / 318 KM/H — all Porsche.com-verified;
+  hp omitted generation-ambiguous), rpm odometer roll 6,500->9,000 + REDLINE,
+  NATURALLY ASPIRATED tape, frozen-frame loop-hold outro
+- loudness MEASURED: **I=-14.0 LUFS / TP=-3.4 dBFS** (contract met)
+- blind motion-aware critic (independent subagent): r1 7.0 -> r2 7.0 (stop-loss);
+  r2 blockers fixed + measured: loop-hold luma 8.7 -> 102.2 (frozen frame-0),
+  camera easing ease-out, chips 20->24px, grain 0.05->0.10, vignette 0.30->0.36;
+  "foley late" traced to SOURCE audio (its own LF peaks sit cut+5-7f — measured
+  identical on raw clip); OWNER eyeball decides post/iterate
+- evidence: v41_contact_sheet, v41_crops_board (8 decoded crops), guard pairs
+  [v39 vocabulary | v41 vocabulary] (out/p41 boards + download/v41_master.mp4)

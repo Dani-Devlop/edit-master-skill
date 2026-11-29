@@ -1,0 +1,6 @@
+import { Config } from "@remotion/cli/config";
+
+Config.setVideoImageFormat("jpeg");
+Config.setOverwriteOutput(true);
+Config.setJpegQuality(92);
+Config.setChromiumDisableWebSecurity(true);

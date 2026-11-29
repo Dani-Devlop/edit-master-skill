@@ -188,3 +188,8 @@ v26b re-render honestly blocked, owner asked once, queue continued per contract.
   (engine drone) cannot meet I=-14 with TP<=-1.5 by pure gain — compress(-6dB,4:1)
   + makeup + brickwall(-3dB sample = ~-2.4 true peak) chain lands both; (3) ebur128
   Peak is TRUE peak (4x oversampled) — verify against contract with peak=true.
+- v41 results: master sha f762af987f0e7e03, I=-14.0/TP=-3.4, critic r1 7.0 -> r2 7.0
+  (stop-loss) -> r3 measured fixes (loop-hold luma 102.2, easing, chips, grain,
+  vignette); "foley late" traced to source-inherent audio (identical LF offsets
+  measured on raw clip); video-shotcraft first production use (ADOPTION-LOG);
+  render path banked as components/p41-car-render/ (additive).

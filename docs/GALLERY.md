@@ -105,3 +105,13 @@ keyframes each, no internal labels. Captons: "Test Edit Skill — preset <genre>
   grammar, stills-only motion polish) — no verdict fabricated; v39 must clear
   the M4 regression guard vs v37 on every axis before owner eyeball.
 - CI disabled: .github/workflows removed; pushes trigger nothing (NO-RUN/NO-CI).
+
+## v39 EKKO CAST × 4-quadrant ref vocabulary (PHASE 39-FINAL)
+- master 81.86s 720x1280@30 · sha256:77a74f1a85db4c06 · Remotion 4.0.547 (3-chunk render)
+- loudness MEASURED: I=-14.2 LUFS / TP=-1.7 dBFS / LRA 4.6 (contract met)
+- F1-F4 ref worlds landed on all former static gaps + priority chips + word-odometer +
+  clean EKKO CAST end card over the source's own glitch-decay outro
+- blind critic rounds: 5.0 → 5.0 → 6.0 (independent subagent, frames-only); M4 guard vs
+  v37: no axis regressed; captions/kinetic/ui/scene-logic/motion all improved
+- evidence: docs/p39/PHASE39.md, v39_contact_sheet, v39_guard_pairs, 16 decoded crops;
+  owner verdict PENDING (owner eyeballs and decides post/iterate)

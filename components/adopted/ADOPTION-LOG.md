@@ -18,3 +18,20 @@ License-log: ALL 8 adopted repos = MIT (verified LICENSE headers, see per-repo
 SECURITY-GRADE.md). Zero network-capable file was banked. Ghost-editor
 Mac-renderer path explicitly NOT adopted (F6). All sources: github.com public
 clones (shallow, depth 1).
+
+# Phase 39 STEP 5 — genre bank (ADDITIVE, docs-only, banked for FUTURE videos)
+
+| repo | grade | license | adopted | denied/dropped |
+|------|-------|---------|---------|----------------|
+| Vincentwei1021/video-shotcraft | A | Apache-2.0 (verified LICENSE) | SKILL.md + agents/ (product-demo shot grammar, 152-shot method) | assets/ previews 101MB not banked |
+| vincentsch/explainroo | A- | MIT (verified) | docs (clips/commands/connectors/cut/formats) + AGENTS.md (local Kokoro+Whisper+canvas pipeline spec) | engine/*.js DENY-LISTED (network-capable: upload.js/player.js/runtime.js fetch) |
+| Vincentwei1021/anything2explainer | CAUTION | Required-Notice: NONCOMMERCIAL (commercial use needs author authorization) | SKILL.md reference-only, license note attached | commercial use NOT cleared |
+| iart-ai/explainer-video-skills | A | MIT (verified) | skills/ (diagram-animation, explainer-video, isometric-animation, whiteboard-animation, wrapped-video) | showcase.gif/html skipped |
+| CK42BB/vox-explainer-skill | A | MIT (verified) | SKILL.md + references (vox-style-guide, ffmpeg-assembly, atlas-cloud-api NOTE: cloud API not in stack) | — |
+
+REDUNDANT skip per task: haidrrrry/claude-remotion-skill (own Remotion pipeline proven),
+15-repo list (superseded), agentskillshub/zhuyansen (grading index only, not banked).
+Security: zero network-capable file banked (find on sh/py/js = empty); all clones
+shallow depth-1; grade-before-install honored; stop-loss 0 modules this phase.
+All banked for FUTURE renders (product-demo / explainer / hand-drawn / Vox genres);
+nothing integrated into p37-render or p39 render path (M3 additive-only).

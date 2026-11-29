@@ -59,3 +59,15 @@
 ## Baselines
 - `presets/v36_baseline.json` (MV floor, sha 60e28dae32ab6ec0, critic 8.5/10)
 - `presets/v37_talkinghead_baseline.json` (talking-head floor, sha 30499677fc73bc6f)
+
+## Phase 39 additive wins (kept on the floor after critic rounds)
+- Mode A color-world interstitials on static gaps (F1 volt world, F2 phone-UI world,
+  F3 maroon starburst bridge, F4 mascot+scribble world) — worlds BELOW karaoke captions.
+- Scramble-decode lockup entrance (<=0.6s L->R resolve) + dark legibility plate behind
+  hook type over footage (V4).
+- PRIORITY CHIPS (HIGH/MED/LOW) on listicle rows; word-odometer (never invented $ numbers).
+- Designed brand end card over any source outro decay; loop-fade into the hook.
+- Chunked frame-range rendering (0-818/819-1638/1639-2453) + stream concat + measured
+  limiter headroom (-2.3dB) + linear gain — for long masters on small sandboxes.
+- ffmpeg exit-hang at EOF on concatenated streams: rebuild as video-remux + filter-concat
+  audio + `-shortest` mux (decode verified via -progress; frames all decodable).

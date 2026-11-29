@@ -1,0 +1,14 @@
+{
+ "final": {
+  "path": "/tmp/ems-work/p34v26c/v26c_master.mp4",
+  "sha256": "a640e44b9c5e13f5e08de14e4c2d0f50ecae16f95f904da81ef6722e8c93f496",
+  "bytes": 81377039,
+  "lufs": -14.1,
+  "tp": null
+ },
+ "tg": {
+  "path": "/tmp/ems-work/p34v26c/v26c_tg.mp4",
+  "sha256": "d8f1ba40711fc3d1c43238f8174048db650d48b808cf341c6f3a9b5672137d16",
+  "bytes": 18043111
+ }
+}

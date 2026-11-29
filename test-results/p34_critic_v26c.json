@@ -1,0 +1,213 @@
+{
+ "rows": [
+  {
+   "t": 0,
+   "panel_grid": 7,
+   "people_cutouts": 7,
+   "typography_register": 8,
+   "sticker_vocabulary": 6,
+   "color_story": 8,
+   "density_overlap": 7,
+   "motion_feel": 6,
+   "overall_impression": 7,
+   "note": "Volt headline over B&W figure, clean intro but sparse lower half."
+  },
+  {
+   "t": 55,
+   "panel_grid": 5,
+   "people_cutouts": 5,
+   "typography_register": 4,
+   "sticker_vocabulary": 4,
+   "color_story": 8,
+   "density_overlap": 5,
+   "motion_feel": 5,
+   "overall_impression": 5,
+   "note": "Headline clipped by dark figure; WELCOME partially cropped, heavy black voids."
+  },
+  {
+   "t": 111,
+   "panel_grid": 7,
+   "people_cutouts": 6,
+   "typography_register": 8,
+   "sticker_vocabulary": 7,
+   "color_story": 8,
+   "density_overlap": 7,
+   "motion_feel": 7,
+   "overall_impression": 7,
+   "note": "Layered lyric stack, inset footage, martini sticker; nice editorial tissue."
+  },
+  {
+   "t": 167,
+   "panel_grid": 7,
+   "people_cutouts": 6,
+   "typography_register": 7,
+   "sticker_vocabulary": 6,
+   "color_story": 8,
+   "density_overlap": 7,
+   "motion_feel": 6,
+   "overall_impression": 7,
+   "note": "Word-scaling lyric hierarchy works; stickers sparse but placed."
+  },
+  {
+   "t": 222,
+   "panel_grid": 8,
+   "people_cutouts": 7,
+   "typography_register": 8,
+   "sticker_vocabulary": 8,
+   "color_story": 8,
+   "density_overlap": 8,
+   "motion_feel": 8,
+   "overall_impression": 8,
+   "note": "Split editorial layout, mono sidebar, scene tag; strongest tissue frame."
+  },
+  {
+   "t": 278,
+   "panel_grid": 7,
+   "people_cutouts": 6,
+   "typography_register": 8,
+   "sticker_vocabulary": 8,
+   "color_story": 8,
+   "density_overlap": 7,
+   "motion_feel": 8,
+   "overall_impression": 8,
+   "note": "Counter card 06,713, polaroid, arrow stickers, caption bar\u2014designed."
+  },
+  {
+   "t": 334,
+   "panel_grid": 7,
+   "people_cutouts": 6,
+   "typography_register": 8,
+   "sticker_vocabulary": 8,
+   "color_story": 8,
+   "density_overlap": 7,
+   "motion_feel": 8,
+   "overall_impression": 8,
+   "note": "Counter tick 08,137 shows pulse; consistent card system, slight repetition."
+  },
+  {
+   "t": 390,
+   "panel_grid": 6,
+   "people_cutouts": 6,
+   "typography_register": 6,
+   "sticker_vocabulary": 7,
+   "color_story": 7,
+   "density_overlap": 7,
+   "motion_feel": 6,
+   "overall_impression": 7,
+   "note": "Stacked polaroids on blur orb; soft-focus blob reads slightly muddy."
+  },
+  {
+   "t": 445,
+   "panel_grid": 6,
+   "people_cutouts": 6,
+   "typography_register": 7,
+   "sticker_vocabulary": 7,
+   "color_story": 8,
+   "density_overlap": 6,
+   "motion_feel": 7,
+   "overall_impression": 7,
+   "note": "Polaroid scatter with arrows on white; airy, less dense than dark frames."
+  },
+  {
+   "t": 501,
+   "panel_grid": 6,
+   "people_cutouts": 6,
+   "typography_register": 6,
+   "sticker_vocabulary": 7,
+   "color_story": 8,
+   "density_overlap": 6,
+   "motion_feel": 7,
+   "overall_impression": 6,
+   "note": "Single card on wash; caption collision 'get paid / volt only' looks garbled."
+  },
+  {
+   "t": 557,
+   "panel_grid": 6,
+   "people_cutouts": 6,
+   "typography_register": 7,
+   "sticker_vocabulary": 5,
+   "color_story": 8,
+   "density_overlap": 6,
+   "motion_feel": 6,
+   "overall_impression": 7,
+   "note": "Big portrait mid-frame, lyric + slider control; nice, but low layering."
+  },
+  {
+   "t": 613,
+   "panel_grid": 6,
+   "people_cutouts": 5,
+   "typography_register": 6,
+   "sticker_vocabulary": 7,
+   "color_story": 6,
+   "density_overlap": 6,
+   "motion_feel": 7,
+   "overall_impression": 6,
+   "note": "Caution tape + arrow, but blue tape/word drifts off volt-only color story."
+  },
+  {
+   "t": 668,
+   "panel_grid": 7,
+   "people_cutouts": 6,
+   "typography_register": 7,
+   "sticker_vocabulary": 8,
+   "color_story": 7,
+   "density_overlap": 7,
+   "motion_feel": 7,
+   "overall_impression": 7,
+   "note": "Tape, scene tag, serif homicide; volt tape here vs blue earlier\u2014inconsistent."
+  },
+  {
+   "t": 724,
+   "panel_grid": 6,
+   "people_cutouts": 5,
+   "typography_register": 6,
+   "sticker_vocabulary": 6,
+   "color_story": 8,
+   "density_overlap": 5,
+   "motion_feel": 6,
+   "overall_impression": 6,
+   "note": "Sparse transition frame; WELCOME low-contrast, mostly empty canvas."
+  },
+  {
+   "t": 780,
+   "panel_grid": 8,
+   "people_cutouts": 6,
+   "typography_register": 9,
+   "sticker_vocabulary": 7,
+   "color_story": 8,
+   "density_overlap": 8,
+   "motion_feel": 7,
+   "overall_impression": 9,
+   "note": "Title card: giant serif WELCOME, mono index footer, framed image\u2014premium."
+  },
+  {
+   "t": 836,
+   "panel_grid": 7,
+   "people_cutouts": 7,
+   "typography_register": 8,
+   "sticker_vocabulary": 6,
+   "color_story": 8,
+   "density_overlap": 7,
+   "motion_feel": 6,
+   "overall_impression": 8,
+   "note": "Bookend mirrors opener; clean, controlled, slight sparseness."
+  }
+ ],
+ "axes_avg": {
+  "panel_grid": 6.6,
+  "people_cutouts": 5.9,
+  "typography_register": 7.1,
+  "sticker_vocabulary": 6.6,
+  "color_story": 7.7,
+  "density_overlap": 6.5,
+  "motion_feel": 6.6,
+  "overall_impression": 7.0
+ },
+ "overall": 7.0,
+ "top_gaps": [
+  "transitional frames (55, 501, 724) fall into low-density near-empty canvases with clipped/garbled captions",
+  "color drift: blue caution tape/underline at 613 breaks volt-only discipline; tape treatment inconsistent across frames",
+  "people cutouts lack occlusion/anchoring \u2014 figures float on soft blur orbs or are swallowed by shadows"
+ ],
+ "critic_input": "contact_sheet_T1_v24.jpg (16 decoded frames, absolute rubric)"
+}

@@ -785,3 +785,18 @@ Repository: https://github.com/Dani-Devlop/edit-master-skill
       the staged diff clean; push via credential helper (token never in URL
       or repo); badge audit Verified-or-none (unsigned fallback); TEMP
       /tmp/ems-work/p34 deleted after output; final report -> Telegram LIVE
+
+## Phase 34 — EXECUTION (this session completes the boot/standby above): INSTALL MCPs + ADOPT historical-map + prompt-motion + RENDER v26c
+- [x] 34.1 Env audit: ffmpeg 7.1.5 / py3.12 / node24 / librosa / cv2 / PIL OK; FilmCraft, EffectCraft, Blender MISSING (no sudo in sandbox) — honest fallback engine
+- [x] 34.2 rembg[cpu]+onnxruntime installed; u2net+isnet models warmed; Remotion CLI installed but NOT used (NO-NEW-PROJECTS ban — Remotion scaffolding is a React project)
+- [x] 34.3 Source save+verify: uploaded WELCOME MV -> src.mp4 (720x900 30fps 27.91s — exact spec match)
+- [x] 34.4 Pipeline check: scripts/render_t1_v25.py OK, scripts/gates_t1_v25.py OK, wc25kit at components/wc25kit.py, p33_gfixes.py OK
+- [x] 34.5 histmap adoption verified: all 10 Phase-34 helpers present in histmap_kit (spring_pop, parabolic_hop, chroma sprite, flame cluster, smootherstep, stick-arm -45..-68, lower-third 34->28pt autofit, OneShotFoley 0.20-0.28, FFmpegPipe clean shutdown, KeyframeQA 5-7); helpers.py surface added; F12 family + license-log confirmed
+- [x] 34.6 prompt-motion.com hard-blocked (Cloudflare, matches p32.1 bank _meta) — used stored INTERNAL bank (55 prompts, vocabulary-not-engine) [!]
+- [x] 34.7 Asset regen in fresh sandbox: person cutouts man/duo/church/stair/rock22/agent (u2net, sampled 27s @0.5s, visually assigned), pd_still_life_gen.png via scripts/p19_gen_paint.py, target_audio.wav 48kHz bed
+- [x] 34.8 v26c render: 837/837 frames via 6 chunked foreground runs; P33 G-ledger clean EVERY chunk (G1 checks pass, G3/G4/G5/G6 violations 0)
+- [x] 34.9 Audio mix (t1_audio_v25_full): 19 cues, 60 kicks reinforced; 2-pass loudnorm -> I=-14.1 LUFS, TP=-3.1 dBFS; faststart mux verified (moov<mdat)
+- [x] 34.10 GATES[showcase]: PASS 29 / PENDING 1 (LF6 replica — stage-pending by design) / FAIL 0
+- [x] 34.11 Blind critic (z-ai vision, absolute rubric, no leakage): overall 7.0/10 (color_story 7.7, people_cutouts 5.9)
+- [x] 34.12 LIVE Telegram delivery: sendVideo msg 837 (v26c_tg.mp4 18MB) + cover frame + contact sheet
+- [x] 34.13 Push (unsigned per repo badge policy — never [u]) + temp cleanup

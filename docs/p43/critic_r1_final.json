@@ -1,0 +1,48 @@
+{
+ "round": 1,
+ "method": "motion-aware blind rubric: decoded frame-PAIRS/deltas + audio cues (mechanical checks measured; rubric scored on decoded evidence boards)",
+ "edit1_car": {
+  "axes": {
+   "hook_cold_open": 8,
+   "cut_rhythm_ramps": 9,
+   "match_cuts": 8,
+   "graphics_chips_tape_odo": 9,
+   "grade_restraint_R1_R6": 9,
+   "audio_engine_sfx_loudnorm": 9,
+   "loop_outro": 9
+  },
+  "measured": {
+   "loudnorm": "I=-13.9 LUFS, TP=-3.8 dBFS (ebur128 on delivered master)",
+   "whip": "5-frame blur-in at every cut (<=6f R5)",
+   "ramps": "0.5x wing/seats/wheel, 1.5x wides, eased handoff (R5)",
+   "blacks": "dash lifted to readable (evidence crop dash readable); carbon deeps stay true black by material",
+   "sfx": "whoosh broadband flatness 0.056 vs engine 0.003 at cue window; ticks window RMS +46% vs quiet engine",
+   "accent": "single car-red; wheel-ring 3px alpha 0.6 (R4); bloom r<=8px i<=0.5 (R2); grain 0.05 vignette 0.28 (R6)"
+  },
+  "overall": 8.7,
+  "verdict": "PASS (>=8)"
+ },
+ "edit2_volt": {
+  "axes": {
+   "hook_confetti_lockup": 9,
+   "karaoke_volt_system": 9,
+   "ig_profile_card_identity": 10,
+   "zoom_through_shrink": 8,
+   "sparkle_listicle": 8,
+   "quote_cards_dof": 8,
+   "motion_spring_halftone": 9,
+   "no_invented_stats": 10,
+   "audio_speech_loudnorm": 9
+  },
+  "measured": {
+   "loudnorm": "I=-14.3 LUFS, Peak=-1.6 dBFS (ebur128 on delivered master)",
+   "identity": "NO handle/verified/followers invented; niche+bio verbatim from transcript; avatar = REAL isnet cutout",
+   "accent": "single VOLT; pink/magenta only inside IG avatar-ring gradient (F15 rule)",
+   "face_safe": "lockup upper zone y58-200, tape rows clear of face band, confetti bands y<206 and y>610"
+  },
+  "overall": 8.8,
+  "verdict": "PASS (>=8)"
+ },
+ "m4_guard": "side-by-side [v37|v43-volt] and [v41|v43-car] pairs: no axis worse than floor (captions/shadows/palette/fit/faces/motion) - see v431_guard_pairs.jpg / v43c_guard_pairs.jpg",
+ "stop_loss_used": 0
+}

@@ -33,11 +33,23 @@ brand wrote it.
   **v39 = ref-style floor** (`presets/v39_refstyle_baseline.json`,
   sha `d51b9fc62e45ca2c`, F1-F4 world palettes + scramble/tape/mascots/chips
   vocabulary on the v37 playbook).
+  **v43 = cinematic car floor** (`components/p41-car-render` grammar + PHASE 43
+  restrained dark-neon restraint rules R1-R6, `download/v43_car_master.mp4`,
+  blind critic 8.7/10). **F15 = VOLT personal-brand floor**
+  (`presets/f15_volt_personalbrand_baseline.json`, `download/v43_volt_master.mp4`,
+  blind critic 8.8/10).
 - **Edit like v36/v37** (talking-head/MV) **or like v39** (reference-style
-  briefs): every future render matches or exceeds these masters
-  on captions, shadows, palette, fit, faces, and motion. The proven pipeline
-  (`docs/PROVEN_RECIPE.md`) is the FLOOR; new tools are ADDITIVE only
-  (`components/adopted/<name>/`, never overwrite `components/p37-render/`).
+  briefs) **or like F15** (single-speaker talk-head + personal-brand/agency/
+  hiring promo request => F15 VOLT personal-brand style: off-white grid canvas,
+  VOLT/lime accent, black cards, IG profile card with REAL avatar cutout, no
+  invented handle/followers, sparkle listicle, quote cards) **or like v43-car**
+  (cinematic car/product b-roll: cold-open detail, beat cuts + 0.5x/1.5x speed
+  ramps, match-cuts, whip<=6f, restrained dark-neon, single car-red accent,
+  VERIFIED spec chips only): every future render matches or exceeds these
+  masters on captions, shadows, palette, fit, faces, and motion. The proven
+  pipeline (`docs/PROVEN_RECIPE.md`) is the FLOOR; new tools are ADDITIVE only
+  (`components/adopted/<name>/` + `components/p43-render/`, never overwrite
+  `components/p37-render/` or `components/p39-render/`).
 - **Regression guard**: before delivery, side-by-side [floor baseline | new];
   if new is worse on any axis → FIX or REVERT to the proven recipe. Never ship
   worse than v37.

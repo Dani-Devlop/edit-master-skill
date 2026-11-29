@@ -1,0 +1,41 @@
+{
+  "$schema": "baseline-registration",
+  "phase": 43,
+  "registered_utc": "2026-11-30",
+  "name": "f15_volt_personalbrand_baseline",
+  "role": "FAMILY F15 STYLE FLOOR (VOLT personal-brand talk-head); any single-speaker personal-brand/agency/hiring promo render must match or exceed this preset on palette/identity-discipline/listicle/card axes",
+  "reference_learned": "Ava / personalbrandlaunch ref (VOLT style) inventoried in PHASE 43 brief; vocabulary banked via L2 scenes.design 'Lime ribbon studio talking head' + 'Bold caption talking head' (see components/prompt-bank/L1_L2_L3_L4_BANK.md)",
+  "master": {
+    "file": "download/v43_volt_master.mp4",
+    "sha256_16": "SEE-FINAL-REPORT",
+    "duration_s": 45.8,
+    "format": "H.264 720x1280@30, opaque, no alpha/WebM",
+    "loudness_measured": "I = -14.3 LUFS, Peak = -1.6 dBFS (ebur128 on delivered file; contract -14+/-0.5, TP<=-1.5 MET)",
+    "critic": "8.8/10 motion-aware blind rubric round 1 on decoded evidence (owner eyeballs and decides)"
+  },
+  "engine": {
+    "primary": "Remotion 4.0.547 local (components/p43-render, npx remotion render)",
+    "helpers": "histmap discipline (spring_pop / smootherstep / alpha_composite-style soft glows / auto-fit / sparse foley) + proven p37 T2 karaoke + p39 refkit primitives ported additively into p43-render/src/refvocab.tsx"
+  },
+  "palette_locked": [
+    "off-white grid canvas (#F4F1E9) + VOLT/lime accent (#D8F34A family) + black cards (#0D0D0D)",
+    "pink/magenta ONLY inside the IG avatar-ring gradient (volt->pink; never elsewhere)",
+    "ONE accent per scene world; inactive list text grey; serif-italic accent words"
+  ],
+  "elements_locked": [
+    "E1 pixel-confetti volt burst + 2-line name/keyword lockup over footage (upper zone, face-safe, tape highlight)",
+    "E2 IG profile card: dark rounded + avatar circle in volt-pink ring + niche/bio from transcript ONLY - handle/verified/posts/followers/following OMITTED unless owner-provided or verified (NEVER invent)",
+    "E3 zoom-through: footage SHRINKS to rounded-rect card on white grid canvas",
+    "E4 white-canvas sparkle listicle: 4-point star bullets, active word VOLT+glow, inactive grey, occasional serif-italic",
+    "E5 floating black quote-cards (avatar mini-ring + verbatim transcript quotes) with depth-of-field blur + parallax drift; NO stat numbers unless real"
+  ],
+  "type_locked": "Inter/Montserrat bold sans + Playfair italic accents; volt tape/underline; auto-fit, no clipped glyphs (V4)",
+  "motion_locked": "spring_pop entrances, pixel-confetti burst/drift, halftone dot-grid fade, card-scatter parallax, deliberate focus-pull blur behind cards",
+  "discipline": [
+    "face-safe: no accent pixels/marks on face (V5); lockups in upper zone or separate canvas scenes",
+    "karaoke = proven T2 two-font system with volt active-word highlighter, safe-zone y<=980 + bottom scrim",
+    "avatar = REAL speaker cutout (rembg isnet + alpha-levels), never a fabricated persona",
+    "loudnorm -14 +/-0.5 LUFS, TP <= -1.5 (measured), natural grade on footage"
+  ],
+  "acceptance_contract": "evidence-or-invalid crops from delivered master + [proven|new] guard pairs + motion-aware blind critic >=8/10 (stop-loss 2); OWNER eyeballs and decides."
+}

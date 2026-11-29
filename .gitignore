@@ -32,3 +32,12 @@ raw_videos/
 # Phase TEMP/render hygiene - work outputs live in /tmp/ems-work/<run>/
 /ems-tmp/
 *.bak
+
+# PHASE 43 render project: local-only heavy assets (fonts/sfx/media/node_modules stay local)
+components/p43-render/node_modules/
+components/p43-render/public/media/
+components/p43-render/public/fonts/
+components/p43-render/public/sfx/
+components/p43-render/public/avatar.png
+components/p43-render/public/noise.png
+components/p43-render/out/

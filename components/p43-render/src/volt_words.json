@@ -1,0 +1,845 @@
+{
+ "offset": 2.2,
+ "master_frames": 1290,
+ "keywords": [
+  "ages",
+  "audience",
+  "australia",
+  "creator",
+  "followers",
+  "freelancer",
+  "grow",
+  "instagram",
+  "makes",
+  "relevant",
+  "sense",
+  "stuck",
+  "stuck.",
+  "tripled",
+  "vanity"
+ ],
+ "suppress_master": [
+  [
+   8.6,
+   15.0
+  ],
+  [
+   21.0,
+   21.0
+  ],
+  [
+   25.0,
+   34.33
+  ],
+  [
+   40.97,
+   43.0
+  ]
+ ],
+ "words": [
+  {
+   "word": "I'd",
+   "start": 2.2,
+   "end": 2.52,
+   "speaker": "A"
+  },
+  {
+   "word": "been",
+   "start": 2.52,
+   "end": 2.66,
+   "speaker": "A"
+  },
+  {
+   "word": "trying",
+   "start": 2.66,
+   "end": 2.9,
+   "speaker": "A"
+  },
+  {
+   "word": "to",
+   "start": 2.9,
+   "end": 3.0,
+   "speaker": "A"
+  },
+  {
+   "word": "grow",
+   "start": 3.0,
+   "end": 3.12,
+   "speaker": "A"
+  },
+  {
+   "word": "my",
+   "start": 3.12,
+   "end": 3.26,
+   "speaker": "A"
+  },
+  {
+   "word": "Instagram",
+   "start": 3.26,
+   "end": 3.54,
+   "speaker": "A"
+  },
+  {
+   "word": "for",
+   "start": 3.54,
+   "end": 3.94,
+   "speaker": "A"
+  },
+  {
+   "word": "ages",
+   "start": 3.94,
+   "end": 4.18,
+   "speaker": "A"
+  },
+  {
+   "word": "and",
+   "start": 4.18,
+   "end": 4.38,
+   "speaker": "A"
+  },
+  {
+   "word": "honestly",
+   "start": 4.38,
+   "end": 4.62,
+   "speaker": "A"
+  },
+  {
+   "word": "I",
+   "start": 4.62,
+   "end": 4.8,
+   "speaker": "A"
+  },
+  {
+   "word": "felt",
+   "start": 4.8,
+   "end": 5.02,
+   "speaker": "A"
+  },
+  {
+   "word": "stuck.",
+   "start": 5.02,
+   "end": 5.42,
+   "speaker": "A"
+  },
+  {
+   "word": "I",
+   "start": 5.72,
+   "end": 5.82,
+   "speaker": "A"
+  },
+  {
+   "word": "was",
+   "start": 5.82,
+   "end": 5.92,
+   "speaker": "A"
+  },
+  {
+   "word": "sitting",
+   "start": 5.92,
+   "end": 6.12,
+   "speaker": "A"
+  },
+  {
+   "word": "on",
+   "start": 6.12,
+   "end": 6.26,
+   "speaker": "A"
+  },
+  {
+   "word": "around",
+   "start": 6.26,
+   "end": 6.44,
+   "speaker": "A"
+  },
+  {
+   "word": "about",
+   "start": 6.44,
+   "end": 6.92,
+   "speaker": "A"
+  },
+  {
+   "word": "a",
+   "start": 6.92,
+   "end": 7.08,
+   "speaker": "A"
+  },
+  {
+   "word": "thousand",
+   "start": 7.08,
+   "end": 7.36,
+   "speaker": "A"
+  },
+  {
+   "word": "followers",
+   "start": 7.36,
+   "end": 7.8,
+   "speaker": "A"
+  },
+  {
+   "word": "and",
+   "start": 7.8,
+   "end": 8.04,
+   "speaker": "A"
+  },
+  {
+   "word": "no",
+   "start": 8.04,
+   "end": 8.2,
+   "speaker": "A"
+  },
+  {
+   "word": "matter",
+   "start": 8.2,
+   "end": 8.3,
+   "speaker": "A"
+  },
+  {
+   "word": "how",
+   "start": 8.3,
+   "end": 8.62,
+   "speaker": "A"
+  },
+  {
+   "word": "much",
+   "start": 8.62,
+   "end": 8.94,
+   "speaker": "A"
+  },
+  {
+   "word": "content",
+   "start": 8.94,
+   "end": 9.3,
+   "speaker": "A"
+  },
+  {
+   "word": "I",
+   "start": 9.3,
+   "end": 9.5,
+   "speaker": "A"
+  },
+  {
+   "word": "put",
+   "start": 9.5,
+   "end": 9.66,
+   "speaker": "A"
+  },
+  {
+   "word": "out",
+   "start": 9.66,
+   "end": 9.86,
+   "speaker": "A"
+  },
+  {
+   "word": "I",
+   "start": 9.86,
+   "end": 10.4,
+   "speaker": "A"
+  },
+  {
+   "word": "just",
+   "start": 10.4,
+   "end": 10.62,
+   "speaker": "A"
+  },
+  {
+   "word": "couldn't",
+   "start": 10.62,
+   "end": 11.04,
+   "speaker": "A"
+  },
+  {
+   "word": "seem",
+   "start": 11.04,
+   "end": 11.3,
+   "speaker": "A"
+  },
+  {
+   "word": "to",
+   "start": 11.3,
+   "end": 11.48,
+   "speaker": "A"
+  },
+  {
+   "word": "get",
+   "start": 11.48,
+   "end": 11.62,
+   "speaker": "A"
+  },
+  {
+   "word": "the",
+   "start": 11.62,
+   "end": 11.78,
+   "speaker": "A"
+  },
+  {
+   "word": "account",
+   "start": 11.78,
+   "end": 12.08,
+   "speaker": "A"
+  },
+  {
+   "word": "moving.",
+   "start": 12.08,
+   "end": 12.48,
+   "speaker": "A"
+  },
+  {
+   "word": "Then",
+   "start": 13.08,
+   "end": 13.26,
+   "speaker": "A"
+  },
+  {
+   "word": "I",
+   "start": 13.26,
+   "end": 13.42,
+   "speaker": "A"
+  },
+  {
+   "word": "discovered",
+   "start": 13.42,
+   "end": 13.86,
+   "speaker": "A"
+  },
+  {
+   "word": "viralized.",
+   "start": 13.86,
+   "end": 14.9,
+   "speaker": "A"
+  },
+  {
+   "word": "Since",
+   "start": 15.5,
+   "end": 15.62,
+   "speaker": "A"
+  },
+  {
+   "word": "I've",
+   "start": 15.62,
+   "end": 15.82,
+   "speaker": "A"
+  },
+  {
+   "word": "started",
+   "start": 15.82,
+   "end": 16.02,
+   "speaker": "A"
+  },
+  {
+   "word": "using",
+   "start": 16.02,
+   "end": 16.34,
+   "speaker": "A"
+  },
+  {
+   "word": "I've",
+   "start": 16.34,
+   "end": 16.62,
+   "speaker": "A"
+  },
+  {
+   "word": "more",
+   "start": 16.62,
+   "end": 16.74,
+   "speaker": "A"
+  },
+  {
+   "word": "than",
+   "start": 16.74,
+   "end": 16.9,
+   "speaker": "A"
+  },
+  {
+   "word": "tripled",
+   "start": 16.9,
+   "end": 17.4,
+   "speaker": "A"
+  },
+  {
+   "word": "my",
+   "start": 17.4,
+   "end": 17.64,
+   "speaker": "A"
+  },
+  {
+   "word": "followers",
+   "start": 17.64,
+   "end": 18.02,
+   "speaker": "A"
+  },
+  {
+   "word": "but",
+   "start": 18.02,
+   "end": 18.3,
+   "speaker": "A"
+  },
+  {
+   "word": "the",
+   "start": 18.3,
+   "end": 18.52,
+   "speaker": "A"
+  },
+  {
+   "word": "biggest",
+   "start": 18.52,
+   "end": 18.78,
+   "speaker": "A"
+  },
+  {
+   "word": "difference",
+   "start": 18.78,
+   "end": 19.14,
+   "speaker": "A"
+  },
+  {
+   "word": "has",
+   "start": 19.14,
+   "end": 19.32,
+   "speaker": "A"
+  },
+  {
+   "word": "been",
+   "start": 19.32,
+   "end": 19.5,
+   "speaker": "A"
+  },
+  {
+   "word": "the",
+   "start": 19.5,
+   "end": 19.66,
+   "speaker": "A"
+  },
+  {
+   "word": "type",
+   "start": 19.66,
+   "end": 20.02,
+   "speaker": "A"
+  },
+  {
+   "word": "of",
+   "start": 20.02,
+   "end": 20.16,
+   "speaker": "A"
+  },
+  {
+   "word": "accounts",
+   "start": 20.16,
+   "end": 20.48,
+   "speaker": "A"
+  },
+  {
+   "word": "following",
+   "start": 20.48,
+   "end": 20.92,
+   "speaker": "A"
+  },
+  {
+   "word": "me.",
+   "start": 20.92,
+   "end": 21.22,
+   "speaker": "A"
+  },
+  {
+   "word": "I'm",
+   "start": 21.66,
+   "end": 21.84,
+   "speaker": "A"
+  },
+  {
+   "word": "getting",
+   "start": 21.84,
+   "end": 22.02,
+   "speaker": "A"
+  },
+  {
+   "word": "more",
+   "start": 22.02,
+   "end": 22.38,
+   "speaker": "A"
+  },
+  {
+   "word": "relevant",
+   "start": 22.38,
+   "end": 22.9,
+   "speaker": "A"
+  },
+  {
+   "word": "followers",
+   "start": 22.9,
+   "end": 23.36,
+   "speaker": "A"
+  },
+  {
+   "word": "particularly",
+   "start": 23.36,
+   "end": 23.82,
+   "speaker": "A"
+  },
+  {
+   "word": "here",
+   "start": 23.82,
+   "end": 24.34,
+   "speaker": "A"
+  },
+  {
+   "word": "in",
+   "start": 24.34,
+   "end": 24.48,
+   "speaker": "A"
+  },
+  {
+   "word": "Australia",
+   "start": 24.48,
+   "end": 24.84,
+   "speaker": "A"
+  },
+  {
+   "word": "who",
+   "start": 24.84,
+   "end": 25.26,
+   "speaker": "A"
+  },
+  {
+   "word": "are",
+   "start": 25.26,
+   "end": 25.42,
+   "speaker": "A"
+  },
+  {
+   "word": "actually",
+   "start": 25.42,
+   "end": 25.72,
+   "speaker": "A"
+  },
+  {
+   "word": "interested",
+   "start": 25.72,
+   "end": 26.3,
+   "speaker": "A"
+  },
+  {
+   "word": "in",
+   "start": 26.3,
+   "end": 26.54,
+   "speaker": "A"
+  },
+  {
+   "word": "what",
+   "start": 26.54,
+   "end": 26.7,
+   "speaker": "A"
+  },
+  {
+   "word": "I'm",
+   "start": 26.7,
+   "end": 26.86,
+   "speaker": "A"
+  },
+  {
+   "word": "creating.",
+   "start": 26.86,
+   "end": 27.32,
+   "speaker": "A"
+  },
+  {
+   "word": "As",
+   "start": 28.12,
+   "end": 28.44,
+   "speaker": "A"
+  },
+  {
+   "word": "a",
+   "start": 28.44,
+   "end": 28.56,
+   "speaker": "A"
+  },
+  {
+   "word": "creator",
+   "start": 28.56,
+   "end": 28.96,
+   "speaker": "A"
+  },
+  {
+   "word": "and",
+   "start": 28.96,
+   "end": 29.28,
+   "speaker": "A"
+  },
+  {
+   "word": "a",
+   "start": 29.28,
+   "end": 29.4,
+   "speaker": "A"
+  },
+  {
+   "word": "freelancer",
+   "start": 29.4,
+   "end": 29.88,
+   "speaker": "A"
+  },
+  {
+   "word": "I",
+   "start": 29.88,
+   "end": 30.04,
+   "speaker": "A"
+  },
+  {
+   "word": "don't",
+   "start": 30.04,
+   "end": 30.22,
+   "speaker": "A"
+  },
+  {
+   "word": "just",
+   "start": 30.22,
+   "end": 30.34,
+   "speaker": "A"
+  },
+  {
+   "word": "want",
+   "start": 30.34,
+   "end": 30.52,
+   "speaker": "A"
+  },
+  {
+   "word": "a",
+   "start": 30.52,
+   "end": 30.6,
+   "speaker": "A"
+  },
+  {
+   "word": "bigger",
+   "start": 30.6,
+   "end": 30.82,
+   "speaker": "A"
+  },
+  {
+   "word": "number",
+   "start": 30.82,
+   "end": 31.1,
+   "speaker": "A"
+  },
+  {
+   "word": "for",
+   "start": 31.1,
+   "end": 31.34,
+   "speaker": "A"
+  },
+  {
+   "word": "vanity",
+   "start": 31.34,
+   "end": 31.68,
+   "speaker": "A"
+  },
+  {
+   "word": "metrics.",
+   "start": 31.68,
+   "end": 32.26,
+   "speaker": "A"
+  },
+  {
+   "word": "I",
+   "start": 32.72,
+   "end": 32.88,
+   "speaker": "A"
+  },
+  {
+   "word": "want",
+   "start": 32.88,
+   "end": 33.02,
+   "speaker": "A"
+  },
+  {
+   "word": "an",
+   "start": 33.02,
+   "end": 33.14,
+   "speaker": "A"
+  },
+  {
+   "word": "audience",
+   "start": 33.14,
+   "end": 33.48,
+   "speaker": "A"
+  },
+  {
+   "word": "that",
+   "start": 33.48,
+   "end": 33.78,
+   "speaker": "A"
+  },
+  {
+   "word": "actually",
+   "start": 33.78,
+   "end": 34.16,
+   "speaker": "A"
+  },
+  {
+   "word": "makes",
+   "start": 34.16,
+   "end": 34.42,
+   "speaker": "A"
+  },
+  {
+   "word": "sense",
+   "start": 34.42,
+   "end": 34.76,
+   "speaker": "A"
+  },
+  {
+   "word": "for",
+   "start": 34.76,
+   "end": 34.98,
+   "speaker": "A"
+  },
+  {
+   "word": "what",
+   "start": 34.98,
+   "end": 35.12,
+   "speaker": "A"
+  },
+  {
+   "word": "I",
+   "start": 35.12,
+   "end": 35.24,
+   "speaker": "A"
+  },
+  {
+   "word": "do.",
+   "start": 35.24,
+   "end": 35.48,
+   "speaker": "A"
+  },
+  {
+   "word": "So",
+   "start": 36.18,
+   "end": 36.4,
+   "speaker": "A"
+  },
+  {
+   "word": "if",
+   "start": 36.4,
+   "end": 36.54,
+   "speaker": "A"
+  },
+  {
+   "word": "you're",
+   "start": 36.54,
+   "end": 36.76,
+   "speaker": "A"
+  },
+  {
+   "word": "an",
+   "start": 36.76,
+   "end": 36.84,
+   "speaker": "A"
+  },
+  {
+   "word": "Aussie",
+   "start": 36.84,
+   "end": 37.08,
+   "speaker": "A"
+  },
+  {
+   "word": "creator,",
+   "start": 37.08,
+   "end": 37.56,
+   "speaker": "A"
+  },
+  {
+   "word": "freelancer",
+   "start": 38.1,
+   "end": 38.56,
+   "speaker": "A"
+  },
+  {
+   "word": "or",
+   "start": 38.56,
+   "end": 38.74,
+   "speaker": "A"
+  },
+  {
+   "word": "small",
+   "start": 38.74,
+   "end": 39.04,
+   "speaker": "A"
+  },
+  {
+   "word": "business",
+   "start": 39.04,
+   "end": 39.4,
+   "speaker": "A"
+  },
+  {
+   "word": "trying",
+   "start": 39.4,
+   "end": 39.9,
+   "speaker": "A"
+  },
+  {
+   "word": "to",
+   "start": 39.9,
+   "end": 40.1,
+   "speaker": "A"
+  },
+  {
+   "word": "grow",
+   "start": 40.1,
+   "end": 40.28,
+   "speaker": "A"
+  },
+  {
+   "word": "on",
+   "start": 40.28,
+   "end": 40.4,
+   "speaker": "A"
+  },
+  {
+   "word": "Instagram",
+   "start": 40.4,
+   "end": 40.66,
+   "speaker": "A"
+  },
+  {
+   "word": "I",
+   "start": 40.66,
+   "end": 41.16,
+   "speaker": "A"
+  },
+  {
+   "word": "definitely",
+   "start": 41.16,
+   "end": 41.82,
+   "speaker": "A"
+  },
+  {
+   "word": "recommend",
+   "start": 41.82,
+   "end": 42.28,
+   "speaker": "A"
+  },
+  {
+   "word": "giving",
+   "start": 42.28,
+   "end": 42.58,
+   "speaker": "A"
+  },
+  {
+   "word": "viralized",
+   "start": 42.58,
+   "end": 43.3,
+   "speaker": "A"
+  },
+  {
+   "word": "a",
+   "start": 43.3,
+   "end": 43.4,
+   "speaker": "A"
+  },
+  {
+   "word": "go.",
+   "start": 43.4,
+   "end": 43.6,
+   "speaker": "A"
+  }
+ ]
+}

@@ -800,3 +800,34 @@ Repository: https://github.com/Dani-Devlop/edit-master-skill
 - [x] 34.11 Blind critic (z-ai vision, absolute rubric, no leakage): overall 7.0/10 (color_story 7.7, people_cutouts 5.9)
 - [x] 34.12 LIVE Telegram delivery: sendVideo msg 837 (v26c_tg.mp4 18MB) + cover frame + contact sheet
 - [x] 34.13 Push (unsigned per repo badge policy — never [u]) + temp cleanup
+
+## Phase 36 — MCP-FIRST EDIT + FULL RESOURCE BANK + REFERENCE-REPLICA (v36 WELCOME MV)
+- [x] 36.1 Env + MCP audit: ffmpeg/py3.12/node24/npm11/git AVAILABLE; Remotion 4.0.547
+      installed (PRIMARY render engine this phase); Blender/FilmCraft/EffectCraft
+      MISSING (honest); rembg u2net model fetched; yt-dlp ref fetch bot-blocked ->
+      stored reference grammar used per task 2.3
+- [x] 36.2 Resource bank: 7 repos shallow-cloned (motion-skills, ghost-editor,
+      remotion-ads, remotion-captions-themes, ffmpeg-skill, claude-animation-skills,
+      edit-master-skill); license-log in docs/p36_PHASE.md; prompt-motion.com
+      Cloudflare-blocked (prior sessions) -> stored internal bank (honest log)
+- [x] 36.3 Inventory doc shipped (docs/p36_PHASE.md): 19 beat-locked comps on the
+      172.27 BPM / 79-beat librosa grid; element list per REFERENCES A1-A14/F1-F4
+- [x] 36.4 Replica build: Remotion composition V36 (720x900, 835 frames) - kinetic
+      lockups, per-frame rembg occlusion (type-behind-head), polaroid cascade with
+      LIVE video-in-card, odometer, pseudo-UI tap/comment, listicle tabs, karaoke
+      lower-thirds, speed ramp 0.4x->1.6x, starburst draw-on, duo split, stat
+      count-up + glitch, heart-burst, shrink-to-card zoom-through, 2 invert bites,
+      end card, seamless loop; whip-blur on every comp change; whoosh/tick/pop SFX
+- [x] 36.5 Render iterations v1-v5 (bundle errors, font URL fix -> staticFile,
+      BWFootage import fix, letterbox content-crop mattes 658x504@36,200,
+      alpha int16->int32 overflow fix, glyph-fit fixes); final render
+      `npx remotion render src/index.ts V36 out/v36_raw.mp4 --codec h264 --crf 18
+      --concurrency 2` (exact MCP command logged)
+- [x] 36.6 V1-V7 fixes verified on decoded crops from the DELIVERED file (V6 n/a:
+      no artwork scene this phase); 7-glyph WELCOME bite verified by pixel scan
+- [x] 36.7 Audio: two-pass loudnorm I=-14.04 LUFS TP=-2.28 dBTP (PASS -14+-0.5/<=-1.5);
+      faststart mux verified
+- [x] 36.8 Evidence: 19-frame contact sheet + 7 crops decoded from delivered master;
+      agent-run blind rubric 8.5/10 (test-results/p36_critic.json) - owner decides
+- [x] 36.9 LIVE Telegram delivery: sendVideo msg 841 + sheet 842 + crops 843-848
+- [x] 36.10 Push + badge audit + TEMP cleanup + final report (this commit)

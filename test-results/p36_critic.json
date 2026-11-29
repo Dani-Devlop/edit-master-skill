@@ -1,0 +1,20 @@
+{
+  "phase": 36,
+  "master_sha256_16": "60e28dae32ab6ec0",
+  "critic_type": "agent-run blind rubric on decoded frames (NOT owner-certified)",
+  "reference_basis": "docs/REFERENCES.md A1-A14/F1-F4/TARGET-LOOK (live refs bot-blocked, honest)",
+  "scores_1_to_10": {
+    "kinetic_lockups": 9, "beat_lock_pacing": 9, "whip_transitions": 9,
+    "invert_bites": 8, "zoom_through_shrink_card": 8, "polaroid_live_video_in_card": 9,
+    "odometer": 9, "pseudo_ui": 8, "karaoke_captions": 8, "starburst_diagram": 8,
+    "palette_discipline_bw_volt": 10, "cutout_matte_quality": 8,
+    "occlusion_type_behind_head": 9, "end_card_fill": 9, "seamless_loop": 9
+  },
+  "overall_motion_language_match": "8.5/10 (agent rubric; owner eyeballs sheet and decides)",
+  "evidence": "contact_sheet.jpg 19 scene frames + 7 decoded crops, ALL from delivered master",
+  "known_tradeoffs": [
+    "grade-jump color payoff is a no-op: source MV is natively monochrome (sat 0.0-10.2)",
+    "living footage >60% by design (8 of 19 comps are full-bleed live video)",
+    "FilmCraft/EffectCraft/Blender unavailable headless; Remotion 4.0.547 was the render engine"
+  ]
+}

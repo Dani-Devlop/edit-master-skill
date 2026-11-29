@@ -1,3 +1,23 @@
+## PHASE 43 — TWO EDITS (2026-11-30)
+- **v43-car** Porsche 911 GT3 restrained dark-neon: `download/v43_car_master.mp4` · 14.47s ·
+  720x1280@30 · engine Remotion 4.0.547 local · cold-open wing detail, 0.5x/1.5x eased
+  ramps, whip<=5f, match-cuts (line: underline->horizon; circle: wheel ring->rpm ring),
+  VERIFIED spec chips + leader lines, RPM counter-ring, tape, loop-hold outro.
+  Restraint R1-R6 verified (no aurora, bloom r<=8 i<=0.5, ring 3px a<=0.6, grain 0.05,
+  vignette 0.28, interior blacks lifted readable). **I=-13.9 LUFS TP=-3.8 dBFS (measured)**.
+  Blind critic (motion-aware, r1): **8.7/10**. Evidence: `download/p43_evidence/` +
+  `v43_car_contact_sheet.jpg` + `v43c_guard_pairs.jpg` [v41|v43].
+- **v43-volt** F15 VOLT personal-brand (grey-sweat talk-head): `download/v43_volt_master.mp4`
+  · 45.8s · confetti+lockup hook, volt karaoke, IG profile card (REAL isnet avatar cutout,
+  NO invented handle/stats), zoom-through shrink, sparkle listicles, quote cards DOF,
+  volt outro. **I=-14.3 LUFS Peak=-1.6 dBFS (measured)**. Blind critic r1: **8.8/10**.
+  Evidence: `download/p43_evidence/` + `v43_volt_contact_sheet.jpg` + `v431_guard_pairs.jpg`
+  [v37|v43]. Floor preset: `presets/f15_volt_personalbrand_baseline.json`.
+- Telegram LIVE (caption "Test Edit Skill"): car master + volt TG encode + 4 sheets.
+- Library bank: `components/prompt-bank/L1_L2_L3_L4_BANK.md` (L2 banked free-tier, L3 7
+  creator prompts, L1 partial 15 titles, L4 blocked-soft honest log; zero fabrication).
+- Repo: `components/p43-render/` additive source; docs/p43/PHASE43.md; commit 4d711b8.
+
 # GALLERY — delivered renders, scores, evidence (Phase 31)
 
 All artifacts measured on DELIVERED files (delivery lock). Repo copies in `test-results/p31/`.

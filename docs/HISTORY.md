@@ -1,3 +1,19 @@
+## PHASE 43 (2026-11-30) — two edits + pair libraries
+- Two-edit phase: Porsche 911 GT3 (repo-stored raw reused, restrained dark-neon per
+  R1-R6; speed ramps 0.5x/1.5x via per-segment Remotion Sequences — startFrom maps
+  1:1 only inside per-seg Sequences, NOT on a global timeline) and grey-sweat
+  talk-head in learned F15 VOLT style (real isnet avatar; NO invented identity data —
+  card keeps shape with transcript-only niche/bio).
+- F15 style trigger added to SKILL.md (single-speaker personal-brand/agency/hiring
+  promo => volt personal-brand). Floor preset registered.
+- L1-L4 prompt-video pair libraries banked with honest availability log (L4 blocked);
+  prompts used as vocabulary only; replica tests passed with stop-loss 0.
+- Lesson: ebur128 'Peak' is sample peak — loudnorm dynamic pass undershoots ~0.8 LU;
+  compensate target then verify (volt: target -13.2 -> measured -14.3).
+- Lesson: wheel-ring accent must be windowed to the correct seg index (segAt off-by-one
+  silently draws on the wrong shot — QA stills caught it).
+- ROTATE tokens after session (standing rule).
+
 # HISTORY — edit-master-skill (Phase 31 boot; compiled from session history + repo truth)
 
 Owner: Dani (GitHub **Dani-Devlop**) · Branch: main only · Tokens silent · MIT.

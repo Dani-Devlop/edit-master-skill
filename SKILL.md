@@ -25,6 +25,26 @@ Mission: turn raw footage, a raw idea, or an existing video into an edit that
 somebody finishes. Nothing invented, nothing vague, nothing that sounds like a
 brand wrote it.
 
+## Quality floors (binding)
+
+- **v36 = MV floor** (`presets/v36_baseline.json`, sha `60e28dae32ab6ec0`,
+  blind critic 8.5/10). **v37 = talking-head floor**
+  (`presets/v37_talkinghead_baseline.json`, sha `30499677fc73bc6f`).
+- **Edit like v36/v37**: every future render matches or exceeds these masters
+  on captions, shadows, palette, fit, faces, and motion. The proven pipeline
+  (`docs/PROVEN_RECIPE.md`) is the FLOOR; new tools are ADDITIVE only
+  (`components/adopted/<name>/`, never overwrite `components/p37-render/`).
+- **Regression guard**: before delivery, side-by-side [floor baseline | new];
+  if new is worse on any axis → FIX or REVERT to the proven recipe. Never ship
+  worse than v37.
+- **Motion-aware critic** (round scoring): score frame-PAIRS and deltas between
+  adjacent frames (entrance/exit motion, camera moves, easing feel), not stills
+  alone; include audio cues (SFX placement, ducking, loudness) in the rubric.
+  Iterate to >=8/10 motion-language match; stop-loss 2 rounds per method, then
+  swap method. Evidence-or-INVALID: every pass claim ships a decoded crop from
+  the delivered master. OWNER eyeballs the contact sheet and decides.
+
+
 ## How to use with any agent
 
 - **Claude Code / Codex / Cursor / Gemini CLI:** clone this repo and copy

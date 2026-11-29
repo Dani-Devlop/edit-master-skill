@@ -1,0 +1,43 @@
+{
+  "$schema": "baseline-registration",
+  "phase": 39,
+  "registered_utc": "2026-11-29",
+  "name": "v37_talkinghead_baseline",
+  "role": "REFERENCE QUALITY FLOOR for all future TALKING-HEAD / podcast edits; target = the IG/YT reference look (side-by-side motion-language match >= 8/10)",
+  "master": {
+    "file": "v37_master.mp4 (delivered to owner via Telegram, caption 'Test Edit Skill')",
+    "sha256_16": "30499677fc73bc6f",
+    "duration_s": 81.97,
+    "format": "H.264 720x1280@30, opaque, no alpha/WebM",
+    "loudness_measured": "I = -14.5 LUFS, TP = -1.7 dBFS, LRA 4.3 (ebur128 on delivered file; contract -14+/-0.5, TP<=-1.5 MET)",
+    "critic": "5/10 blind agent rubric round 2 on decoded frames (r1 4.9 -> r2 5.0); residual items are owner-decision (see docs/p37/PHASE37.md)"
+  },
+  "engine": {
+    "primary": "Remotion 4.0.547 (chrome-headless-shell 158) — ALL motion/transitions/UI",
+    "audio": "ffmpeg 7.1.5 loudnorm 2-pass + limiter; faster-whisper 1.2.1 small int8 313 words + KMeans(2) MFCC+YIN diarization",
+    "evidence": "PIL contact sheets / [source|ours] pairs / crops decoded from delivered master",
+    "fallback_chain": "Remotion > Blender > FilmCraft > EffectCraft > HyperFrames > Playwright > PIL (honest logging; never claim an engine that did not run)"
+  },
+  "techniques_locked": [
+    "T1 cold-open hook: 'No action gets taken. / No execution.' (src 15.5-17.0s) replayed at t=0 + kinetic lockup, no logo/intro",
+    "T2 two-font karaoke captions: Inter 800 body + Playfair italic keywords, red active-word marker, blur-arrival, auto-fit 42/38/34, safe-zone y<=980 + bottom scrim (IG UI zone)",
+    "T3 voice-attribution lower-thirds: NUNO 'EKKO ATHLETE — VOICE' (off-cam), JACOB 'EKKO ATHLETE'; source burned-in tags respected, duplicates rejected by V3",
+    "T4 camera: punch-in at every detected cut (cumulative zoom <=1.13), dutch -2.5deg hook + snap-back, face-track reframe, no dead space above head",
+    "T5 scene logic: 15 scenes / 80s, visual change at every beat; static talking-head never >3s without change",
+    "T6 pseudo-UI: listicle rhombus+bars, TALK->DO before/after, 0->100% ACTION counter ring, DM/comment bubbles (near-verbatim transcript)",
+    "T7 pattern interrupt at garbled overlap (64.3-67.3s): desat 80% + audio duck + push-in + snap-back flash",
+    "T8 full-screen quote scene (camera-track) + thesis graph (glowing grid; staying-pain bar = red/high semantics)",
+    "T9 cue-sheet 31 synthesized SFX (impact/whoosh/pop/tick/riser) + ambient bed, speech-duck; loudnorm measured on final",
+    "T10 natural grade + grain/halation/vignette (tamed), single accent #E00000, source brand outro zoom 2.3x + seamless loop"
+  ],
+  "visual_fixes_v1_v7": {
+    "V1": "alpha_composite soft contact shadows on every composited element",
+    "V2": "invert accent only on single accent (#E00000), no leakage",
+    "V3": "NO internal/spec labels; no duplicate source burned-in tags",
+    "V4": "caption auto-fit, no clipped glyphs, OCR-readable",
+    "V5": "no accent pixels/marks on faces",
+    "V6": "artwork/brand assets keep original color (exempt from accent lock)",
+    "V7": "clean cutout mattes, correct contact shadows"
+  },
+  "acceptance_contract": "EVERY claimed fix/pass ships a decoded-frame crop from the delivered master; no crop = INVALID. Contact sheet (1 frame/scene) + master shipped. Motion-aware blind critic scores frame-PAIRS/deltas + audio cues; OWNER eyeballs sheet and decides. No self-declared gate numbers. Loudness/loop/beat-lock measured, not asserted."
+}

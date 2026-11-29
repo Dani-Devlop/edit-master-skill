@@ -92,3 +92,16 @@ keyframes each, no internal labels. Captons: "Test Edit Skill — preset <genre>
 - blind critic stills rubric: r1 4.9 → r2 5.0 (2 render iterations; residual items owner-decision,
   see docs/p37/PHASE37.md); single-accent discipline + natural grade scored 8 by critic
 - evidence: docs/p37/evidence/ (15-scene contact sheet, [source|ours] pairs, 11 V-fix crops)
+
+## PHASE 39 — floors locked + regression guard (STEP 0)
+- v37 master sha256:30499677fc73bc6f (81.97s) registered in
+  `presets/v37_talkinghead_baseline.json` as the talking-head FLOOR;
+  v36 sha256:60e28dae32ab6ec0 remains the MV floor. `docs/PROVEN_RECIPE.md`
+  = immutable proven pipeline (M2); new tools additive-only (M3).
+- Motion-aware critic defined (SKILL.md "Quality floors"): frame-PAIRS/deltas
+  + audio cues; target >=8/10 vs refs; stop-loss 2/method.
+- Owner verdicts: v36 sheet eyeballed OK (critic 8.5). v37 verdicts PENDING on
+  the recorded owner-decision items (outro CTA/handle invention, voice-tag
+  grammar, stills-only motion polish) — no verdict fabricated; v39 must clear
+  the M4 regression guard vs v37 on every axis before owner eyeball.
+- CI disabled: .github/workflows removed; pushes trigger nothing (NO-RUN/NO-CI).

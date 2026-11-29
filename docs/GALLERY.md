@@ -115,3 +115,15 @@ keyframes each, no internal labels. Captons: "Test Edit Skill — preset <genre>
   v37: no axis regressed; captions/kinetic/ui/scene-logic/motion all improved
 - evidence: docs/p39/PHASE39.md, v39_contact_sheet, v39_guard_pairs, 16 decoded crops;
   owner verdict PENDING (owner eyeballs and decides post/iterate)
+
+## v39.1 polish re-render (PHASE 41 STEP 0)
+- master 81.91s `sha256:d51b9fc62e45ca2c` · Remotion 4.0.547 (3-chunk, 2-core)
+- loudness MEASURED on final AAC: **I=-13.7 LUFS / TP=-2.4 dBFS** (contract met)
+- Ph40 P1-P5 verified by decoded crops from the delivered master:
+  P1 hook = upper-third lockup, no card over face/mic, no full-frame red wash ·
+  P2 scrambles decode <=0.4s (12f), held frames OCR-clean, garble mid-transition only ·
+  P3 F2 phone card prefilled (typewriter + DM-reply rows from ~0.6-1.2s), F3 maroon
+  world filled (pixel grid + [SAME]/[CHANGE] chips from frame 1) ·
+  P4 karaoke plate dark+white on light worlds · P5 quote/graph margins + labels legible
+- M4 regression guard [proven r2 | v39.1 r3]: 0 regressions; hook/F2-fill/F3-fill
+  axes improved; outro EKKO CAST clean

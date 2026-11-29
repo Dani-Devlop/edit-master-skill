@@ -30,7 +30,11 @@ brand wrote it.
 - **v36 = MV floor** (`presets/v36_baseline.json`, sha `60e28dae32ab6ec0`,
   blind critic 8.5/10). **v37 = talking-head floor**
   (`presets/v37_talkinghead_baseline.json`, sha `30499677fc73bc6f`).
-- **Edit like v36/v37**: every future render matches or exceeds these masters
+  **v39 = ref-style floor** (`presets/v39_refstyle_baseline.json`,
+  sha `d51b9fc62e45ca2c`, F1-F4 world palettes + scramble/tape/mascots/chips
+  vocabulary on the v37 playbook).
+- **Edit like v36/v37** (talking-head/MV) **or like v39** (reference-style
+  briefs): every future render matches or exceeds these masters
   on captions, shadows, palette, fit, faces, and motion. The proven pipeline
   (`docs/PROVEN_RECIPE.md`) is the FLOOR; new tools are ADDITIVE only
   (`components/adopted/<name>/`, never overwrite `components/p37-render/`).

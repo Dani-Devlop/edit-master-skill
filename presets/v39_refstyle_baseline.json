@@ -1,0 +1,37 @@
+{
+  "$schema": "baseline-registration",
+  "phase": 39,
+  "registered_utc": "2026-11-30",
+  "name": "v39_refstyle_baseline",
+  "role": "REF-STYLE quality FLOOR (4-quadrant reference families F1-F4 grafted onto the proven talking-head pipeline); any ref-style render must match or exceed v39 on worlds/scramble/tape/mascots/chips axes",
+  "master": {
+    "file": "download/v39_master.mp4",
+    "sha256_16": "d51b9fc62e45ca2c",
+    "duration_s": 81.91,
+    "format": "H.264 720x1280@30, opaque, no alpha/WebM",
+    "loudness": "I=-13.7 LUFS / TP=-2.4 dBFS (measured on final AAC)",
+    "polish": "Ph40 P1-P5 applied (PHASE 41): hook upper-third lockup (no card over face/mic, no full-frame wash), scramble decode <=0.4s with clean held frames, F2/F3 world voids filled from frame 1, karaoke plate contrast verified; render source = components/p39-render/src/refkit.tsx"
+  },
+  "engine": {
+    "primary": "Remotion 4.0.547",
+    "base": "proven v37 pipeline (components/p37-render, untouched) + additive refkit (components/p39-render/src/refkit.tsx)",
+    "helpers": "histmap (spring_pop / smootherstep / alpha_composite / auto-fit / sparse foley / keyframe QA)"
+  },
+  "worlds_locked": [
+    "F1 WHITE+VOLT: highlighter tape, PIXEL/MONO scramble-decode lockup, volt brackets, pixel-heart+tape, yellow pixel confetti",
+    "F2 BLUE: phone-UI glass card, app-icon tiles + arrow chip, orb, orbit cards, typewriter + DM-reply pseudo-UI",
+    "F3 DARK-RED: pixel/terminal white scramble, pixel starburst nodes, white brackets, pixel-grid backdrop, [SAME]/[CHANGE] chips",
+    "F4 WHITE+PINK: word odometer, black-white mascot blobs + row, pink scribble ring, strikethrough headline",
+    "center brand badge; whip/blur world transitions (no hard cuts); easing spring_pop + smootherstep"
+  ],
+  "discipline": [
+    "ONE accent color per scene world",
+    "scramble decode <= 0.4s, held/final frames clean OCR-readable, garble only mid-transition",
+    "no empty world/card region > 0.5s (content from frame 1)",
+    "karaoke plate high-contrast on light worlds (dark+white or white+dark)",
+    "mascots are semantic accents, NEVER on faces",
+    "pseudo-UI DM/comment preserved from v37 playbook",
+    "loudnorm -14 +/-0.5 LUFS, TP <= -1.5 (measured), natural grade on footage"
+  ],
+  "acceptance_contract": "evidence-or-invalid crops + [ref|proven|new] contact sheet + M4 regression guard side-by-side [proven | new] before delivery; owner eyeball decides."
+}

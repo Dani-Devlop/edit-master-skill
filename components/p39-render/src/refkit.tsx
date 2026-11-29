@@ -38,7 +38,7 @@ const rnd = (seed: number) => {
 // F1 scramble-decode: letters resolve left->right within dur frames (<=0.6s = 18f)
 export const ScrambleText: React.FC<{
   text: string; f0: number; dur?: number; style?: React.CSSProperties;
-}> = ({ text, f0, dur = 18, style }) => {
+}> = ({ text, f0, dur = 12, style }) => { // P2: decode <=0.4s (12f @30fps)
   const f = useCurrentFrame();
   if (f < f0) return null;
   const chars = "!<>-_\\/[]{}=+*^?#";
@@ -296,8 +296,8 @@ const PhoneGlass: React.FC<{ f0: number }> = ({ f0 }) => {
   const f = useCurrentFrame();
   const s = popScale(f, f0, 16);
   const line = "you're the most ambitious guy in the world".split(" ");
-  const typeF = f0 + 110; // 19.2s typewriter start (0.125s/word = ~4f)
-  const shown = Math.floor(clamp((f - typeF) / 4, 0, line.length));
+  const typeF = f0 + 18; // P3: content within 0.5s of card entry (no void)
+  const shown = Math.floor(clamp((f - typeF) / 3, 0, line.length));
   const orb = 1 + Math.sin(f * 0.07) * 0.03;
   return (
     <div style={{
@@ -305,6 +305,7 @@ const PhoneGlass: React.FC<{ f0: number }> = ({ f0 }) => {
       background: "rgba(255,255,255,0.09)", border: "2.5px solid rgba(150,185,255,0.55)",
       borderRadius: 34, backdropFilter: "blur(7px)", transform: `scale(${s})`,
       boxShadow: "0 26px 60px rgba(0,0,0,0.45)", padding: "26px 30px",
+      display: "flex", flexDirection: "column", alignItems: "stretch",
     }}>
       <div style={{ display: "flex", justifyContent: "center", gap: 8, marginBottom: 18 }}>
         {[0, 1, 2].map((i) => <div key={i} style={{ width: 7, height: 7, borderRadius: 4, background: "rgba(220,232,255,0.6)" }} />)}
@@ -317,25 +318,44 @@ const PhoneGlass: React.FC<{ f0: number }> = ({ f0 }) => {
         }} />
       </div>
       <div style={{ width: 140, height: 3, borderRadius: 2, background: `${BLUE}66`, margin: "0 auto 16px" }} />
-      <div style={{ minHeight: 150 }}>
+      <div style={{ minHeight: 148 }}>
         {shown > 0 && (
           <div style={{ fontFamily: INTER, fontWeight: 800, fontSize: 34, color: BLUE_INK, lineHeight: 1.3, textAlign: "left" }}>
             {line.slice(0, shown).map((wd, i) => (
               <span key={i} style={{
-                background: i >= shown - 1 && f < typeF + line.length * 4 + 10 ? `${BLUE}33` : "transparent",
+                background: i >= shown - 1 && f < typeF + line.length * 3 + 10 ? `${BLUE}33` : "transparent",
                 borderRadius: 6, padding: "0 5px", opacity: 0.96,
               }}>{wd} </span>
             ))}
           </div>
         )}
       </div>
+      {/* P3: DM-reply rows fill the card from ~1.2s - no empty region */}
+      {[
+        { f0: f0 + 46, txt: "so what do you do about it?", dim: true },
+        { f0: f0 + 58, txt: "you take action anyway.", dim: false },
+      ].map((r, i) => {
+        const rp = popOpacity(f, r.f0, 6);
+        if (rp <= 0) return null;
+        return (
+          <div key={i} style={{
+            alignSelf: r.dim ? "flex-start" : "flex-end", maxWidth: 280,
+            marginBottom: 10, opacity: rp * 0.95,
+            transform: `translateX(${(1 - rp) * (r.dim ? -18 : 18)}px)`,
+            background: r.dim ? "rgba(255,255,255,0.12)" : "rgba(216,243,74,0.14)",
+            border: r.dim ? "1.5px solid rgba(150,185,255,0.35)" : "1.5px solid rgba(216,243,74,0.55)",
+            borderRadius: "14px 14px 4px 14px", padding: "8px 14px",
+            fontFamily: INTER, fontWeight: 600, fontSize: 15, color: BLUE_INK,
+          }}>{r.txt}</div>
+        );
+      })}
       <div style={{ position: "absolute", bottom: 24, left: 30, display: "flex", gap: 14 }}>
-        <AppTile f0={f0 + 40} x={0} y={0} glyph="&#9889;" color={BLUE_INK} />
-        <AppTile f0={f0 + 50} x={88} y={0} glyph="&#9873;" color={BLUE_INK} />
+        <AppTile f0={f0 + 30} x={0} y={0} glyph="&#9889;" color={BLUE_INK} />
+        <AppTile f0={f0 + 36} x={88} y={0} glyph="&#9873;" color={BLUE_INK} />
         <div style={{
           position: "absolute", left: 176, top: 0, width: 74, height: 74, borderRadius: 18,
           background: ACCENT, display: "flex", alignItems: "center", justifyContent: "center",
-          transform: `scale(${popScale(f, f0 + 60, 12)})`, boxShadow: softShadow(20, 8, 0.4),
+          transform: `scale(${popScale(f, f0 + 42, 12)})`, boxShadow: softShadow(20, 8, 0.4),
         }}>
           <svg width={34} height={26} viewBox="0 0 34 26">
             <line x1={2} y1={13} x2={24} y2={13} stroke="#fff" strokeWidth={5} strokeLinecap="round" />
@@ -374,7 +394,7 @@ export const F2World: React.FC<{ f0: number; f1: number }> = ({ f0, f1 }) => (
       position: "absolute", left: 0, right: 0, top: 726, textAlign: "center",
       fontFamily: MONO, fontSize: 17, color: "rgba(220,232,255,0.85)", letterSpacing: 3,
     }}>
-      <ScrambleText text="THE MOST FRUSTRATING THING" f0={f0 + 16} dur={18} />
+      <ScrambleText text="THE MOST FRUSTRATING THING" f0={f0 + 16} dur={12} />
     </div>
   </WorldShell>
 );
@@ -399,7 +419,7 @@ export const F1World: React.FC<{ f0: number; f1: number }> = ({ f0, f1 }) => {
           fontFamily: ARCHIVO, fontSize: 96, color: INK_D, letterSpacing: -2, lineHeight: 1.02,
           transform: `scale(${g1})`, opacity: o1, textShadow: "0 3px 0 rgba(0,0,0,0.08)",
         }}>
-          <ScrambleText text="NO ACTION." f0={f0 + 8} dur={17} style={{ fontSize: 96 }} />
+          <ScrambleText text="NO ACTION." f0={f0 + 8} dur={12} style={{ fontSize: 96 }} />
         </div>
         <div style={{ marginTop: 26, fontFamily: PLAYFAIR, fontStyle: "italic", fontWeight: 600, fontSize: 34, color: INK_D }}>
           <Tape f0={f0 + 34} h={44}>on what you actually want to do</Tape>
@@ -495,15 +515,35 @@ export const F3World: React.FC<{ f0: number; f1: number }> = ({ f0, f1 }) => {
   const stripes = "repeating-linear-gradient(135deg, rgba(255,255,255,0.14) 0 10px, rgba(0,0,0,0.14) 10px 20px)";
   return (
     <WorldShell f0={f0} f1={f1} bg={`linear-gradient(170deg, ${MAROON_A} 0%, ${MAROON_B} 62%, #2C070B 100%)`}>
+      {/* P3: pixel-grid backdrop present from frame 1 - world never reads empty */}
+      <AbsoluteFill style={{
+        backgroundImage: "linear-gradient(rgba(255,255,255,0.07) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.07) 1px, transparent 1px)",
+        backgroundSize: "44px 44px", opacity: 0.8,
+      }} />
       <BrandBadge f0={f0 + 4} color={ACCENT} />
       <CornerBrackets f0={f0 + 4} color="rgba(255,255,255,0.85)" inset={26} />
       <PixelConfetti f0={f0 + 8} color="#FFFFFF" n={12} yMax={700} />
       <div style={{ position: "absolute", left: 0, right: 0, top: 236, textAlign: "center" }}>
         <div style={{ fontFamily: MONO, fontWeight: 700, fontSize: 58, color: "#FFFFFF", letterSpacing: 4 }}>
-          <ScrambleText text="THE PAIN" f0={f0 + 4} dur={13} />
+          <ScrambleText text="THE PAIN" f0={f0 + 4} dur={12} />
         </div>
         <div style={{ fontFamily: MONO, fontSize: 24, color: "rgba(255,255,255,0.75)", letterSpacing: 6, marginTop: 16 }}>
           <ScrambleText text="OF STAYING THE SAME" f0={f0 + 8} dur={12} />
+        </div>
+        {/* P3: bracket chips fill mid-band from frame 1 */}
+        <div style={{
+          display: "flex", justifyContent: "center", gap: 14, marginTop: 22,
+          fontFamily: MONO, fontSize: 15, letterSpacing: 3,
+        }}>
+          <span style={{
+            border: "2px solid rgba(255,255,255,0.55)", color: "rgba(255,255,255,0.8)",
+            padding: "7px 16px", borderRadius: 6, opacity: popOpacity(f, f0 + 2, 5),
+          }}>[ SAME ]</span>
+          <span style={{
+            border: "2px solid rgba(255,255,255,0.9)", color: "#FFFFFF",
+            background: "rgba(255,255,255,0.10)", padding: "7px 16px", borderRadius: 6,
+            opacity: popOpacity(f, f0 + 6, 5),
+          }}>[ CHANGE ]</span>
         </div>
       </div>
       <StarburstNodes f0={f0 + 18} cx={W / 2} cy={560} r={118} n={6} />
@@ -512,39 +552,38 @@ export const F3World: React.FC<{ f0: number; f1: number }> = ({ f0, f1 }) => {
   );
 };
 
-/* ============ HOOK39: proven lockup + F1 scramble-decode + legibility plate ============ */
+/* ============ HOOK39 (P1): upper-third lockup, NO card over face/mic, NO full-frame red wash.
+   P2: scramble decodes <=0.4s (12f); line2 resolves by f28 = 0.93s. ============ */
 export const Hook39: React.FC = () => {
   const f = useCurrentFrame();
   if (f > 48) return null;
   const s1 = popScale(f, 3, 12);
-  const s2 = popScale(f, 24, 12);
+  const s2 = popScale(f, 16, 12);
   const o1 = popOpacity(f, 3, 6);
-  const o2 = popOpacity(f, 24, 6);
+  const o2 = popOpacity(f, 16, 6);
   const out = smootherstep((f - 40) / 6);
+  const shadow = "0 6px 26px rgba(0,0,0,0.78), 0 2px 10px rgba(0,0,0,0.85), 0 0 2px rgba(0,0,0,0.9)";
   return (
-    <AbsoluteFill style={{ justifyContent: "center", alignItems: "center" }}>
+    <AbsoluteFill>
       <div style={{
-        transform: `rotate(-2.5deg)`, textAlign: "center",
-        background: "rgba(6,6,6,0.62)", borderRadius: 22, padding: "30px 44px 26px",
-        boxShadow: softShadow(44, 16, 0.6), backdropFilter: "blur(3px)",
+        position: "absolute", top: 104, left: 44, textAlign: "left",
+        transform: `rotate(-2.5deg)`,
       }}>
         <div style={{
-          fontFamily: ARCHIVO, fontSize: 74, color: INK, letterSpacing: -1,
+          fontFamily: ARCHIVO, fontSize: 72, color: INK, letterSpacing: -1,
           transform: `scale(${s1})`, opacity: o1 * (1 - out),
-          lineHeight: 1.05,
+          lineHeight: 1.05, textShadow: shadow, transformOrigin: "left center",
         }}>
-          NO <span style={{ color: ACCENT }}><ScrambleText text="ACTION." f0={3} dur={15} /></span>
+          NO <span style={{ color: ACCENT }}><ScrambleText text="ACTION." f0={3} dur={12} /></span>
         </div>
         <div style={{
-          fontFamily: ARCHIVO, fontSize: 60, color: INK, marginTop: 12, letterSpacing: -1,
+          fontFamily: ARCHIVO, fontSize: 58, color: INK, marginTop: 10, letterSpacing: -1,
           transform: `scale(${s2})`, opacity: o2 * (1 - out),
-          lineHeight: 1.05,
+          lineHeight: 1.05, textShadow: shadow, transformOrigin: "left center",
         }}>
-          NO <span style={{ color: ACCENT }}><ScrambleText text="EXECUTION." f0={24} dur={15} /></span>
+          NO <span style={{ color: ACCENT }}><ScrambleText text="EXECUTION." f0={16} dur={12} /></span>
         </div>
       </div>
-      {f < 5 && <AbsoluteFill style={{ background: ACCENT, opacity: f < 2 ? 0.5 : 0 }} />}
-      {f >= 24 && f < 27 && <AbsoluteFill style={{ background: ACCENT, opacity: f < 26 ? 0.45 : 0 }} />}
     </AbsoluteFill>
   );
 };

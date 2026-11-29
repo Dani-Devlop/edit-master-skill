@@ -1278,3 +1278,12 @@ scripts/p19_preset_mv_welcome.json.
 - HONEST VERDICTS: v26b master blind critic x3 median 7.2 (NO-PASS vs 8.5);
   LF6 replica-live vs raw source x3 median 7.2 (FAIL-honest; IG refs unreachable
   since 26.04 — match% never fabricated). 29/30 ledger IDs PASS.
+
+## Quality floor — v36 baseline (PHASE 37)
+
+**v36 is the reference quality FLOOR; all future renders match or exceed it; target =
+the IG/YT reference look (side-by-side >= 8/10).** Baseline registered in
+`presets/v36_baseline.json` (engine chain, histmap helpers, karaoke/pseudo-UI/
+zoom-through/polaroid techniques, loudnorm contract, V1-V7 visual fixes,
+evidence-or-invalid acceptance). Every render ships a contact sheet + decoded-frame
+crops from the delivered master; a claimed fix without a crop is INVALID.

@@ -1,0 +1,40 @@
+{
+  "$schema": "baseline-registration",
+  "phase": 37,
+  "registered_utc": "2026-11-29",
+  "name": "v36_baseline",
+  "role": "REFERENCE QUALITY FLOOR for all future renders; target = the IG/YT reference look (side-by-side motion-language match >= 8/10)",
+  "master": {
+    "file": "download/v36_master.mp4",
+    "sha256_16": "60e28dae32ab6ec0",
+    "duration_s": 27.84,
+    "format": "H.264 720x1280@30, opaque, no alpha/WebM",
+    "critic": "8.5/10 agent blind rubric on decoded frames (owner eyeballs sheet and decides)"
+  },
+  "engine": {
+    "primary": "Remotion 4.0.547 (MCP-first render pipeline, chrome-headless-shell)",
+    "helpers": "histmap (spring_pop / parabolic_hop / smootherstep / alpha_composite / auto-fit 34->28pt / foley 0.20-0.28 / keyframe-QA)",
+    "fallback_chain": "Remotion > Blender > FilmCraft > EffectCraft > HyperFrames > Playwright > PIL (PIL = last resort, logged honestly, V1-V7 applied)"
+  },
+  "techniques_locked": [
+    "beat-grid 172.27 BPM (music-video genre)",
+    "loudnorm -14 LUFS +/-0.5, TP <= -1.5 dB (measured on final master)",
+    "karaoke active-word highlighter captions",
+    "pseudo-UI (tap / comment / notification / heart)",
+    "zoom-through SHRINK-to-card transition",
+    "polaroid live-card (live video inside card)",
+    "kinetic lockups, counters/odometer, starburst diagrams, listicle UI",
+    "invert bite accent (single accent color only)",
+    "histmap alpha_composite contact shadows (NO black blobs / NO drag marks)"
+  ],
+  "visual_fixes_v1_v7": {
+    "V1": "soft elliptical contact shadows via alpha_composite on every composited element (incl. light-phase)",
+    "V2": "invert accent ONLY on volt/single accent - no blue tape/arrow/underline leakage",
+    "V3": "NO internal/spec labels ('volt only', 'scene_03', gate names) - content only",
+    "V4": "auto-fit typography 34->28pt, no edge-clipped glyphs, OCR-readable words",
+    "V5": "no accent pixels/marks on faces",
+    "V6": "public-domain artwork keeps original color (exempt from accent lock)",
+    "V7": "clean cutout mattes (isnet + alpha-levels), correct contact shadow, no torn blocks"
+  },
+  "acceptance_contract": "EVERY claimed fix/pass ships a decoded-frame crop from the delivered master; no crop = INVALID. Contact sheet (1 frame/scene) + master shipped. Blind critic scores motion-language; OWNER eyeballs sheet and decides. No self-declared gate numbers. Loudness/loop/beat-lock measured, not asserted."
+}

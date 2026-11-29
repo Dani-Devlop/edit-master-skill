@@ -77,3 +77,11 @@ keyframes each, no internal labels. Captons: "Test Edit Skill — preset <genre>
 - Supercut sheet 12 frames: median **6.2** (runs 6.3/6.2/5.5) — NO IG target refs
   reachable (P1/P2/P3 absent since ingest; yt-dlp bot-blocked since 26.04) → match%
   stays PENDING; nothing fabricated. selfcritic_supercut_x3.json
+
+## v36 baseline registration (PHASE 37, msg STEP 0)
+- v36 WELCOME MV master `sha256:60e28dae32ab6ec0` · 27.84s · 720x1280@30 · Remotion 4.0.547
+- blind critic (agent rubric on decoded frames): **8.5/10** overall motion-language match
+- `presets/v36_baseline.json` = registered quality FLOOR: all future renders match or
+  exceed v36; target = the IG/YT reference look (side-by-side >= 8/10)
+- engine chain locked: Remotion > Blender > FilmCraft > EffectCraft > HyperFrames >
+  Playwright > PIL (honest logging, never claim an engine that did not run)

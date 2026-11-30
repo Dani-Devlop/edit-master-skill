@@ -1,0 +1,52 @@
+{
+  "$schema": "baseline-registration",
+  "phase": 47,
+  "registered_utc": "2026-11-30",
+  "name": "v47_volt_facecard_baseline",
+  "role": "F1-F5 face-card system floor for personal-brand listicle edits: ONE live rounded card replaces static mini-card + bg-removed cutout (owner rejected pasted cutout look) — live footage keeps its own background and reads as a window, not a sticker.",
+  "master": {
+    "file": "download/v47_volt_facecard_master.mp4",
+    "duration_s": 45.73,
+    "frames": 1372,
+    "format": "H.264 720x1280@30, opaque, no alpha/WebM",
+    "engine": "Remotion 4.0.547 local ONLY (segments f451-651 + f979-1176 rebuilt; splice = ffmpeg split+concat, libx264 crf18)",
+    "audio": "v46 master audio stream COPIED (no re-render): -14.3 LUFS / TP -1.6 identical"
+  },
+  "face_element_F1": {
+    "primary": "LIVE ROUNDED CARD",
+    "one_per_canvas_scene": true,
+    "card": {
+      "width_ratio": 0.528,
+      "min_width_ratio": 0.40,
+      "radius_px": 24,
+      "tilt_deg": 2.0,
+      "ring": "volt 2px outer + 1px inner border",
+      "shadow": "soft alpha_composite drop shadow",
+      "background": "keeps its own live footage background — NEVER bg-removed",
+      "content": "live speaking motion so it reads as a window, not a sticker"
+    },
+    "zone": {
+      "safe_column_x": [0.145, 0.855],
+      "band_y": [0.62, 0.895],
+      "deep_bottom_keepout_y": 0.895,
+      "top_keepout_y": 0.14
+    },
+    "nametag": "'FROM THE EDIT DESK' tape OVERLAPS the card corner (never floats on blank canvas); single-draw micro-fix still awaiting owner approval"
+  },
+  "fallback_F2_cutout": {
+    "when": "card/list-row collision only",
+    "recipe": "2-3px feathered matte + alpha-levels; alpha_composite soft contact shadow ellipse; body may overflow the bottom edge (no hard waist cut line)"
+  },
+  "interaction_F3": {
+    "order": "face element enters FIRST (spring_pop), then presents rows",
+    "row_stagger_s": 0.8,
+    "on_each_row_pop": "card nod scale 1.0->1.03 + 10px lean toward that row + volt sparkle-trail to the measured row dot"
+  },
+  "no_regress_F5": {
+    "kept_from_v45": ["hook band y14-22%", "face-center zoom card", "sharp pills", "black-on-volt", "L2 pace"],
+    "kept_from_v46": ["BF fill band y65-89.5% every frame", "empty <=10% on canvas scenes (v47 measured 6.4% / 6.9%)", "never two face copies"]
+  },
+  "assert": "14/14 PASS (keep-out volt-free, BF band filled, tilt-aware zone, single face element, nametag on corner, face audit 0 overlaps, caption/hook/e3/e5, stagger 0.8s, fill bounds)",
+  "guard": "[v45|v46|v47] passthrough controls worst MAD 1.52 (= re-encode noise); seams = natural scene-change MADs",
+  "evidence": "download/v47_evidence/ (before/after zoom crops both lists, guard triads, 6-frame safe-zone proof, interaction strip, mog sheet, contact sheet, assert JSON)"
+}

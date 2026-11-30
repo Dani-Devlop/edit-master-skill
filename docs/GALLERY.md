@@ -22,6 +22,20 @@
 
 All artifacts measured on DELIVERED files (delivery lock). Repo copies in `test-results/p31/`.
 
+## PHASE 47 — v47 volt face-card (F1–F5, owner-rejected cutout replaced)
+
+- Owner rejected the v46 bg-removed "pasted" cutout → new system: **ONE live rounded card**
+  per canvas scene (own bg kept, 52.8%W, 24px radius, +2° tilt, volt ring + 1px inner
+  border, soft shadow, live speaking motion = window not sticker) in band y62–89.5%.
+- F3 interaction: card enters first (spring_pop), rows stagger 0.8s each answered by
+  nod 1.0→1.03 + 10px lean + volt sparkle-trail to the measured row dot.
+- Only f451–651 + f979–1176 rebuilt (Remotion 4.0.547), spliced vs v46; audio stream
+  copied (−14.3 LUFS / TP −1.6 identical); frames 1372 = v46 count.
+- Layout assert **14/14 PASS**, empty 6.4%/6.9% (≤10%); guard [v45|v46|v47] controls worst
+  MAD 1.52 (= re-encode noise). mog check G0/G2/G3 PASS, G1/G4 eye-passed, G5 no chrome.
+- STEP R bank: reanimate (MIT, A) + motionmaxxing (Apache-2.0, A) + F16/F17 genre banks —
+  docs-only, scripts denied. Evidence: `download/v47_evidence/`.
+
 ## T-1 v26 FULL MASTER — WELCOME (IDK ft. Eminem & J Dilla)
 - File: `T1_welcome_v26_9x16.mp4` · 27.9s · 1080x1920@30 · sha256 `7a2deb83e2a3488e...c42006240`
 - Cover: `cover_v26.jpg` · Contact sheet: `contact_sheet_v26.jpg` (12 decoded moments)

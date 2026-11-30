@@ -18,6 +18,8 @@ evidence-crop tooling only; Remotion failure → log + fix + retry once, then BL
 | `car` / `product-cinematic` | **v43-car** | `presets/v43_car_darkneon_baseline.json` | restrained dark-neon; blacks 8–12 IRE; single car-red accent | cold-open detail, beat cuts + 0.5x/1.5x eased speed-ramps, shape match-cuts, short whips (≤6f), badge/wheel/headlight subtle glow (bloom r≤8px i≤0.5), spec callouts with leader-lines + odometer rpm, lower-third badge, loop + text outro, wheel-ring 2–3px a≤0.6, grain ≤0.06 vignette ≤0.3 | −14 ±0.5 LUFS, TP ≤ −1.5 (v43 measured −13.9 / TP −3.8) | R1–R6 restraint census; critic ≥ 8 (v43 = 8.7); evidence crops per claim |
 | `testimonial` / `personal-brand` | **v43-volt** (F15) | `presets/v43_volt_personalbrand_baseline.json` | off-white grid canvas + single VOLT accent + black cards; pink/magenta only in IG avatar-ring gradient | E1 pixel-confetti volt burst + 2-line VOLT lockup; E2 IG profile card over blurred footage (focus-pull) + volt halftone dot-grid; E3 zoom-through to rounded-rect card on white grid; E4 white-canvas avatar-ring + sparkle listicle (active word VOLT + glow); E5 floating black stat-cards with DOF parallax; bold sans + serif-italic accents; volt tape/underline | −14 ±0.5 LUFS, TP ≤ −1.5 (v43 measured −14.3 / TP −1.6) | identity: never invent handle/stats (omit fields); bio/niche verbatim from transcript; quote-card transcript-only; V5-TAPE face-safe rule (v44 audit: 0 violations); v45 platform-safe polish (layout-as-data `layouts/volt_layout.json`, `--target=ig|shorts|tiktok`, layout assert 13 checks / 0 violations) |
 
+| `volt-facecard` (personal-brand listicle) | **v47** | `presets/v47_volt_facecard_baseline.json` | off-white grid canvas + single VOLT accent; on bright outdoor footage: dark semi-transparent caption plates + white text (never volt glyphs on sky) | F1 ONE live rounded face-card per canvas scene (own bg kept, 52.8%W / min 40%W, 24px radius, +2° tilt, volt ring + 1px inner border, soft shadow) in band y62–89.5% of safe column x14.5–85.5%; nametag tape ON the card corner; F3 spring_pop entrance first, rows stagger 0.8s each answered by nod 1.0→1.03 + 10px lean + volt sparkle-trail; F2 feathered cutout ONLY as collision fallback | −14 ±0.5 LUFS, TP ≤ −1.5 (v47 measured −14.3 / TP −1.6, v46 audio stream copied) | F1 single face element / never two copies; F5 no-regress v45 bands + v46 BF fill y65–89.5% empty≤10%; layout assert 14/14; guard [v45\|v46\|v47] |
+
 ## Cross-genre rules (all rows)
 
 - **V5-TAPE face-safe rule** — in ALL styles, tape/lockup/keyword bars NEVER cross
@@ -35,3 +37,27 @@ evidence-crop tooling only; Remotion failure → log + fix + retry once, then BL
   and decides.
 - **M4 no-regress** — additive-only: a new render must not regress the v36 floor or its
   own registered baseline.
+
+### Face-card rules (F1–F5, registered from PHASE 47)
+
+- **F1 one face element** — per canvas scene exactly ONE face element: the live rounded
+  card by default. Never a static mini-card AND a cutout AND a chip at once. The card
+  keeps its own live background (bg-removal pasted look REJECTED by owner 2026-11-30).
+- **F2 grounded fallback** — cutout path only when the card collides with list rows:
+  2–3px feathered matte + alpha-levels, alpha_composite soft contact shadow ellipse,
+  body may overflow the bottom edge (no hard waist cut line / rectangular border).
+  Card path grounding: soft shadow + rounded corners + 1px inner border; live speaking
+  motion inside so it reads as a window, not a sticker.
+- **F3 interaction sync** — face element enters first (spring_pop), THEN presents rows;
+  each row pop (stagger 0.8s) is answered by nod scale 1.0→1.03 or 8–12px parallax lean
+  toward that row + a volt sparkle-trail from the face element to the measured row dot.
+- **F4 nametag placement** — "FROM THE EDIT DESK" tape always OVERLAPS the face element's
+  corner; never floating on blank canvas.
+- **F5 no-regress** — hook band, face-center zoom card, sharp pills, black-on-volt, L2
+  pace, BF fill band y65–89.5% (empty ≤10%), deep-bottom keep-out y≥89.5% all kept.
+- **STEP R reverse-motion** — when the owner asks for an exact motion: reanimate-grade
+  reference → frame-pair delta report (px/deg) → curves PORTED into Remotion components
+  (never run as an external engine); motionmaxxing 12 measured eases as polish vocabulary.
+- **Genre bank (docs-only, on-demand render)** — F16 animated story shorts
+  (claude-animated-shorts, MIT), F17 stickman explainer (stickman-skill + stickman-video-
+  director, MIT; Kokoro = TTS option, not an engine). three.js only INSIDE Remotion.

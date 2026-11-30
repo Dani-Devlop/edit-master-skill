@@ -1,3 +1,13 @@
+## PHASE 47 (2026-11-30) — v47 face-card system + STEP R bank (backfill at Ph50 STEP 0)
+- Owner verdict: bg-removed cutouts read as "pasted" — F1 now defaults to ONE live rounded
+  card (own bg, window feel). Cutout demoted to collision fallback (F2).
+- Lesson: two face copies (static card + cutout + chip) was the real "fake" driver; one
+  grounded element beats three decorative ones.
+- Lesson: segment-render (f451-651, f979-1176) + stream-copy audio keeps loudness byte-
+  identical (-14.3/-1.6) — splice guard MADs at natural scene changes only.
+- STEP R: reanimate + motionmaxxing graded A/A, banked docs-only (scripts/network denied);
+  reverse-motion = port curves into Remotion + frame-pair delta report, never external engine.
+- Genre bank F16/F17 docs-only; three.js only inside Remotion; Kokoro = TTS option.
 ## PHASE 43 (2026-11-30) — two edits + pair libraries
 - Two-edit phase: Porsche 911 GT3 (repo-stored raw reused, restrained dark-neon per
   R1-R6; speed ramps 0.5x/1.5x via per-segment Remotion Sequences — startFrom maps

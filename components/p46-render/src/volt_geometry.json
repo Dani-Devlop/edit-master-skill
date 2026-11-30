@@ -1,0 +1,992 @@
+{
+ "$schema": "volt-geometry-v3",
+ "phase": "46",
+ "source_of_truth": "scripts/p46/gen_geometry_v46.py (layout JSON phase-46 + measured face bboxes + cutout_meta)",
+ "master_frames": 1372,
+ "targets": {
+  "ig": {
+   "label": "Instagram Reels (default owner target)",
+   "safe": {
+    "top": 179,
+    "bottom": 832,
+    "left": 43,
+    "right": 677
+   },
+   "hook": {
+    "top": 179,
+    "band": [
+     179,
+     282
+    ],
+    "max_w": 504,
+    "eyebrow_fs": 15,
+    "lockup_fs": 66,
+    "confetti_y": [
+     290,
+     640
+    ],
+    "confetti_x": [
+     30,
+     690
+    ]
+   },
+   "caption": {
+    "top": 666,
+    "band": [
+     666,
+     819
+    ],
+    "max_w": 504
+   },
+   "punch": {
+    "w1_caption": {
+     "scale": 1.16,
+     "anchor_y": 786,
+     "cx": 350,
+     "chin_out": 707.0,
+     "head_top_out": 253.4,
+     "frames": [
+      66,
+      258
+     ]
+    },
+    "w2_caption": {
+     "scale": 1.16,
+     "anchor_y": 806,
+     "cx": 333,
+     "chin_out": 730.2,
+     "head_top_out": 221.0,
+     "frames": [
+      651,
+      750
+     ]
+    },
+    "w3_tape": {
+     "scale": 1.16,
+     "anchor_y": 810,
+     "cx": 331,
+     "chin_out": 734.8,
+     "head_top_out": 222.1,
+     "frames": [
+      1176,
+      1310
+     ]
+    }
+   },
+   "chin_target": 640,
+   "e3": {
+    "card": {
+     "x": 158,
+     "y": 183,
+     "w": 403,
+     "h": 583
+    },
+    "card_w_ratio": 0.5597,
+    "crop": {
+     "x": 102,
+     "y": 346,
+     "w": 480,
+     "h": 694
+    },
+    "scale": 0.8401,
+    "tape": {
+     "y": 778,
+     "h": 46
+    },
+    "face_window": "w_e3_hold",
+    "empty_ratio": 0.3836
+   },
+   "e4_listicle1": {
+    "header_top": 186,
+    "strip": {
+     "x": 43,
+     "y": 179,
+     "w": 634,
+     "h": 113
+    },
+    "rows": {
+     "top": 292,
+     "bottom": 588,
+     "stagger_frames": 24,
+     "fs": 29,
+     "stagger_note": "0.8s/item per L2"
+    },
+    "tape": {
+     "y": 600,
+     "h": 46
+    },
+    "mini_card": {
+     "x": 88,
+     "y": 658,
+     "w": 162,
+     "h": 170,
+     "crop": {
+      "x": 83,
+      "y": 299,
+      "w": 513,
+      "h": 538
+     },
+     "scale": 0.316
+    },
+    "fill_panel": {
+     "x": 250,
+     "y": 588,
+     "w": 427,
+     "h": 217
+    },
+    "left_sliver": {
+     "x": 43,
+     "y": 600,
+     "w": 45,
+     "h": 228
+    },
+    "cutout": {
+     "x": 396,
+     "y": 816,
+     "w": 220,
+     "h": 330,
+     "scale": 0.3737,
+     "png_dir": "media/cut_l1",
+     "master_range": [
+      451,
+      651
+     ],
+     "src_canvas": [
+      590,
+      883
+     ],
+     "zone": {
+      "x": [
+       104,
+       616
+      ],
+      "y": [
+       794,
+       1146
+      ]
+     },
+     "max_scale": 1.05,
+     "breath_period_s": 3.2,
+     "entrance_f0": 6,
+     "fade_bottom_px": 26
+    },
+    "label_tape": {
+     "x": 198,
+     "y": 830,
+     "w": 184,
+     "h": 40,
+     "text": "FROM THE EDIT DESK"
+    },
+    "face_window": "w_listicle1",
+    "scene_key": "l1",
+    "empty_ratio": 0.0555
+   },
+   "e4_listicle2": {
+    "header_top": 186,
+    "strip": {
+     "x": 43,
+     "y": 179,
+     "w": 634,
+     "h": 113
+    },
+    "rows": {
+     "top": 292,
+     "bottom": 588,
+     "stagger_frames": 24,
+     "fs": 29,
+     "stagger_note": "0.8s/item per L2"
+    },
+    "tape": null,
+    "mini_card": {
+     "x": 88,
+     "y": 600,
+     "w": 162,
+     "h": 228,
+     "crop": {
+      "x": 163,
+      "y": 335,
+      "w": 362,
+      "h": 510
+     },
+     "scale": 0.4471
+    },
+    "fill_panel": {
+     "x": 250,
+     "y": 588,
+     "w": 427,
+     "h": 217
+    },
+    "left_sliver": {
+     "x": 43,
+     "y": 600,
+     "w": 45,
+     "h": 228
+    },
+    "cutout": {
+     "x": 396,
+     "y": 816,
+     "w": 220,
+     "h": 330,
+     "scale": 0.3733,
+     "png_dir": "media/cut_l2",
+     "master_range": [
+      979,
+      1176
+     ],
+     "src_canvas": [
+      590,
+      884
+     ],
+     "zone": {
+      "x": [
+       104,
+       616
+      ],
+      "y": [
+       794,
+       1146
+      ]
+     },
+     "max_scale": 1.05,
+     "breath_period_s": 3.2,
+     "entrance_f0": 6,
+     "fade_bottom_px": 26
+    },
+    "label_tape": {
+     "x": 198,
+     "y": 830,
+     "w": 184,
+     "h": 40,
+     "text": "FROM THE EDIT DESK"
+    },
+    "face_window": "w_listicle2",
+    "scene_key": "l2",
+    "empty_ratio": 0.045
+   },
+   "e5": {
+    "pills": [
+     {
+      "x": 43,
+      "y": 196,
+      "w": 250,
+      "q": 0,
+      "h": 78,
+      "bottom": 274
+     },
+     {
+      "x": 468,
+      "y": 272,
+      "w": 209,
+      "q": 1,
+      "h": 78,
+      "bottom": 350
+     },
+     {
+      "x": 43,
+      "y": 368,
+      "w": 240,
+      "q": 2,
+      "h": 78,
+      "bottom": 446
+     }
+    ],
+    "face_box": {
+     "x0": 186,
+     "x1": 488,
+     "y0": 473,
+     "y1": 797
+    },
+    "quotes": [
+     [
+      "Interested in",
+      "what I\u2019m creating"
+     ],
+     [
+      "Creator",
+      "& freelancer"
+     ],
+     [
+      "Not a",
+      "VANITY number"
+     ]
+    ],
+    "face_window": "w_e5_cards"
+   },
+   "w3_tape": {
+    "y": 751,
+    "h": 46,
+    "f0": 1229,
+    "text": "GIVING VIRALIZED A GO",
+    "note": "punch puts chin at chin_target; tape below chin (V5-TAPE allowed zone), inside safe column"
+   },
+   "outro": {
+    "text_top": 420,
+    "confetti_y": [
+     190,
+     640
+    ],
+    "confetti_x": [
+     30,
+     690
+    ]
+   },
+   "safe_area": 414002
+  },
+  "shorts": {
+   "label": "YouTube Shorts",
+   "safe": {
+    "top": 128,
+    "bottom": 896,
+    "left": 43,
+    "right": 677
+   },
+   "hook": {
+    "top": 128,
+    "band": [
+     128,
+     256
+    ],
+    "max_w": 504,
+    "eyebrow_fs": 15,
+    "lockup_fs": 66,
+    "confetti_y": [
+     264,
+     640
+    ],
+    "confetti_x": [
+     30,
+     690
+    ]
+   },
+   "caption": {
+    "top": 742,
+    "band": [
+     742,
+     870
+    ],
+    "max_w": 504
+   },
+   "punch": {
+    "w1_caption": {
+     "scale": 1.16,
+     "anchor_y": 786,
+     "cx": 350,
+     "chin_out": 707.0,
+     "head_top_out": 253.4,
+     "frames": [
+      66,
+      258
+     ]
+    },
+    "w2_caption": {
+     "scale": 1.16,
+     "anchor_y": 806,
+     "cx": 333,
+     "chin_out": 730.2,
+     "head_top_out": 221.0,
+     "frames": [
+      651,
+      750
+     ]
+    },
+    "w3_tape": {
+     "scale": 1.16,
+     "anchor_y": 810,
+     "cx": 331,
+     "chin_out": 734.8,
+     "head_top_out": 222.1,
+     "frames": [
+      1176,
+      1310
+     ]
+    }
+   },
+   "chin_target": 716,
+   "e3": {
+    "card": {
+     "x": 158,
+     "y": 132,
+     "w": 403,
+     "h": 698
+    },
+    "card_w_ratio": 0.5597,
+    "crop": {
+     "x": 142,
+     "y": 346,
+     "w": 401,
+     "h": 694
+    },
+    "scale": 1.0058,
+    "tape": {
+     "y": 842,
+     "h": 46
+    },
+    "face_window": "w_e3_hold",
+    "empty_ratio": 0.3807
+   },
+   "e4_listicle1": {
+    "header_top": 135,
+    "strip": {
+     "x": 43,
+     "y": 128,
+     "w": 634,
+     "h": 113
+    },
+    "rows": {
+     "top": 241,
+     "bottom": 588,
+     "stagger_frames": 24,
+     "fs": 29,
+     "stagger_note": "0.8s/item per L2"
+    },
+    "tape": {
+     "y": 600,
+     "h": 46
+    },
+    "mini_card": {
+     "x": 88,
+     "y": 658,
+     "w": 162,
+     "h": 234,
+     "crop": {
+      "x": 153,
+      "y": 299,
+      "w": 372,
+      "h": 538
+     },
+     "scale": 0.4349
+    },
+    "fill_panel": {
+     "x": 250,
+     "y": 588,
+     "w": 427,
+     "h": 217
+    },
+    "left_sliver": {
+     "x": 43,
+     "y": 600,
+     "w": 45,
+     "h": 228
+    },
+    "cutout": {
+     "x": 396,
+     "y": 816,
+     "w": 220,
+     "h": 330,
+     "scale": 0.3737,
+     "png_dir": "media/cut_l1",
+     "master_range": [
+      451,
+      651
+     ],
+     "src_canvas": [
+      590,
+      883
+     ],
+     "zone": {
+      "x": [
+       104,
+       616
+      ],
+      "y": [
+       794,
+       1146
+      ]
+     },
+     "max_scale": 1.05,
+     "breath_period_s": 3.2,
+     "entrance_f0": 6,
+     "fade_bottom_px": 26
+    },
+    "label_tape": {
+     "x": 198,
+     "y": 830,
+     "w": 184,
+     "h": 40,
+     "text": "FROM THE EDIT DESK"
+    },
+    "face_window": "w_listicle1",
+    "scene_key": "l1",
+    "empty_ratio": 0.073
+   },
+   "e4_listicle2": {
+    "header_top": 135,
+    "strip": {
+     "x": 43,
+     "y": 128,
+     "w": 634,
+     "h": 113
+    },
+    "rows": {
+     "top": 241,
+     "bottom": 588,
+     "stagger_frames": 24,
+     "fs": 29,
+     "stagger_note": "0.8s/item per L2"
+    },
+    "tape": null,
+    "mini_card": {
+     "x": 88,
+     "y": 600,
+     "w": 162,
+     "h": 292,
+     "crop": {
+      "x": 203,
+      "y": 335,
+      "w": 283,
+      "h": 510
+     },
+     "scale": 0.5725
+    },
+    "fill_panel": {
+     "x": 250,
+     "y": 588,
+     "w": 427,
+     "h": 217
+    },
+    "left_sliver": {
+     "x": 43,
+     "y": 600,
+     "w": 45,
+     "h": 228
+    },
+    "cutout": {
+     "x": 396,
+     "y": 816,
+     "w": 220,
+     "h": 330,
+     "scale": 0.3733,
+     "png_dir": "media/cut_l2",
+     "master_range": [
+      979,
+      1176
+     ],
+     "src_canvas": [
+      590,
+      884
+     ],
+     "zone": {
+      "x": [
+       104,
+       616
+      ],
+      "y": [
+       794,
+       1146
+      ]
+     },
+     "max_scale": 1.05,
+     "breath_period_s": 3.2,
+     "entrance_f0": 6,
+     "fade_bottom_px": 26
+    },
+    "label_tape": {
+     "x": 198,
+     "y": 830,
+     "w": 184,
+     "h": 40,
+     "text": "FROM THE EDIT DESK"
+    },
+    "face_window": "w_listicle2",
+    "scene_key": "l2",
+    "empty_ratio": 0.0641
+   },
+   "e5": {
+    "pills": [
+     {
+      "x": 43,
+      "y": 196,
+      "w": 250,
+      "q": 0,
+      "h": 78,
+      "bottom": 274
+     },
+     {
+      "x": 468,
+      "y": 272,
+      "w": 209,
+      "q": 1,
+      "h": 78,
+      "bottom": 350
+     },
+     {
+      "x": 43,
+      "y": 368,
+      "w": 240,
+      "q": 2,
+      "h": 78,
+      "bottom": 446
+     }
+    ],
+    "face_box": {
+     "x0": 186,
+     "x1": 488,
+     "y0": 473,
+     "y1": 797
+    },
+    "quotes": [
+     [
+      "Interested in",
+      "what I\u2019m creating"
+     ],
+     [
+      "Creator",
+      "& freelancer"
+     ],
+     [
+      "Not a",
+      "VANITY number"
+     ]
+    ],
+    "face_window": "w_e5_cards"
+   },
+   "w3_tape": {
+    "y": 751,
+    "h": 46,
+    "f0": 1229,
+    "text": "GIVING VIRALIZED A GO",
+    "note": "punch puts chin at chin_target; tape below chin (V5-TAPE allowed zone), inside safe column"
+   },
+   "outro": {
+    "text_top": 420,
+    "confetti_y": [
+     190,
+     640
+    ],
+    "confetti_x": [
+     30,
+     690
+    ]
+   },
+   "safe_area": 486912
+  },
+  "tiktok": {
+   "label": "TikTok",
+   "safe": {
+    "top": 154,
+    "bottom": 922,
+    "left": 43,
+    "right": 677
+   },
+   "hook": {
+    "top": 154,
+    "band": [
+     154,
+     282
+    ],
+    "max_w": 504,
+    "eyebrow_fs": 15,
+    "lockup_fs": 66,
+    "confetti_y": [
+     290,
+     640
+    ],
+    "confetti_x": [
+     30,
+     690
+    ]
+   },
+   "caption": {
+    "top": 768,
+    "band": [
+     768,
+     896
+    ],
+    "max_w": 504
+   },
+   "punch": {
+    "w1_caption": {
+     "scale": 1.16,
+     "anchor_y": 786,
+     "cx": 350,
+     "chin_out": 707.0,
+     "head_top_out": 253.4,
+     "frames": [
+      66,
+      258
+     ]
+    },
+    "w2_caption": {
+     "scale": 1.16,
+     "anchor_y": 806,
+     "cx": 333,
+     "chin_out": 730.2,
+     "head_top_out": 221.0,
+     "frames": [
+      651,
+      750
+     ]
+    },
+    "w3_tape": {
+     "scale": 1.16,
+     "anchor_y": 810,
+     "cx": 331,
+     "chin_out": 734.8,
+     "head_top_out": 222.1,
+     "frames": [
+      1176,
+      1310
+     ]
+    }
+   },
+   "chin_target": 742,
+   "e3": {
+    "card": {
+     "x": 158,
+     "y": 158,
+     "w": 403,
+     "h": 698
+    },
+    "card_w_ratio": 0.5597,
+    "crop": {
+     "x": 142,
+     "y": 346,
+     "w": 401,
+     "h": 694
+    },
+    "scale": 1.0058,
+    "tape": {
+     "y": 868,
+     "h": 46
+    },
+    "face_window": "w_e3_hold",
+    "empty_ratio": 0.3807
+   },
+   "e4_listicle1": {
+    "header_top": 161,
+    "strip": {
+     "x": 43,
+     "y": 154,
+     "w": 634,
+     "h": 113
+    },
+    "rows": {
+     "top": 267,
+     "bottom": 588,
+     "stagger_frames": 24,
+     "fs": 29,
+     "stagger_note": "0.8s/item per L2"
+    },
+    "tape": {
+     "y": 600,
+     "h": 46
+    },
+    "mini_card": {
+     "x": 88,
+     "y": 658,
+     "w": 162,
+     "h": 260,
+     "crop": {
+      "x": 172,
+      "y": 299,
+      "w": 335,
+      "h": 538
+     },
+     "scale": 0.4833
+    },
+    "fill_panel": {
+     "x": 250,
+     "y": 588,
+     "w": 427,
+     "h": 217
+    },
+    "left_sliver": {
+     "x": 43,
+     "y": 600,
+     "w": 45,
+     "h": 228
+    },
+    "cutout": {
+     "x": 396,
+     "y": 816,
+     "w": 220,
+     "h": 330,
+     "scale": 0.3737,
+     "png_dir": "media/cut_l1",
+     "master_range": [
+      451,
+      651
+     ],
+     "src_canvas": [
+      590,
+      883
+     ],
+     "zone": {
+      "x": [
+       104,
+       616
+      ],
+      "y": [
+       794,
+       1146
+      ]
+     },
+     "max_scale": 1.05,
+     "breath_period_s": 3.2,
+     "entrance_f0": 6,
+     "fade_bottom_px": 26
+    },
+    "label_tape": {
+     "x": 198,
+     "y": 830,
+     "w": 184,
+     "h": 40,
+     "text": "FROM THE EDIT DESK"
+    },
+    "face_window": "w_listicle1",
+    "scene_key": "l1",
+    "empty_ratio": 0.085
+   },
+   "e4_listicle2": {
+    "header_top": 161,
+    "strip": {
+     "x": 43,
+     "y": 154,
+     "w": 634,
+     "h": 113
+    },
+    "rows": {
+     "top": 267,
+     "bottom": 588,
+     "stagger_frames": 24,
+     "fs": 29,
+     "stagger_note": "0.8s/item per L2"
+    },
+    "tape": null,
+    "mini_card": {
+     "x": 88,
+     "y": 600,
+     "w": 162,
+     "h": 318,
+     "crop": {
+      "x": 214,
+      "y": 335,
+      "w": 260,
+      "h": 510
+     },
+     "scale": 0.6235
+    },
+    "fill_panel": {
+     "x": 250,
+     "y": 588,
+     "w": 427,
+     "h": 217
+    },
+    "left_sliver": {
+     "x": 43,
+     "y": 600,
+     "w": 45,
+     "h": 228
+    },
+    "cutout": {
+     "x": 396,
+     "y": 816,
+     "w": 220,
+     "h": 330,
+     "scale": 0.3733,
+     "png_dir": "media/cut_l2",
+     "master_range": [
+      979,
+      1176
+     ],
+     "src_canvas": [
+      590,
+      884
+     ],
+     "zone": {
+      "x": [
+       104,
+       616
+      ],
+      "y": [
+       794,
+       1146
+      ]
+     },
+     "max_scale": 1.05,
+     "breath_period_s": 3.2,
+     "entrance_f0": 6,
+     "fade_bottom_px": 26
+    },
+    "label_tape": {
+     "x": 198,
+     "y": 830,
+     "w": 184,
+     "h": 40,
+     "text": "FROM THE EDIT DESK"
+    },
+    "face_window": "w_listicle2",
+    "scene_key": "l2",
+    "empty_ratio": 0.0761
+   },
+   "e5": {
+    "pills": [
+     {
+      "x": 43,
+      "y": 196,
+      "w": 250,
+      "q": 0,
+      "h": 78,
+      "bottom": 274
+     },
+     {
+      "x": 468,
+      "y": 272,
+      "w": 209,
+      "q": 1,
+      "h": 78,
+      "bottom": 350
+     },
+     {
+      "x": 43,
+      "y": 368,
+      "w": 240,
+      "q": 2,
+      "h": 78,
+      "bottom": 446
+     }
+    ],
+    "face_box": {
+     "x0": 186,
+     "x1": 488,
+     "y0": 473,
+     "y1": 797
+    },
+    "quotes": [
+     [
+      "Interested in",
+      "what I\u2019m creating"
+     ],
+     [
+      "Creator",
+      "& freelancer"
+     ],
+     [
+      "Not a",
+      "VANITY number"
+     ]
+    ],
+    "face_window": "w_e5_cards"
+   },
+   "w3_tape": {
+    "y": 751,
+    "h": 46,
+    "f0": 1229,
+    "text": "GIVING VIRALIZED A GO",
+    "note": "punch puts chin at chin_target; tape below chin (V5-TAPE allowed zone), inside safe column"
+   },
+   "outro": {
+    "text_top": 420,
+    "confetti_y": [
+     190,
+     640
+    ],
+    "confetti_x": [
+     30,
+     690
+    ]
+   },
+   "safe_area": 486912
+  }
+ }
+}

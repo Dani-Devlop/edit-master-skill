@@ -1,0 +1,192 @@
+{
+  "$schema": "volt-layout-v3",
+  "phase": "46",
+  "name": "volt_layout",
+  "note": "PHASE 45-R3: layout = data file. Per-platform 2026 safe-zone presets (Meta Creator Guide + ignitesocialmedia + lucidmedia + adkit + vervecreative + poster.ly + createcomfy + vidplate, all 2026). Fractions are % of canvas height from top (width fractions where given). The render picks a preset by --target=ig|shorts|tiktok; owner tweaks = edit this JSON + re-render touched scenes. Face keep-out is dynamic (measured face bbox, rembg/mediapipe/cv2) and always wins: no text/tape/card over eyes/face at any frame. | PHASE 46 bottom-fill: live speaker cutout (BF2) anchors the bottom band of the two white-grid listicle scenes; fill band y65-89.5% must contain a fill element every frame (BF4); empty <=10% on canvas scenes; FROM THE EDIT DESK moved from floating grey mono onto a volt chip beside the cutout.",
+  "canvas": {
+    "w": 720,
+    "h": 1280,
+    "fps": 30
+  },
+  "platforms": {
+    "ig": {
+      "label": "Instagram Reels (default owner target)",
+      "top_keepout": 0.14,
+      "bottom_keepout": 0.65,
+      "safe_x": [
+        0.06,
+        0.94
+      ],
+      "hook_band": [
+        0.14,
+        0.22
+      ],
+      "hook_max_w": 0.7,
+      "caption_band": [
+        0.52,
+        0.64
+      ],
+      "caption_max_w": 0.7
+    },
+    "shorts": {
+      "label": "YouTube Shorts",
+      "top_keepout": 0.1,
+      "bottom_keepout": 0.7,
+      "safe_x": [
+        0.06,
+        0.94
+      ],
+      "hook_band": [
+        0.1,
+        0.2
+      ],
+      "hook_max_w": 0.7,
+      "caption_band": [
+        0.58,
+        0.68
+      ],
+      "caption_max_w": 0.7
+    },
+    "tiktok": {
+      "label": "TikTok",
+      "top_keepout": 0.12,
+      "bottom_keepout": 0.72,
+      "safe_x": [
+        0.06,
+        0.94
+      ],
+      "hook_band": [
+        0.12,
+        0.22
+      ],
+      "hook_max_w": 0.7,
+      "caption_band": [
+        0.6,
+        0.7
+      ],
+      "caption_max_w": 0.7
+    }
+  },
+  "rules": {
+    "face_margin_px": 14,
+    "state_change_max_frames": 4,
+    "caption_min_hold_s": 0.9,
+    "caption_reading_cap_wps": 3,
+    "caption_max_words": 6,
+    "listicle_stagger_s": 0.8,
+    "list_full_hold_s": 1.5,
+    "min_shot_s": 1.2,
+    "empty_max_in_safe_column": 0.2,
+    "e3_card_min_w_ratio": 0.55,
+    "e5_pill_margin_face_px": 18,
+    "caption_box_bottom_anchor_px": 4,
+    "caption_fs_range": [
+      24,
+      30
+    ],
+    "empty_max_canvas_scenes": 0.1
+  },
+  "punch": {
+    "note": "talk-head punch-in so the chin clears the caption band (face-safe wins over band placement); scale anchored at the window chin; bottom edge kept covered exactly (no letterbox); chin_out = H - scale*(H-chin)",
+    "max_scale": 1.16,
+    "chin_gap_px": 26,
+    "head_top_min_px": 160
+  },
+  "e3_card": {
+    "final_w_ratio": 0.56,
+    "crop_pad_top_px": 40,
+    "crop_pad_bottom_px": 240
+  },
+  "e4_fill": {
+    "mini_card_w": 162,
+    "mini_card_crop_pad_top_px": 30,
+    "mini_card_crop_pad_bottom_px": 45,
+    "v46": {
+      "strip_h": 113,
+      "panel": {
+        "x": 250,
+        "y": 588,
+        "bottom": 805
+      },
+      "left_sliver": {
+        "x": 43,
+        "w": 45,
+        "y": 600,
+        "bottom": 828
+      },
+      "label_tape": {
+        "x0": 268,
+        "h": 40,
+        "y": 830
+      },
+      "cutout_anchor": "bottom_right",
+      "anchor_right_x": 0.855,
+      "anchor_bottom_y": 0.895
+    }
+  },
+  "windows_master": {
+    "note": "master-time seconds; master = source + 2.2s cold-open shift",
+    "coldopen": [
+      0,
+      2.2
+    ],
+    "w1_caption": [
+      2.2,
+      8.6
+    ],
+    "e2_profile": [
+      8.6,
+      13.0
+    ],
+    "e3_shrink": [
+      13.0,
+      15.0
+    ],
+    "listicle1": [
+      15.0,
+      21.7
+    ],
+    "w2_caption": [
+      21.7,
+      25.0
+    ],
+    "e5_cards": [
+      25.0,
+      32.6
+    ],
+    "listicle2": [
+      32.6,
+      39.2
+    ],
+    "w3_tape": [
+      39.2,
+      43.67
+    ],
+    "outro": [
+      43.67,
+      45.73
+    ]
+  },
+  "bottom_fill": {
+    "note": "BF2 primary fill = LIVE waist-up speaker cutout (rembg/isnet per-frame, baked alpha_composite contact shadow), anchored bottom-right of the safe column; head never above y62% so it never fights the rows; spring_pop entrance + 1.0->1.02 breathing. BF3 alternates only if collision (none found).",
+    "fill_band": [
+      0.65,
+      0.895
+    ],
+    "cutout_zone": {
+      "x": [
+        0.145,
+        0.855
+      ],
+      "y": [
+        0.62,
+        0.895
+      ]
+    },
+    "cutout_display_h": 330,
+    "cutout_max_scale": 1.05,
+    "cutout_breath_period_s": 3.2,
+    "label_text": "FROM THE EDIT DESK",
+    "min_band_fill_px": 2000
+  }
+}

@@ -147,3 +147,21 @@ keyframes each, no internal labels. Captons: "Test Edit Skill — preset <genre>
   violations**; face audit 124 faces / 0 overlaps; M4 side-by-side [v44|v45] 11 timestamps — no axis
   regresses. Evidence: `download/v45_evidence/` (guard pairs, 8 fix crops, 3-frame safe-zone proof,
   platform compare, contact sheet, sharpness axis).
+
+## PHASE 46 — V46 VOLT BOTTOM-FILL (2026-11-30)
+- **v46_volt_bottomfill** (IG Reels default): `download/v46_volt_bottomfill_master.mp4` · 45.73s ·
+  720x1280@30 · Remotion 4.0.547 local · ONLY master frames 451-651 + 979-1176 re-rendered
+  (segment renders, v44 splice); everything else passthrough (full-stream compare vs v45:
+  1372 frames, max MAD < 8 = re-encode noise, no divergence).
+- BF2: LIVE waist-up speaker cutout (rembg isnet per-frame, 201+198 mattes, alpha_composite
+  contact shadow, bottom fade, spring_pop + 1.0->1.02 breathing) anchored bottom-right
+  x14.5-85.5% / y62-89.5%, head never above y62%; BF3 alternates not needed (zero collisions).
+- "FROM THE EDIT DESK": floating grey mono DELETED -> volt chip beside the cutout (BF2).
+- BF4: fill band y65-89.5% filled every frame (min 12.7k fill px vs 2k threshold); canvas-scene
+  empty 16.4%/13.9% -> **5.6%/4.5%** (limit 0.10); keep-out top + deep-bottom (y>=89.5%) volt-free.
+- BF5 no-regress: hook band, face-centered card >=55%W, sharp pills, black-on-volt, L2 pace all
+  kept; seam MADs [30.8/6.4/94.0/6.0] = v45 natural scene changes; face audit 140 faces / 0
+  overlaps (area-based content exemption); loudness **-14.3 LUFS / TP -1.6 identical** (stream copy).
+- Layout assert **16/16 PASS**. Evidence: `download/v46_evidence/` (guard pairs [v45|v46] x7,
+  before/after crops + zooms, 6-frame safe-zone proof, contact sheet, assert/splice/seq-compare JSON).
+- Source: `components/p46-render/`; scripts `scripts/p46_*.py`; commit pushed without CI changes.

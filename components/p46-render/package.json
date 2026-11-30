@@ -1,0 +1,20 @@
+{
+  "name": "p46-volt-bottomfill",
+  "version": "1.0.0",
+  "private": true,
+  "description": "PHASE 46 v46 VOLT bottom-fill: live speaker cutout (BF2) + void<=10% + fill band rule (BF4) on the v45 platform-safe base (Remotion 4.0.547)",
+  "scripts": {
+    "render": "remotion render"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.547",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.547"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.32",
+    "@types/react-dom": "^18.3.7",
+    "typescript": "5.5"
+  }
+}

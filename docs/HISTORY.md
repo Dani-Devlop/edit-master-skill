@@ -247,3 +247,15 @@ v26b re-render honestly blocked, owner asked once, queue continued per contract.
   above-the-65%-line captions on chest-up footage. GitHub PAT + Telegram bot token were exposed in
   the session CONFIG again — rotation remains owner-action (GitHub settings / @BotFather /revoke);
   repo secret-scanned before push, local secret material purged at cleanup.
+- PHASE 46 (v46_volt_bottomfill, 2026-11-30): owner ask "the two white-grid listicle scenes
+  (~0:16-0:22 WHAT CHANGED, ~0:33-0:40 WHO IT'S FOR) read as empty at the bottom; fill them with
+  the LIVE speaker, no background; no floating grey mono". Shipped BF2 live waist-up cutout
+  (per-frame isnet mattes; a clipped lamp shade initially rode the matte — fixed by widening the
+  crop so the background object is fully in frame + face-anchored guard), alpha_composite contact
+  shadow baked into the PNGs, volt chip for "FROM THE EDIT DESK", BF4 void rule (fill band
+  y65-89.5% every frame, empty <=10%). Segment render + splice kept the rest of the master
+  untouched (1372-frame paired compare: zero divergence beyond re-encode noise); loudness
+  -14.3 LUFS / TP -1.6 unchanged; assert 16/16. Lesson: when a background object touches the
+  subject silhouette, don't shrink-crop it out of the segmentation frame — give isnet the whole
+  object and it separates cleanly; and cascade face boxes overshoot the hairline, so footage-
+  content face exemptions must be area-based, not strict containment.

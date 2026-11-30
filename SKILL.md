@@ -1378,3 +1378,26 @@ Both v43 presets encode this rule; `docs/GENRE_INDEX.md` carries it cross-genre.
 5. L2 pace: ONE caption line <=6 words, active-word volt highlight, hold >=
    max(spoken,0.9s), state change <=4 frames; L4 contrast: volt-on-white = BLACK text
    on volt tape, never volt glyphs on a light canvas.
+
+## Bottom-fill for white-canvas scenes (PHASE 46, v46 volt)
+
+1. A canvas scene whose bottom band reads as void gets a LIVE subject cutout, not a still:
+   per-frame rembg `isnet-general-use` masks + alpha-levels (lo 40 / hi 200) + largest
+   component; a face-anchored guard (above chin, alpha beyond face x-range is debris) and a
+   wide enough crop (keep the whole background object in frame — a clipped lamp shade rides
+   the matte and pollutes it) are what make the matte stable across 200 frames.
+2. Anchor the cutout bottom-right inside the safe column (x14.5-85.5% / y62-89.5%), head
+   NEVER above y62% so it cannot fight the list rows; grow breathing/entrance scale up+left
+   only (transformOrigin bottom-right) so motion cannot cross the zone line.
+3. Bake the contact shadow with PIL `alpha_composite` INTO the matte PNGs (gotcha#2 — CSS
+   box-shadows do not follow a moving alpha silhouette), plus a bottom alpha fade so the
+   waist cut grounds instead of slicing mid-canvas.
+4. Void rule (BF4): on canvas scenes the fill band y65-89.5% must contain a fill element
+   EVERY frame and the canvas-scene empty ratio drops to <=10% (was 20%). Microcopy moves
+   OFF empty panels onto a volt chip beside the cutout (never floating grey mono).
+5. Segment discipline unchanged (v44 method): re-render ONLY the patched master-frame
+   ranges (`--frames=451-651`, `--frames=979-1176`), splice trim+concat with the previous
+   master's audio stream copied; assert seam MADs equal the natural scene-change values;
+   loudness must measure identical (-14.3 LUFS / TP -1.6). Assert grew to 16 checks
+   (BF-band / BF-zone / BF-label / BF-empty 0.10); face-content exemption is area-based
+   (>=55% inside the card) because cascade boxes overshoot the hairline.

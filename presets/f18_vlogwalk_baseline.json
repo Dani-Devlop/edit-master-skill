@@ -1,0 +1,21 @@
+{
+  "$schema": "baseline-registration",
+  "phase": 50,
+  "registered_utc": "2026-11-30",
+  "name": "f18_vlogwalk_baseline",
+  "role": "F18 outdoor walking-selfie vlog preset: pre-process recipe + v47 face-card adaptation. Trigger = 'outdoor walking selfie talking-head' / 'vlog-walk'.",
+  "trigger": ["outdoor walking selfie talking-head", "vlog-walk", "walking talking head"],
+  "preprocess_chain_measured": {
+    "stabilization": "vidstab shakiness=8 accuracy=15 -> transform smoothing=24 zoom=3 optzoom bicubic crop=black",
+    "wind_denoise": "highpass=f=90, afftdn=nf=-22; voice 0dB (no volume change); measured delta -0.2 LU",
+    "highlight_rolloff": "soft knee above luma 0.80 (tanh shoulder) - sky clipping 30.6% worst-frame -> 0.0%",
+    "grade": "contrast 1.04 @0.5 pivot, saturation 1.03 - skin mean 104.7 -> 100.4 (natural)",
+    "face_track_reframe": "cv2 Haar per-frame EMA(0.15)+bilateral window 12, zoom 1.07, eye line -> 33.6% (upper third)",
+    "shot_inventory": "scene cuts gt 0.20 + speech-onset beats (librosa); walking selfie = single continuous shot"
+  },
+  "caption_style": "dark semi-transparent plates (rgba(8,8,8,0.60)) + white text, active word black-on-volt; karaoke <=6 words, min hold 0.9s; dynamic face keep-out wins: live hook plate ABOVE measured head-top, captions BELOW measured chin (v50: y186-232 hook / y835-988 captions)",
+  "face_element": "v47 face-card system (ONE live rounded card per canvas scene, 24px radius, +2deg, nametag on corner, BF band y65-89.5%); card window crop must CENTER THE SPEAKER (crop math: visible region = [crop.x, crop.x + cardW/scale_in])",
+  "music_policy": "R1 sources license-logged; duck -15.5dB under speech (0.12s ramps); HIT on hook+outro; loudnorm window -14+/-0.5 LUFS TP<=-1.5 TRUE PEAK (ebur128 peak=true); IG/FB intent -> R3 blocked",
+  "master_ref": "download/v50_outdoor_walk_master.mp4 (44.4s, I=-14.2, TP=-1.7, assert 13/13, mog 6/6)",
+  "lesson": "ffmpeg loudnorm (linear+dynamic), alimiter, acompressor all failed the window on this speech-heavy mix - numpy gain + tanh-knee limiter with true-peak margin (-2.16dBFS sample ceiling) verified by ebur128"
+}

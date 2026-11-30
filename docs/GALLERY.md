@@ -22,6 +22,34 @@
 
 All artifacts measured on DELIVERED files (delivery lock). Repo copies in `test-results/p31/`.
 
+## PHASE 50 — v50 EDIT#3 outdoor walking talking-head (music module M0-M6 + F18)
+
+- Owner answers logged: usage intent **IG/FB**; style **v47-volt-facecard ADAPTED** (dark
+  semi-transparent plates + white text on bright outdoor footage; volt glyphs never on sky).
+- Outdoor pre-process (all measured): vidstab 2-pass, wind denoise highpass90+afftdn
+  (voice 0dB, delta -0.2 LU), highlight roll-off (sky clipping 30.6% -> **0.0%**), grade
+  (skin 104.7 -> 100.4), face-track reframe (eye line 33.6%, upper third). Single
+  continuous walking shot; speech 0.1-37.6s, faster-whisper word-ts, single speaker verified.
+- Dynamic face keep-out wins: head-top min y19.5% -> live hook plate y186-232px; chin max
+  y63.2% -> live captions y835-988px. Canvas scenes keep layout truth bands.
+- Scenes: verbatim hook "BATTLES NOBODY KNOWS ABOUT" (HIT on f0 downbeat), karaoke dark
+  plates, pattern-interrupt INSIDE the caption plate (face-safe), listicle rows popping on
+  the exact word frames (501/531/601), quote "TALKING SAVED LIVES." as CANVAS scene (over-
+  face plate rejected by eye pass), outro "HAVE A GREAT DAY" + struck "SILENT BATTLES" +
+  loop reveal -> seam MAD 1.07 vs f0 (seamless loop).
+- Music M1-M6: 3 R1 candidates BPM-measured (103.4/92.3/95.7); **Life of Riley** (Kevin
+  MacLeod, CC-BY 4.0) chosen for walking cadence; duck -15.5dB under speech (0.12s ramps);
+  master **-14.2 LUFS / TP -1.7** (ebur128 post-AAC, in window); credit line auto (M6).
+- Triage: T1 banked docs-only (video-use, claude-eyes, whisperX, pyscenedetect B+;
+  herk-edit-kit, motion-design-skill, motion-graphics-skills A; silero-vad + auto-editor
+  unreachable = honest ref-only); T2 ref-only list; T3 verified already-present.
+- QA: layout assert **13/13 PASS**, mog **6/6 PASS** (self-measured; look.py exceeded host
+  time budget), guard sheet [v47|v50] face-card system, stabilization before/after pair,
+  denoise + duck spectrograms. Evidence: `download/v50_evidence/`.
+- Lesson: ffmpeg loudnorm (linear+dynamic), alimiter, acompressor ALL failed the -14/TP-1.5
+  window on this speech-heavy mix -> numpy gain + tanh-knee limiter w/ true-peak margin
+  (sample ceiling -2.16dBFS), ebur128-verified. ebur128 "Peak" = TRUE peak (intersample).
+
 ## PHASE 47 — v47 volt face-card (F1–F5, owner-rejected cutout replaced)
 
 - Owner rejected the v46 bg-removed "pasted" cutout → new system: **ONE live rounded card**

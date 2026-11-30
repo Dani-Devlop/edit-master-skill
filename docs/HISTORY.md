@@ -1,3 +1,14 @@
+## PHASE 50 (2026-11-30) — v50 EDIT#3 outdoor walk + music module
+- Lesson: on speech-heavy mixes ffmpeg loudnorm undershoots >2 LU even compensated; alimiter
+  misses true peaks; acompressor options are LINEAR (threshold/makeup) not dB. Winning chain:
+  numpy gain + tanh-knee limiter capped at -2.16dBFS SAMPLE ceiling (true peak lands <=-1.5),
+  verified with ebur128 peak=true post-AAC.
+- Lesson: dynamic face keep-out beats fixed layout bands on live selfie footage (head-top
+  min 19.5% breaks the y14-22% hook band) - measure per frame, place plates around the face.
+- Lesson: cv2 random seeks can silently return None -> sequential stream for frame audits.
+- Lesson: card-window crop math = visible source region [crop.x, crop.x + cardW/scale_in];
+  selfie close-ups need scale_in < 1 or the window shows sky instead of the speaker.
+- ROTATE tokens after session (standing rule).
 ## PHASE 47 (2026-11-30) — v47 face-card system + STEP R bank (backfill at Ph50 STEP 0)
 - Owner verdict: bg-removed cutouts read as "pasted" — F1 now defaults to ONE live rounded
   card (own bg, window feel). Cutout demoted to collision fallback (F2).

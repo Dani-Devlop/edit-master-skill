@@ -38,6 +38,8 @@ evidence-crop tooling only; Remotion failure → log + fix + retry once, then BL
 - **M4 no-regress** — additive-only: a new render must not regress the v36 floor or its
   own registered baseline.
 
+| `vlog-walk` (F18 outdoor walking selfie) | **v50** | `presets/f18_vlogwalk_baseline.json` | stabilized handheld look + dark plates white text on live footage (volt never on sky) + v47 face-card canvas scenes | vidstab + wind-denoise + highlight roll-off + face-track reframe (eye line 33.6%); karaoke dark plates below measured chin; pattern-interrupt INSIDE the caption plate; transcript-only quote as canvas scene with face-card | −14 ±0.5 LUFS, TP ≤ −1.5 TRUE peak (v50 measured −14.2 / −1.7 post-AAC) | dynamic face keep-out wins over fixed bands; assert 13/13; mog 6/6; R1 music CC-BY credit line M6 |
+
 ### Face-card rules (F1–F5, registered from PHASE 47)
 
 - **F1 one face element** — per canvas scene exactly ONE face element: the live rounded

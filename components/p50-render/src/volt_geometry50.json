@@ -1,0 +1,124 @@
+{
+ "label": "EDIT#3 outdoor walking (IG target)",
+ "measured": {
+  "head_top_min_px": 250,
+  "head_top_max_px": 333,
+  "chin_max_px": 809,
+  "eye_line_mean_px": 481,
+  "source": "face_bands.json (cv2 cascade on prepped footage, 1151 frames)"
+ },
+ "live": {
+  "hook_plate": {
+   "top": 186,
+   "h": 46,
+   "max_w": 504,
+   "note": "above head-top max (250px) with 16px margin, below IG top keep-out (179px limit y14%)"
+  },
+  "caption_band": [
+   835,
+   988
+  ],
+  "chin_out": 825
+ },
+ "power_interrupt": {
+  "frames": [
+   210,
+   276
+  ],
+  "push_to": 1.07
+ },
+ "quote_plate": {
+  "y": 560,
+  "h": 220,
+  "mf0": 663,
+  "mf1": 777
+ },
+ "canvas1": {
+  "tape": {
+   "y": 606,
+   "text": "YOU GOT THIS GUYS"
+  },
+  "rows_top": 292,
+  "row_gap": 74,
+  "row_fs": 30,
+  "row_f0s": [
+   501,
+   531,
+   601
+  ],
+  "stagger_frames": 24,
+  "live_card": {
+   "x": 230,
+   "y": 832,
+   "w": 380,
+   "h": 308,
+   "radius": 24,
+   "tilt_deg": 2.0,
+   "zone": {
+    "x": [
+     104,
+     616
+    ],
+    "y": [
+     794,
+     1146
+    ]
+   },
+   "host_src_frame": 744,
+   "crop": {
+    "x": 145,
+    "y": 325,
+    "scale_in": 0.6
+   },
+   "nod": {
+    "scale": 0.03,
+    "dur_f": 16,
+    "lean_px": 10
+   },
+   "breath": {
+    "scale": 0.006,
+    "period_s": 3.2
+   }
+  },
+  "trails_from": [
+   596,
+   856
+  ],
+  "trail_to": [
+   [
+    110,
+    318
+   ],
+   [
+    110,
+    392
+   ],
+   [
+    110,
+    466
+   ]
+  ]
+ },
+ "outro": {
+  "text_top": 430,
+  "mf0": 1128,
+  "loop_reveal": [
+   1310,
+   1332
+  ],
+  "live_card": {
+   "x": 230,
+   "y": 832,
+   "w": 380,
+   "h": 308,
+   "radius": 24,
+   "tilt_deg": 2.0,
+   "host_src_frame": 855,
+   "crop": {
+    "x": 130,
+    "y": 300,
+    "scale_in": 0.62
+   }
+  }
+ }
+}

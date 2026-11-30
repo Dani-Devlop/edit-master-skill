@@ -1,0 +1,37 @@
+# GENRE INDEX — the order form
+
+**How to order an edit: attach the source footage + say the genre keyword. The agent
+loads the matching preset (below), applies the M4 no-regress guard + evidence-or-invalid
+acceptance, renders with the locked engine (Remotion 4.0.547 local, chunked), and
+delivers the master via Telegram LIVE with caption "Test Edit Skill".**
+
+Engine lock (all genres): `npx remotion render src/index.ts <Comp> out.mp4 --codec h264
+--crf 18 --concurrency 2` — Remotion local is the ONLY render engine; PIL/ffmpeg decode is
+evidence-crop tooling only; Remotion failure → log + fix + retry once, then BLOCKER report
+(never a silent engine swap). Every report states the actual engine command + version.
+
+| genre keyword | version | preset | palette | signature elements | loudness target | guard |
+|---|---|---|---|---|---|---|
+| `mv` (music video) | **v36** | `presets/v36_baseline.json` | B&W-graded footage + single volt accent world | karaoke active-word captions, pseudo-UI (tap/comment/notification/heart), zoom-through shrink-to-card, polaroid live-card, kinetic lockups, counters/odometer, starburst diagrams, listicle UI, invert bite accent | −14 ±0.5 LUFS, TP ≤ −1.5 (measured on master) | v36 floor: side-by-side motion-language ≥ 8/10; V1–V7 visual fixes; B1–B10 ledger |
+| `podcast-clean` (talking head) | **v37** | `presets/v37_talkinghead_baseline.json` | clean single-accent on natural footage | cold-open hook reorder, karaoke volt system, lower-third cards, quote cards (transcript-only), beat-grid cuts on speech, auto-fit captions | −14 ±0.5 LUFS, TP ≤ −1.5 (v37 measured −14.5 / TP −1.7) | critic ≥ 8; face-safe tape rule; no invented identity |
+| `ref-pixel-worlds` | **v39** | `presets/v39_refstyle_baseline.json` | pixel/retro world palettes per reference family | pixel-grid canvases, halftone/retro overlays, ref-style scene grammar from proven families | −14 ±0.5 LUFS, TP ≤ −1.5 (v39.1 measured −13.7 / TP −2.4) | M4 no-regress; [ref\|proven\|new] sheets per family |
+| `car` / `product-cinematic` | **v43-car** | `presets/v43_car_darkneon_baseline.json` | restrained dark-neon; blacks 8–12 IRE; single car-red accent | cold-open detail, beat cuts + 0.5x/1.5x eased speed-ramps, shape match-cuts, short whips (≤6f), badge/wheel/headlight subtle glow (bloom r≤8px i≤0.5), spec callouts with leader-lines + odometer rpm, lower-third badge, loop + text outro, wheel-ring 2–3px a≤0.6, grain ≤0.06 vignette ≤0.3 | −14 ±0.5 LUFS, TP ≤ −1.5 (v43 measured −13.9 / TP −3.8) | R1–R6 restraint census; critic ≥ 8 (v43 = 8.7); evidence crops per claim |
+| `testimonial` / `personal-brand` | **v43-volt** (F15) | `presets/v43_volt_personalbrand_baseline.json` | off-white grid canvas + single VOLT accent + black cards; pink/magenta only in IG avatar-ring gradient | E1 pixel-confetti volt burst + 2-line VOLT lockup; E2 IG profile card over blurred footage (focus-pull) + volt halftone dot-grid; E3 zoom-through to rounded-rect card on white grid; E4 white-canvas avatar-ring + sparkle listicle (active word VOLT + glow); E5 floating black stat-cards with DOF parallax; bold sans + serif-italic accents; volt tape/underline | −14 ±0.5 LUFS, TP ≤ −1.5 (v43 measured −14.3 / TP −1.6) | identity: never invent handle/stats (omit fields); bio/niche verbatim from transcript; quote-card transcript-only; V5-TAPE face-safe rule (v44 audit: 0 violations) |
+
+## Cross-genre rules (all rows)
+
+- **V5-TAPE face-safe rule** — in ALL styles, tape/lockup/keyword bars NEVER cross
+  eyes/face: measure the face bbox per frame (rembg/mediapipe/cv2 cascade), assert zero
+  overlap, place the bar above head-top (with margin) or below chin. Registered in both
+  v43 presets; v44 patch is the worked example (before/after crops in
+  `download/v44_evidence/`).
+- **Quote-card transcript-only** — quote cards may show text present in the
+  transcript/ASR only; never invented quotes.
+- **Identity truth** — handle/follower counts/verified badges only when owner-provided
+  or verifiable; otherwise omit the field and keep the card shape.
+- **Evidence-or-invalid** — every claimed fix/pass ships a decoded-frame crop from the
+  delivered master; a claim without a crop is invalid. Contact sheet (1 frame/scene) +
+  master shipped; blind motion-aware critic ≥ 8/10, stop-loss 2 rounds, owner eyeballs
+  and decides.
+- **M4 no-regress** — additive-only: a new render must not regress the v36 floor or its
+  own registered baseline.

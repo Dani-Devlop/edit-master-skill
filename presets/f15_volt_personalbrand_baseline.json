@@ -7,10 +7,11 @@
   "reference_learned": "Ava / personalbrandlaunch ref (VOLT style) inventoried in PHASE 43 brief; vocabulary banked via L2 scenes.design 'Lime ribbon studio talking head' + 'Bold caption talking head' (see components/prompt-bank/L1_L2_L3_L4_BANK.md)",
   "master": {
     "file": "download/v43_volt_master.mp4",
-    "sha256_16": "SEE-FINAL-REPORT",
+    "sha256_16": "0ad96da829ac2dca",
+    "v44_face_safe_patch": "PHASE 44 moved the 41.0-43.63s tape above head-top (only frames 1215-1309 rebuilt); patched master download/v44_volt_facesafe_master.mp4 sha256_16 a87269241fb9f479 — see presets/v43_volt_personalbrand_baseline.json",
     "duration_s": 45.8,
     "format": "H.264 720x1280@30, opaque, no alpha/WebM",
-    "loudness_measured": "I = -14.3 LUFS, Peak = -1.6 dBFS (ebur128 on delivered file; contract -14+/-0.5, TP<=-1.5 MET)",
+    "loudness_measured": "I = -14.3 LUFS, Peak = -1.6 dBFS (ebur128 on delivered file; contract -14+/-0.5, TP<=-1.5 MET; unchanged after v44 patch)",
     "critic": "8.8/10 motion-aware blind rubric round 1 on decoded evidence (owner eyeballs and decides)"
   },
   "engine": {

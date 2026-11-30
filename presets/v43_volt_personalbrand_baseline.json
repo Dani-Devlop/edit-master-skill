@@ -1,0 +1,73 @@
+{
+  "$schema": "baseline-registration",
+  "phase": "43 (registered 44 with V5-TAPE face-safe patch)",
+  "registered_utc": "2026-11-30",
+  "name": "v43_volt_personalbrand_baseline",
+  "family": "F15 volt personal-brand",
+  "family_floor_preset": "presets/f15_volt_personalbrand_baseline.json (PHASE 43 registration; this file adds the v44 face-safe master sha, the measured V5-TAPE rule and the genre-order-form entry)",
+  "style_trigger": "single-speaker talk-head footage + personal-brand / agency / hiring promo request => F15 volt personal-brand style",
+  "role": "REFERENCE QUALITY FLOOR for testimonial / personal-brand edits (genre order form: testimonial/personal-brand -> v43-volt).",
+  "master": {
+    "file": "download/v44_volt_facesafe_master.mp4",
+    "sha256_16": "a87269241fb9f479",
+    "duration_s": 45.8,
+    "format": "H.264 720x1280@30, opaque, no alpha/WebM",
+    "history": "v43 master sha256_16 0ad96da829ac2dca; PHASE 44 V5-TAPE patch rebuilt frames 1215-1309 (master 40.500-43.633s) in Remotion 4.0.547 to move the 'GIVING VIRALIZED A GO' tape above head-top; rest of master byte-stream untouched, audio track untouched",
+    "critic": "8.8/10 agent motion-aware blind rubric on decoded evidence (owner eyeballs sheet and decides)"
+  },
+  "engine": {
+    "primary": "Remotion 4.0.547 local (npx remotion render src/index.ts <Comp> out.mp4 --codec h264 --crf 18 --concurrency 2; chunked per E6)",
+    "helpers": "histmap (alpha_composite glows / spring_pop / smootherstep / auto-fit / sparse foley / keyframe-QA)",
+    "engine_lock": "PIL/ffmpeg decode = EVIDENCE CROPS ONLY, never a render engine. Remotion failure -> log + fix + retry ONCE, then BLOCKER report; never silently swap engines.",
+    "asr": "faster-whisper word timestamps + diarization (single-speaker assert)",
+    "matte": "rembg isnet-general-use + alpha-levels (real speaker cutout for avatar)",
+    "audio": "ffmpeg 2-pass loudnorm"
+  },
+  "palette": {
+    "canvas": "off-white grid canvas",
+    "accent": "single VOLT (measured on tape: rgb(206,224,82)); ONE volt accent per world",
+    "cards": "black rounded cards",
+    "pink_rule": "pink/magenta ONLY inside the IG avatar-ring gradient"
+  },
+  "elements_locked": {
+    "E1": "pixel-confetti volt burst + large VOLT name lockup (2-line) over footage",
+    "E2": "IG profile card (dark rounded; avatar circle with volt-pink ring; handle + verified; name | niche; posts/followers/following; bio; link) centered over BLURRED footage with deliberate focus-pull + volt halftone dot-grid overlay",
+    "E3": "zoom-through: footage shrinks to rounded-rect card landing on white grid canvas",
+    "E4": "white-canvas section: avatar circle (volt ring + soft glow) top; sans-black heading; sparkle-bullet listicle (4-point star), active word VOLT + glow, inactive grey; occasional serif-italic word",
+    "E5": "floating black stat-cards (avatar ring + posts/followers/following) scattered with depth-of-field (background blurred/grey, foreground crisp); keyword VOLT highlight"
+  },
+  "type_locked": "bold sans (Inter/Montserrat) + serif-italic accents; volt tape/underline highlights",
+  "motion_locked": "spring_pop, pixel-confetti, halftone fade, card-scatter parallax, focus pulls; tape pop = left-anchored wipe, instant 0.79 width then smootherstep to 1.0 over ~10 frames (measured)",
+  "talking_head_discipline": [
+    "face-safe: no marks/graphics on the face (V5-TAPE below is the enforced, measured rule)",
+    "auto-fit captions (34->28pt), no internal/spec labels burned in",
+    "alpha_composite glows (no blobs / no drag marks)",
+    "single volt accent on white; footage stays natural grade (identity verified: master footage = source pixels)",
+    "loudnorm -14 +/-0.5 LUFS, TP <= -1.5 dB measured on final master"
+  ],
+  "identity_rules": [
+    "NEVER invent handle / followers / verified badge / stats; omit fields when not owner-provided (keep card shape)",
+    "niche/bio taken verbatim from transcript",
+    "avatar = REAL rembg/isnet cutout of the speaker + alpha-levels, never a placeholder face",
+    "quote-card transcript-only rule: quote cards may show text present in the transcript/ASR only"
+  ],
+  "measured_on_master": {
+    "loudnorm": "I=-14.3 LUFS, TP=-1.6 dBFS (ebur128 on delivered master; re-measured after v44 patch, audio untouched)",
+    "identity": "no handle/verified/followers invented; niche+bio verbatim from transcript; avatar = real isnet cutout",
+    "accent": "single VOLT; pink/magenta only inside IG avatar-ring gradient (F15 rule)",
+    "face_safe_v5_audit": "PHASE 44: per-frame face bbox (OpenCV frontalface cascade) vs tape bbox zero overlap on rebuilt range; full-master audit 180 faces checked, 0 volt pixels in face boxes"
+  },
+  "face_safe_tape_rule": {
+    "id": "V5-TAPE",
+    "rule": "in ALL styles, tape/lockup/keyword bars NEVER cross eyes/face: measure face bbox per frame (rembg/mediapipe/cv2 cascade), assert zero overlap, place above head-top (with margin) or below chin",
+    "verified_by": "v44_evidence/v44_qa_report.json + before/after crops"
+  },
+  "guards": [
+    "M4 no-regress vs v36 floor and this preset",
+    "evidence-or-invalid: every claimed fix/pass ships a decoded crop from the delivered master",
+    "face-safe tape rule (V5-TAPE)",
+    "quote-card transcript-only rule",
+    "additive-only: presets and helpers extend, never regress"
+  ],
+  "acceptance_contract": "contact sheet (1 frame/scene) + [ref|proven|new] sheets + decoded crops from the delivered master; motion-aware critic >= 8/10 (stop-loss 2); owner eyeballs and decides; loudness/loop measured, never asserted."
+}

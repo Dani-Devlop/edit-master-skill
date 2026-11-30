@@ -113,53 +113,18 @@ keyframes each, no internal labels. Captons: "Test Edit Skill — preset <genre>
   see docs/p37/PHASE37.md); single-accent discipline + natural grade scored 8 by critic
 - evidence: docs/p37/evidence/ (15-scene contact sheet, [source|ours] pairs, 11 V-fix crops)
 
-## PHASE 39 — floors locked + regression guard (STEP 0)
-- v37 master sha256:30499677fc73bc6f (81.97s) registered in
-  `presets/v37_talkinghead_baseline.json` as the talking-head FLOOR;
-  v36 sha256:60e28dae32ab6ec0 remains the MV floor. `docs/PROVEN_RECIPE.md`
-  = immutable proven pipeline (M2); new tools additive-only (M3).
-- Motion-aware critic defined (SKILL.md "Quality floors"): frame-PAIRS/deltas
-  + audio cues; target >=8/10 vs refs; stop-loss 2/method.
-- Owner verdicts: v36 sheet eyeballed OK (critic 8.5). v37 verdicts PENDING on
-  the recorded owner-decision items (outro CTA/handle invention, voice-tag
-  grammar, stills-only motion polish) — no verdict fabricated; v39 must clear
-  the M4 regression guard vs v37 on every axis before owner eyeball.
-- CI disabled: .github/workflows removed; pushes trigger nothing (NO-RUN/NO-CI).
-
-## v39 EKKO CAST × 4-quadrant ref vocabulary (PHASE 39-FINAL)
-- master 81.86s 720x1280@30 · sha256:77a74f1a85db4c06 · Remotion 4.0.547 (3-chunk render)
-- loudness MEASURED: I=-14.2 LUFS / TP=-1.7 dBFS / LRA 4.6 (contract met)
-- F1-F4 ref worlds landed on all former static gaps + priority chips + word-odometer +
-  clean EKKO CAST end card over the source's own glitch-decay outro
-- blind critic rounds: 5.0 → 5.0 → 6.0 (independent subagent, frames-only); M4 guard vs
-  v37: no axis regressed; captions/kinetic/ui/scene-logic/motion all improved
-- evidence: docs/p39/PHASE39.md, v39_contact_sheet, v39_guard_pairs, 16 decoded crops;
-  owner verdict PENDING (owner eyeballs and decides post/iterate)
-
-## v39.1 polish re-render (PHASE 41 STEP 0)
-- master 81.91s `sha256:d51b9fc62e45ca2c` · Remotion 4.0.547 (3-chunk, 2-core)
-- loudness MEASURED on final AAC: **I=-13.7 LUFS / TP=-2.4 dBFS** (contract met)
-- Ph40 P1-P5 verified by decoded crops from the delivered master:
-  P1 hook = upper-third lockup, no card over face/mic, no full-frame red wash ·
-  P2 scrambles decode <=0.4s (12f), held frames OCR-clean, garble mid-transition only ·
-  P3 F2 phone card prefilled (typewriter + DM-reply rows from ~0.6-1.2s), F3 maroon
-  world filled (pixel grid + [SAME]/[CHANGE] chips from frame 1) ·
-  P4 karaoke plate dark+white on light worlds · P5 quote/graph margins + labels legible
-- M4 regression guard [proven r2 | v39.1 r3]: 0 regressions; hook/F2-fill/F3-fill
-  axes improved; outro EKKO CAST clean
-
-## v41 cinematic car reel — Porsche 911 GT3 (PHASE 41)
-- master 13.035s 720x1280@30 `sha256:f762af987f0e7e03` · Remotion 4.0.547
-- source: 13.02s b-roll, 11 native cuts used AS the beat grid; no speech -> no karaoke
-- graphics: GT3 kinetic lockup hook, PORSCHE 911 GT3 name card, leader-line spec
-  chips (0-100 3.4S / 4.0L FLAT-6 / 20"21" FORGED / 318 KM/H — all Porsche.com-verified;
-  hp omitted generation-ambiguous), rpm odometer roll 6,500->9,000 + REDLINE,
-  NATURALLY ASPIRATED tape, frozen-frame loop-hold outro
-- loudness MEASURED: **I=-14.0 LUFS / TP=-3.4 dBFS** (contract met)
-- blind motion-aware critic (independent subagent): r1 7.0 -> r2 7.0 (stop-loss);
-  r2 blockers fixed + measured: loop-hold luma 8.7 -> 102.2 (frozen frame-0),
-  camera easing ease-out, chips 20->24px, grain 0.05->0.10, vignette 0.30->0.36;
-  "foley late" traced to SOURCE audio (its own LF peaks sit cut+5-7f — measured
-  identical on raw clip); OWNER eyeball decides post/iterate
-- evidence: v41_contact_sheet, v41_crops_board (8 decoded crops), guard pairs
-  [v39 vocabulary | v41 vocabulary] (out/p41 boards + download/v41_master.mp4)
+## PHASE 44 — V5-TAPE face-safe patch (v44-volt master)
+- Owner directive: tape/lockup/keyword bars NEVER cross eyes/face. The v43-volt tape
+  "GIVING VIRALIZED A GO" sat across the eyes (master 41.0-43.63s).
+- Fix: rebuilt ONLY frames 1215-1309 (40.500-43.633s) in Remotion 4.0.547 — layer1 master
+  passthrough + layer2 aligned clean-source patch (offset 2.10s verified, identity grade)
+  + layer3 tape repositioned above head-top (tape bottom 446px vs head-top min 472px).
+  Rest of the master untouched by construction; audio track untouched.
+- Measured: loudness re-measured **-14.3 LUFS / TP -1.6 (unchanged)**; splice boundary
+  continuity 3.54 vs natural 3.37 (adjacent-frame equal); passthrough outside patch+tape
+  diff mean 2.0-2.2 (codec noise); full-master V5 audit **180 faces, 0 violations**.
+- Delivered: `download/v44_volt_facesafe_master.mp4` (sha16 `a87269241fb9f479`) +
+  before/after crops + contact sheet in `download/v44_evidence/`.
+- Baselines registered: `presets/v43_car_darkneon_baseline.json` (R1-R6 floor) +
+  `presets/v43_volt_personalbrand_baseline.json` (F15 floor + face-safe tape rule +
+  quote-card transcript-only rule); order form: `docs/GENRE_INDEX.md`.

@@ -1323,3 +1323,38 @@ the IG/YT reference look (side-by-side >= 8/10).** Baseline registered in
 zoom-through/polaroid techniques, loudnorm contract, V1-V7 visual fixes,
 evidence-or-invalid acceptance). Every render ships a contact sheet + decoded-frame
 crops from the delivered master; a claimed fix without a crop is INVALID.
+
+## Genre order form — PHASE 44 (how to order an edit)
+
+**Future edit = attach the source + say the genre keyword. The agent loads the matching
+preset from `presets/`, applies the M4 no-regress guard + evidence-or-invalid acceptance,
+renders with the locked engine (Remotion 4.0.547 local, chunked; the report states the
+actual engine command + version), and delivers via Telegram LIVE.**
+
+Mapping (full table with palettes/elements/loudness targets per genre: `docs/GENRE_INDEX.md`):
+
+- `mv` -> **v36** (`presets/v36_baseline.json`)
+- `podcast-clean` -> **v37** (floor: v37 master + docs/p37/PHASE37.md)
+- `ref-pixel-worlds` -> **v39** (floor: v39 master + evidence boards)
+- `car` / `product-cinematic` -> **v43-car** (`presets/v43_car_darkneon_baseline.json`, R1-R6 restrained dark-neon)
+- `testimonial` / `personal-brand` -> **v43-volt** (`presets/v43_volt_personalbrand_baseline.json`, family F15)
+
+Style trigger (registered): **single-speaker talk-head + personal-brand/agency/hiring
+promo request => F15 volt personal-brand style** (off-white grid canvas + single VOLT
+accent + black cards; IG profile card; zoom-through; sparkle listicle; floating
+stat-cards; pink/magenta only in the avatar-ring gradient).
+
+## V5-TAPE — face-safe tape rule (PHASE 44, ALL styles)
+
+In ALL styles, tape/lockup/keyword bars NEVER cross eyes/face:
+
+1. Measure the face bbox per frame (rembg/mediapipe/OpenCV frontalface cascade).
+2. Assert ZERO overlap between the bar bbox and the face bbox on every frame.
+3. Place the bar above head-top (with margin) or below chin — never across the eyes.
+
+Worked example: the v43-volt master's "GIVING VIRALIZED A GO" tape sat across the eyes at
+41-43s. PHASE 44 rebuilt only that range in Remotion (master passthrough + aligned
+source-pixel patch + repositioned tape; rest of the master untouched by construction),
+re-measured loudness (unchanged: -14.3 LUFS / TP -1.6), and shipped before/after crops +
+a full-master audit (180 faces, 0 violations). Evidence: `download/v44_evidence/`.
+Both v43 presets encode this rule; `docs/GENRE_INDEX.md` carries it cross-genre.

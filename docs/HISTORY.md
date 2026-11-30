@@ -190,22 +190,23 @@ v26b re-render honestly blocked, owner asked once, queue continued per contract.
   (4) shell sessions in this sandbox may SIGKILL mid-command — commands must be
   idempotent/resumable and files verified in separate calls.
 
-## PHASE 41 (2026-11-30) — v39.1 polish registered + cinematic car genre v41
-- STEP 0: Ph40 P1-P5 polish applied to components/p39-render/src/refkit.tsx
-  (additive, p37-render untouched), master re-rendered r3 (chunked 3x818f, 2 cores),
-  guard pair PASS, presets/v39_refstyle_baseline.json registered, SKILL.md floors
-  extended with "edit like v39" ref-style line.
-- STEP 1-2: cinematic car edit v41 — Porsche 911 GT3 b-roll (13.02s, 11 native cuts
-  = beat grid, no speech -> no karaoke), verified-spec callouts only (Porsche.com:
-  4.0L NA flat-6 / 9,000 rpm / 0-100 3.4s / 318 km/h; hp omitted as gen-ambiguous),
-  Remotion + shotcraft shot grammar + histmap helpers, banked additive.
-- Lessons: (1) ffmpeg alimiter default level=enabled re-normalizes output toward 0dB
-  and silently defeats the ceiling — always level=disabled; (2) dense constant beds
-  (engine drone) cannot meet I=-14 with TP<=-1.5 by pure gain — compress(-6dB,4:1)
-  + makeup + brickwall(-3dB sample = ~-2.4 true peak) chain lands both; (3) ebur128
-  Peak is TRUE peak (4x oversampled) — verify against contract with peak=true.
-- v41 results: master sha f762af987f0e7e03, I=-14.0/TP=-3.4, critic r1 7.0 -> r2 7.0
-  (stop-loss) -> r3 measured fixes (loop-hold luma 102.2, easing, chips, grain,
-  vignette); "foley late" traced to source-inherent audio (identical LF offsets
-  measured on raw clip); video-shotcraft first production use (ADOPTION-LOG);
-  render path banked as components/p41-car-render/ (additive).
+## PHASE 44 (2026-11-30) — V5-TAPE face-safe rule + v43 baselines + genre order form
+- V5-TAPE: face bbox measured per frame; tape/lockup/keyword bars never cross eyes/face;
+  assert zero overlap; place above head-top or below chin.
+- v43-volt "GIVING VIRALIZED A GO" tape (41.0-43.63s) moved above head-top: only frames
+  1215-1309 rebuilt in Remotion 4.0.547 (master passthrough + aligned source-pixel patch
+  [identity grade verified] + repositioned tape); rest identical by construction; audio
+  untouched; loudness re-measured unchanged (-14.3 LUFS / TP -1.6); full-master audit 180
+  faces / 0 violations; before/after crops shipped (download/v44_evidence/).
+- Registered `presets/v43_car_darkneon_baseline.json` + `presets/v43_volt_personalbrand_baseline.json`
+  (Remotion 4.0.547; R1-R6; F15 E1-E5; quote-card transcript-only rule; face-safe tape rule);
+  `docs/GENRE_INDEX.md` = genre order form (mv/podcast-clean/ref-pixel-worlds/car/product-cinematic/
+  testimonial-personal-brand -> trigger keywords + palette + elements + loudness + guard);
+  SKILL.md gained the genre-order flow + V5-TAPE rule (F15 trigger already registered PHASE 43).
+- Honest notes: this session's worktree was stale at Phase 37 (sandbox recycle) — the
+  GUARD floor was applied from presets/v36_baseline.json + SKILL.md, then reconciled with
+  docs/PROVEN_RECIPE.md (on main since Phase 39 STEP 0) at rebase before push; no engine
+  drift (all v44 rendering = Remotion 4.0.547 local, command+version logged). GitHub PAT
+  and Telegram bot token were exposed in-session per owner note — rotation is
+  owner-action (GitHub settings / @BotFather /revoke); local secret file purged at
+  cleanup; repo secret-scanned before push.

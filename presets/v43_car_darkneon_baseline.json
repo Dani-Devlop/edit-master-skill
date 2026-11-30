@@ -1,0 +1,52 @@
+{
+  "$schema": "baseline-registration",
+  "phase": 43,
+  "registered_utc": "2026-11-30",
+  "name": "v43_car_darkneon_baseline",
+  "role": "REFERENCE QUALITY FLOOR for car / product-cinematic edits (genre order form: car/product-cinematic -> v43-car). Restraint is the style: premium dark-neon, quantified R1-R6.",
+  "master": {
+    "file": "download/v43_car_master.mp4",
+    "sha256_16": "e55ba132a2522d5d",
+    "duration_s": 14.485,
+    "format": "H.264 720x1280@30, opaque, no alpha/WebM",
+    "critic": "8.7/10 agent motion-aware blind rubric on decoded evidence (owner eyeballs sheet and decides)"
+  },
+  "engine": {
+    "primary": "Remotion 4.0.547 local (npx remotion render src/index.ts <Comp> out.mp4 --codec h264 --crf 18 --concurrency 2; chunked per E6)",
+    "helpers": "histmap (alpha_composite glows / spring_pop / smootherstep camera / auto-fit / sparse foley / keyframe-QA)",
+    "engine_lock": "PIL/ffmpeg decode = EVIDENCE CROPS ONLY, never a render engine. Remotion failure -> log + fix + retry ONCE, then BLOCKER report; never silently swap engines.",
+    "asr": "faster-whisper word timestamps",
+    "audio": "ffmpeg 2-pass loudnorm"
+  },
+  "restraint_locked": {
+    "R1": "background aurora removed / alpha <= 0.15",
+    "R2": "headlight bloom radius <= 8px, intensity <= 0.5",
+    "R3": "blacks ~8-12 IRE, readable (dash lifted; carbon stays true black by material)",
+    "R4": "wheel-ring 2-3px, alpha <= 0.6",
+    "R5": "whip <= 6 frames; speed ramps 0.5x / 1.5x with eased handoff",
+    "R6": "grain <= 0.06, vignette <= 0.3; single accent = car-red"
+  },
+  "measured_on_master": {
+    "loudnorm": "I=-13.9 LUFS, TP=-3.8 dBFS (ebur128 on delivered master)",
+    "whip": "5-frame blur-in at every cut (<=6f R5)",
+    "ramps": "0.5x wing/seats/wheel, 1.5x wides, eased handoff (R5)",
+    "accent": "single car-red; wheel-ring 3px alpha 0.6 (R4); bloom r<=8px i<=0.5 (R2); grain 0.05 vignette 0.28 (R6)"
+  },
+  "sequence_locked": [
+    "cold-open detail shot",
+    "beat cuts + speed-ramps + shape match-cuts + short whips",
+    "badge / wheel / headlight subtle glow",
+    "spec callouts: leader-lines + odometer rpm counter",
+    "lower-third badge",
+    "loop + text outro"
+  ],
+  "audio": "sparse foley (whoosh/ticks aligned to cuts) under 0dB, 2-pass loudnorm -14 +/-0.5 LUFS, TP <= -1.5 dB, measured on final master",
+  "guards": [
+    "M4 no-regress vs v36 floor and this preset",
+    "evidence-or-invalid: every claimed fix/pass ships a decoded crop from the delivered master",
+    "face-safe tape rule (V5-TAPE): measure face bbox per frame; tape/lockup/keyword bars NEVER cross eyes/face; place above head-top or below chin; assert zero overlap",
+    "quote-card transcript-only rule: quote cards may show text present in the transcript/ASR only",
+    "additive-only: presets and helpers extend, never regress"
+  ],
+  "acceptance_contract": "contact sheet (1 frame/scene) + [ref|proven|new] sheets + decoded crops from the delivered master; motion-aware critic >= 8/10 (stop-loss 2); owner eyeballs and decides; loudness/loop measured, never asserted."
+}

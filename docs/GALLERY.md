@@ -128,3 +128,22 @@ keyframes each, no internal labels. Captons: "Test Edit Skill — preset <genre>
 - Baselines registered: `presets/v43_car_darkneon_baseline.json` (R1-R6 floor) +
   `presets/v43_volt_personalbrand_baseline.json` (F15 floor + face-safe tape rule +
   quote-card transcript-only rule); order form: `docs/GENRE_INDEX.md`.
+
+## PHASE 45-R3 — v45 VOLT platform-safe polish (IG/Shorts/TikTok)
+- Master `download/v45_volt_platformsafe_master.mp4` · sha16 `c54bb3a46a9cba77` · 45.8s ·
+  720x1280@30 H.264 · engine: Remotion 4.0.547 local
+  (`npx remotion render src/index.ts VoltReel45 out/v45_video_ig.mp4 --codec h264 --crf 18
+  --concurrency 2 --props '{"target":"ig"}'`; audio = v44 master stream muxed, loudness unchanged)
+- 5 owner fixes + L1/L2: hook locked to the 14-22% band (was y<14% "too high"); dim word-carousel
+  killed -> ONE line <=6 words with active-word volt highlight, above the 65% UI line (measured
+  punch-in 1.16 anchored at the chin keeps the face clear, bottom edge pinned — no letterbox);
+  E3 zoom-through face-centered card 55.97%W with full head+shoulders (was 45.8%W half-face at 0:14);
+  E4 voids at 0:16/0:34 filled (mini footage-card face-anchored + volt halftone panel; empty-in-safe
+  16.4%/13.9% <= 20%); E5 pills SHARP (Laplacian var 98.3 -> 372.5), diagonal wall stack, never over
+  face; volt-on-white = BLACK text on volt tape (listicle keywords + outro GROWING).
+- Layout = data file: `layouts/volt_layout.json` (per-platform 2026 zones) -> geometry -> render
+  `--target=ig|shorts|tiktok`; source in `components/p45-render/`.
+- Measured: loudness **-14.3 LUFS / TP -1.6** (unchanged vs v44); layout assert **13/13 PASS, 0
+  violations**; face audit 124 faces / 0 overlaps; M4 side-by-side [v44|v45] 11 timestamps — no axis
+  regresses. Evidence: `download/v45_evidence/` (guard pairs, 8 fix crops, 3-frame safe-zone proof,
+  platform compare, contact sheet, sharpness axis).

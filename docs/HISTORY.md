@@ -210,3 +210,40 @@ v26b re-render honestly blocked, owner asked once, queue continued per contract.
   and Telegram bot token were exposed in-session per owner note — rotation is
   owner-action (GitHub settings / @BotFather /revoke); local secret file purged at
   cleanup; repo secret-scanned before push.
+
+## PHASE 45-R3 (2026-11-30) — v45 VOLT polish: real 2026 platform safe zones + pace + 5 owner fixes
+- L1 layout-as-data: `layouts/volt_layout.json` encodes per-platform keep-outs/bands (IG default:
+  top 0-14%, bottom 65-100%, caption band 52-64%, hook band 14-22%; Shorts 10/70/58-68;
+  TikTok 12/72/60-70) from 2026 sources (Meta Creator Guide + ignitesocialmedia + lucidmedia +
+  adkit + vervecreative + poster.ly + createcomfy + vidplate); render picks the preset via
+  `--target=ig|shorts|tiktok`; geometry generator emits `volt_geometry.json` consumed by BOTH the
+  component and the auditor (single source of truth, no drift).
+- Face-safe resolution: this chest-up footage (measured chin 59-63%) cannot host a caption above
+  the 65% line without a reframe — caption scenes get a measured punch-in (scale 1.16, anchored at
+  the per-window chin, bottom edge pinned exactly) so the chin clears the caption band and the hair
+  stays fully visible; punch eases out 750-756 (25.0-25.2s) right after the caption window, before
+  the pills pop. Chin_out 707/730/735 vs caption-box top 751-752 (>=14px face margin kept).
+- L2 pace: dim word-carousel KILLED -> one-line chunks (punctuation/gap split, 0.9s min-hold merge,
+  <=6 words), active-word volt highlight, state change 3f; listicle stagger 0.8s/item, full-list
+  hold 4.1/4.0s (>=1.5s), min shot 1.97s (>=1.2s); speaker audio never sped up (stream unchanged).
+- L3: zoom-through crop anchored on the measured face bbox, FULL head+shoulders, card 403px =
+  55.97%W (>=55%) at y 183 inside the safe column; "SINCE I STARTED..." tape slot below the card
+  inside the column (was: half-face crop + tape in the UI minefield).
+- L4: volt-on-white = BLACK text on volt tape everywhere (VIRALIZED/TRIPLED/MAKES SENSE keywords,
+  outro GROWING); listicle block centered under the avatar-ring header, filled below with a sharp
+  face-anchored footage mini-card + volt halftone panel + header strip; empty-in-safe-column
+  16.4%/13.9% (<=20% target).
+- L5: E5 backdrop blur REMOVED (footage sharp; Laplacian var 98.3 -> 372.5); 3 pill cards diagonal
+  in wall space above/beside the head, bottoms <=446px vs face top 473px, inside the safe column,
+  soft drop-shadow kept.
+- Guard: M4 side-by-side [v44 | v45] at 11 matched timestamps (no axis regresses); layout assert
+  13/13 PASS / 0 violations (keep-out volt-free on canvas scenes, caption band vs chin, face
+  overlap 0 across 124 faces, E3 ratio, E4 empty ratio, pills clear, pacing); loudness re-measured
+  -14.3 LUFS / TP -1.6 = v44 (audio stream identical). Evidence in `download/v45_evidence/`.
+- Honest notes: master rendered video-only in Remotion 4.0.547 then muxed with the v44 master
+  audio stream (ffmpeg mux; loudness unchanged by construction AND measured). Shorts/TikTok targets
+  verified via the geometry assert + still-frame zone overlays (owner's default target = IG,
+  pixel-audited). The punch-in is an intentional reframe required to satisfy BOTH face-safe AND
+  above-the-65%-line captions on chest-up footage. GitHub PAT + Telegram bot token were exposed in
+  the session CONFIG again — rotation remains owner-action (GitHub settings / @BotFather /revoke);
+  repo secret-scanned before push, local secret material purged at cleanup.

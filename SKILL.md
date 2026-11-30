@@ -1358,3 +1358,23 @@ source-pixel patch + repositioned tape; rest of the master untouched by construc
 re-measured loudness (unchanged: -14.3 LUFS / TP -1.6), and shipped before/after crops +
 a full-master audit (180 faces, 0 violations). Evidence: `download/v44_evidence/`.
 Both v43 presets encode this rule; `docs/GENRE_INDEX.md` carries it cross-genre.
+
+## Platform-safe zones + layout-as-data (PHASE 45-R3, talking-head / personal-brand)
+
+1. Captions/hook/cards render per platform preset from `layouts/volt_layout.json`
+   (2026 data: IG Reels DEFAULT — keep-out top 0-14% / bottom 65-100%, caption band
+   52-64%, hook band 14-22%; Shorts 10/70/58-68; TikTok 12/72/60-70). Pick with
+   `--target=ig|shorts|tiktok`; owner tweaks = edit the JSON + re-render touched scenes.
+2. Geometry is GENERATED (`scripts/p45_gen_geometry.py`) from the layout JSON +
+   measured face bboxes into `layouts/volt_geometry_ig.json` / `src/volt_geometry.json`
+   and consumed by BOTH the Remotion component and the auditor — single source of truth.
+3. Face keep-out wins over band placement: if the chin dips below the caption band
+   (chest-up footage), punch in (scale anchored at the per-window chin, bottom edge
+   pinned exactly) so captions stay above the 65% UI line without crossing the face.
+4. Layout assert (`scripts/p45_assert_layout.py`): keep-out zones graphics-free,
+   caption band vs chin, face overlap zero, E3 card >=55%W, E4 empty <=20% of safe
+   column, pills clear of face, pacing (min shot 1.2s, stagger 0.8s, full-list hold
+   >=1.5s). Ship the 3-frame safe-zone overlay proof + platform compare with the master.
+5. L2 pace: ONE caption line <=6 words, active-word volt highlight, hold >=
+   max(spoken,0.9s), state change <=4 frames; L4 contrast: volt-on-white = BLACK text
+   on volt tape, never volt glyphs on a light canvas.

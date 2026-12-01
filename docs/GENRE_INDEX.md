@@ -38,7 +38,14 @@ evidence-crop tooling only; Remotion failure → log + fix + retry once, then BL
 - **M4 no-regress** — additive-only: a new render must not regress the v36 floor or its
   own registered baseline.
 
-| `vlog-walk` (F18 outdoor walking selfie) | **v50** | `presets/f18_vlogwalk_baseline.json` | stabilized handheld look + dark plates white text on live footage (volt never on sky) + v47 face-card canvas scenes | vidstab + wind-denoise + highlight roll-off + face-track reframe (eye line 33.6%); karaoke dark plates below measured chin; pattern-interrupt INSIDE the caption plate; transcript-only quote as canvas scene with face-card | −14 ±0.5 LUFS, TP ≤ −1.5 TRUE peak (v50 measured −14.2 / −1.7 post-AAC) | dynamic face keep-out wins over fixed bands; assert 13/13; mog 6/6; R1 music CC-BY credit line M6 |
+| `vlog-walk` (F18 outdoor walking selfie) | **v51** | `presets/f18_vlogwalk_baseline.json` | stabilized handheld look + dark plates white text on live footage (volt never on sky) + v47 face-card canvas scenes; STYLE VARIETY: 2 style options offered upfront (A=volt facecard, B=v39 ref-pixel-worlds) | vidstab + wind-denoise + highlight roll-off + face-track reframe (eye line 33.6%); F1 card-window crop solved from measured face envelope (strip detector + 4% pad assert); F2 mode runs >=75f + zoom-through/crossfade switches; F3 dense landing (geometric union empty <=10%, loop seam MAD <=2); F4 voice presence EQ + de-ess + 2:1 glue (delta -0.1 LU) | −14 ±0.5 LUFS, TP ≤ −1.5 TRUE peak post-AAC (v51A −13.9/−2.2, v51B −13.9/−2.1) | dynamic face keep-out wins over fixed bands; assert 28/28 + 29/29; mog 6/6 both; R1 music CC-BY credit line M6; PL1-PL8 encoded |
+
+### Style variety rule (registered from PHASE 51)
+
+- **F5-51 STYLE VARIETY (permanent)** — every future edit offers 2 style options
+  UPFRONT (owner picks, or default A + second style B rendered for comparison).
+  Variant B reuses the SAME footage/words/timeline with a second GENRE_INDEX style
+  (default = v39 ref-pixel worlds) and passes the SAME face-safe/layout/loudness gates.
 
 ### Face-card rules (F1–F5, registered from PHASE 47)
 

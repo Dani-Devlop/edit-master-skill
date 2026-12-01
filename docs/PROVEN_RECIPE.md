@@ -71,3 +71,39 @@
   limiter headroom (-2.3dB) + linear gain — for long masters on small sandboxes.
 - ffmpeg exit-hang at EOF on concatenated streams: rebuild as video-remux + filter-concat
   audio + `-shortest` mux (decode verified via -progress; frames all decodable).
+
+## Pipeline lessons PL1-PL8 (encoded at PHASE 51, source = Ph50/51 field logs)
+- **PL1 loudnorm fallback chain** — ffmpeg loudnorm (linear+dynamic), alimiter, acompressor
+  may ALL fail the -14 window on speech-heavy mixes. Proven: numpy gain (binary search on
+  ebur128) + tanh-knee limiter at -2.16dBFS SAMPLE ceiling. Hot beds (AAC overshoot up to
+  +1.2dB, e.g. 'Wallpaper') need the ceiling pushed to -4.5dBFS. ALWAYS verify ebur128
+  peak=true POST-AAC on the delivered file, never on the wav. acompressor threshold/makeup
+  are LINEAR amplitudes, not dB. Gentle glue = threshold 0.5 (-6dB) ratio 2 attack 25ms —
+  a -18dB threshold on a -18 LUFS voice squashes 4 LU (Ph51 measured).
+- **PL2 dynamic face bands** — measure head-top/chin per footage (cv2 cascade envelope);
+  if the face crosses default bands, override hook/caption bands and log overrides in the
+  assert JSON. Card windows: visible region = [crop.y, crop.y + cardH/scale_in] must
+  contain [head_top_min - pad, chin_HaarBox_max + pad]; scale_in >= cardW/720 (video must
+  always cover the card). Haar boxes include beards: budget ~24px below the chin LINE.
+- **PL3 music fetch** — Mixkit hotlinks 403; Incompetech direct downloads OK (CC-BY,
+  credit line M6 mandatory). Beat-trim from first strong onset; duck -15.5dB under speech
+  with 0.12s ramps; full level hook/outro only.
+- **PL4 sandbox recycling** — background jobs die between turns. Run pipelines
+  synchronously in-turn AND checkpoint every stage to disk (voice chain, beds, mixes,
+  PL1 finals, masters); resume from checkpoints, never re-decode what exists.
+- **PL5 render verify** — Remotion pipe can mask bundle failures (byte-identical output).
+  Assert EXIT=0 + size delta + probe frame before accepting a render. First-attempt
+  render errors: ONE retry per the engine lock before any diagnosis.
+- **PL6 cv2 seeks** — random cap.set seeks are slow AND can silently return None on some
+  H.264 files. Frame audits = ONE sequential pass with a stash-set of needed frames;
+  compute MADs/std/energy streaming during the pass.
+- **PL7 ref-only honesty** — silero-vad / auto-editor unreachable in sandbox = logged
+  REF-ONLY in triage, never claimed as run.
+- **PL8 micro-fix nametag single-draw** — still pending owner approval (Ph48); do not
+  unilaterally change nametag grammar.
+- **wave PCM trap (Ph51)** — wave.writeframes accepts BYTES: passing a float32 numpy
+  array silently doubles the file (4 bytes/sample) and every downstream measurement
+  reads garbage (TP +4dB). Always `.astype(np.int16).tobytes()`.
+- **Fade-out before loop reveal** — the loop-reveal overlay must be a SIBLING of the
+  faded outro root, never nested inside it (opacity multiplication kills the reveal and
+  the last frame goes black: seam MAD 106 vs limit 2).

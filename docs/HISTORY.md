@@ -1,3 +1,18 @@
+## PHASE 51 (2026-12-01) — v51 fix pass (F1-F5) + variants
+- Lesson: card-window assert must detect LETTERBOX STRIPS, not total dark pixels -
+  the speaker's dark hair counts as ~3% "black" but no strips; strip = >=6 consecutive
+  rows/cols >85% black. Haar chin boxes include beards (~24px below the chin line).
+- Lesson: canvas scenes appearing at opacity 1 read as hard cuts in frame-pair MAD
+  even under a zoom-through wrapper; 12f crossfade entry spreads the swap (max/sum
+  0.81 -> pass). The loop reveal must be a SIBLING of the faded outro root - nested
+  inside it the last frame goes black (seam MAD 106).
+- Lesson: wave.writeframes(float_array) silently doubles the PCM file (4 bytes/sample)
+  -> every loudness number becomes garbage (TP +4dB). int16.tobytes() only.
+- Lesson: hot electronic beds (Wallpaper rms 0.24) overshoot +1.2dB true peak after
+  AAC; PL1 ceiling must be per-track (-2.16dBFS default, -4.5dBFS for hot beds).
+- Lesson: geometric union (v46 method) on the safe column is the proven empty-ratio
+  metric; decoded pixel-diff vs grid canvas reads ~76% "empty" for the same frame.
+- ROTATE tokens after session (standing rule).
 ## PHASE 50 (2026-11-30) — v50 EDIT#3 outdoor walk + music module
 - Lesson: on speech-heavy mixes ffmpeg loudnorm undershoots >2 LU even compensated; alimiter
   misses true peaks; acompressor options are LINEAR (threshold/makeup) not dB. Winning chain:

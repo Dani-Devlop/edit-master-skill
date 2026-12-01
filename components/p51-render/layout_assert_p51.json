@@ -1,0 +1,751 @@
+{
+ "phase": 51,
+ "generated": "2026-12-01",
+ "masters": {
+  "A": [
+   {
+    "check": "hook_plate_above_head@f30",
+    "ok": true,
+    "plate_bottom": 232,
+    "head_top": 330,
+    "margin": 98,
+    "variant": "A"
+   },
+   {
+    "check": "captions_below_chin@f300",
+    "ok": true,
+    "chin": 832,
+    "band_start": 835,
+    "variant": "A"
+   },
+   {
+    "check": "card_no_black_strips@f520",
+    "ok": true,
+    "black_ratio_info": 0.03021,
+    "max_col_strip": 0,
+    "max_row_strip": 0,
+    "method": "letterbox strip detector: >=6 consecutive rows/cols >85% black = strip",
+    "variant": "A"
+   },
+   {
+    "check": "face_in_card_pad4pct@f520",
+    "ok": true,
+    "pads_px": [
+     28,
+     20,
+     52,
+     18
+    ],
+    "need": [
+     14.24,
+     12.56
+    ],
+    "variant": "A"
+   },
+   {
+    "check": "card_no_black_strips@f700",
+    "ok": true,
+    "black_ratio_info": 0.0234,
+    "max_col_strip": 0,
+    "max_row_strip": 0,
+    "method": "letterbox strip detector: >=6 consecutive rows/cols >85% black = strip",
+    "variant": "A"
+   },
+   {
+    "check": "face_in_card_pad4pct@f700",
+    "ok": true,
+    "pads_px": [
+     42,
+     30,
+     52,
+     22
+    ],
+    "need": [
+     14.24,
+     12.56
+    ],
+    "variant": "A"
+   },
+   {
+    "check": "card_no_black_strips@f1200",
+    "ok": true,
+    "black_ratio_info": 0.02577,
+    "max_col_strip": 0,
+    "max_row_strip": 0,
+    "method": "letterbox strip detector: >=6 consecutive rows/cols >85% black = strip",
+    "variant": "A"
+   },
+   {
+    "check": "face_in_card_pad4pct@f1200",
+    "ok": true,
+    "pads_px": [
+     54,
+     30,
+     34,
+     16
+    ],
+    "need": [
+     14.24,
+     12.56
+    ],
+    "variant": "A"
+   },
+   {
+    "check": "mode_runs_ge75f",
+    "ok": true,
+    "runs": {
+     "LIVE": [
+      0,
+      450
+     ],
+     "CANVAS": [
+      450,
+      780
+     ],
+     "LIVE2": [
+      780,
+      1128
+     ],
+     "CANVAS_OUTRO": [
+      1128,
+      1332
+     ]
+    },
+    "min_run": 204,
+    "variant": "A"
+   },
+   {
+    "check": "intentional_transition@f450",
+    "ok": true,
+    "mads": [
+     13.0,
+     9.5,
+     7.6,
+     15.4,
+     14.5,
+     0.0
+    ],
+    "max_over_sum": 0.256,
+    "elevated_pairs": 5,
+    "variant": "A"
+   },
+   {
+    "check": "intentional_transition@f780",
+    "ok": true,
+    "mads": [
+     23.4,
+     15.7,
+     8.7,
+     13.3,
+     15.4,
+     0.0
+    ],
+    "max_over_sum": 0.307,
+    "elevated_pairs": 5,
+    "variant": "A"
+   },
+   {
+    "check": "intentional_transition@f1128",
+    "ok": true,
+    "mads": [
+     13.6,
+     10.0,
+     10.2,
+     12.6,
+     13.2,
+     0.0
+    ],
+    "max_over_sum": 0.228,
+    "elevated_pairs": 5,
+    "variant": "A"
+   },
+   {
+    "check": "no_live_flash@f660",
+    "ok": true,
+    "mean_luma": 239.1,
+    "note": "grid canvas present",
+    "variant": "A"
+   },
+   {
+    "check": "no_live_flash@f661",
+    "ok": true,
+    "mean_luma": 239.1,
+    "note": "grid canvas present",
+    "variant": "A"
+   },
+   {
+    "check": "no_live_flash@f662",
+    "ok": true,
+    "mean_luma": 239.1,
+    "note": "grid canvas present",
+    "variant": "A"
+   },
+   {
+    "check": "outro_empty_ratio_geometric",
+    "ok": true,
+    "empty_ratio": 0.0571,
+    "limit": 0.1,
+    "union_px": 465829,
+    "safe_area": 494024,
+    "method": "v46 geometric union on safe column",
+    "rects": [
+     [
+      104,
+      180,
+      616,
+      300
+     ],
+     [
+      92,
+      300,
+      628,
+      720
+     ],
+     [
+      140,
+      736,
+      580,
+      782
+     ],
+     [
+      230,
+      807.4,
+      610,
+      1145.4
+     ],
+     [
+      104,
+      807,
+      226,
+      1145
+     ]
+    ],
+    "variant": "A"
+   },
+   {
+    "check": "outro_content_pixels_info",
+    "ok": true,
+    "content_ratio": 0.4873,
+    "note": "info: decoded content vs pure grid canvas",
+    "variant": "A"
+   },
+   {
+    "check": "loop_seam_mad_le2",
+    "ok": true,
+    "seam_mad": 1.01,
+    "variant": "A"
+   },
+   {
+    "check": "deep_bottom_volt_free",
+    "ok": true,
+    "volt_px_per_frame": [
+     0,
+     0,
+     0
+    ],
+    "variant": "A"
+   },
+   {
+    "check": "top_keepout_volt_free",
+    "ok": true,
+    "volt_px_per_frame": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "variant": "A"
+   },
+   {
+    "check": "bf_band_card_present@f470",
+    "ok": true,
+    "card_content_frac": 0.997,
+    "variant": "A"
+   },
+   {
+    "check": "bf_band_card_present@f520",
+    "ok": true,
+    "card_content_frac": 0.992,
+    "variant": "A"
+   },
+   {
+    "check": "bf_band_card_present@f620",
+    "ok": true,
+    "card_content_frac": 0.988,
+    "variant": "A"
+   },
+   {
+    "check": "bf_band_card_present@f1160",
+    "ok": true,
+    "card_content_frac": 0.986,
+    "variant": "A"
+   },
+   {
+    "check": "bf_band_card_present@f1250",
+    "ok": true,
+    "card_content_frac": 0.989,
+    "variant": "A"
+   },
+   {
+    "check": "replay_tape_on_card_corner@f1200",
+    "ok": true,
+    "tape_volt_px": 3649,
+    "variant": "A"
+   },
+   {
+    "check": "loudness_window",
+    "ok": true,
+    "i": -13.9,
+    "tp": -2.2,
+    "window": "-14+/-0.5, TP<=-1.5 (post-AAC)",
+    "variant": "A"
+   },
+   {
+    "check": "frames_1332",
+    "ok": true,
+    "frames": 1332,
+    "variant": "A"
+   }
+  ],
+  "B": [
+   {
+    "check": "hook_plate_above_head@f30",
+    "ok": true,
+    "plate_bottom": 232,
+    "head_top": 336,
+    "margin": 104,
+    "variant": "B"
+   },
+   {
+    "check": "captions_below_chin@f300",
+    "ok": true,
+    "chin": 834,
+    "band_start": 835,
+    "variant": "B"
+   },
+   {
+    "check": "card_no_black_strips@f520",
+    "ok": true,
+    "black_ratio_info": 0.03474,
+    "max_col_strip": 0,
+    "max_row_strip": 0,
+    "method": "letterbox strip detector: >=6 consecutive rows/cols >85% black = strip",
+    "variant": "B"
+   },
+   {
+    "check": "face_in_card_pad4pct@f520",
+    "ok": true,
+    "pads_px": [
+     30,
+     22,
+     52,
+     18
+    ],
+    "need": [
+     14.24,
+     12.56
+    ],
+    "variant": "B"
+   },
+   {
+    "check": "card_no_black_strips@f700",
+    "ok": true,
+    "black_ratio_info": 0.02798,
+    "max_col_strip": 0,
+    "max_row_strip": 0,
+    "method": "letterbox strip detector: >=6 consecutive rows/cols >85% black = strip",
+    "variant": "B"
+   },
+   {
+    "check": "face_in_card_pad4pct@f700",
+    "ok": true,
+    "pads_px": [
+     42,
+     30,
+     50,
+     20
+    ],
+    "need": [
+     14.24,
+     12.56
+    ],
+    "variant": "B"
+   },
+   {
+    "check": "card_no_black_strips@f1200",
+    "ok": true,
+    "black_ratio_info": 0.02942,
+    "max_col_strip": 0,
+    "max_row_strip": 0,
+    "method": "letterbox strip detector: >=6 consecutive rows/cols >85% black = strip",
+    "variant": "B"
+   },
+   {
+    "check": "face_in_card_pad4pct@f1200",
+    "ok": true,
+    "pads_px": [
+     54,
+     32,
+     36,
+     16
+    ],
+    "need": [
+     14.24,
+     12.56
+    ],
+    "variant": "B"
+   },
+   {
+    "check": "mode_runs_ge75f",
+    "ok": true,
+    "runs": {
+     "LIVE": [
+      0,
+      450
+     ],
+     "CANVAS": [
+      450,
+      780
+     ],
+     "LIVE2": [
+      780,
+      1128
+     ],
+     "CANVAS_OUTRO": [
+      1128,
+      1332
+     ]
+    },
+    "min_run": 204,
+    "variant": "B"
+   },
+   {
+    "check": "intentional_transition@f450",
+    "ok": true,
+    "mads": [
+     13.0,
+     9.6,
+     7.6,
+     15.4,
+     14.6,
+     0.0
+    ],
+    "max_over_sum": 0.256,
+    "elevated_pairs": 5,
+    "variant": "B"
+   },
+   {
+    "check": "intentional_transition@f780",
+    "ok": true,
+    "mads": [
+     23.2,
+     15.6,
+     8.7,
+     13.3,
+     15.4,
+     0.0
+    ],
+    "max_over_sum": 0.304,
+    "elevated_pairs": 5,
+    "variant": "B"
+   },
+   {
+    "check": "intentional_transition@f1128",
+    "ok": true,
+    "mads": [
+     13.1,
+     9.5,
+     10.3,
+     12.6,
+     13.2,
+     0.0
+    ],
+    "max_over_sum": 0.225,
+    "elevated_pairs": 5,
+    "variant": "B"
+   },
+   {
+    "check": "no_live_flash@f660",
+    "ok": true,
+    "mean_luma": 232.7,
+    "note": "grid canvas present",
+    "variant": "B"
+   },
+   {
+    "check": "no_live_flash@f661",
+    "ok": true,
+    "mean_luma": 232.7,
+    "note": "grid canvas present",
+    "variant": "B"
+   },
+   {
+    "check": "no_live_flash@f662",
+    "ok": true,
+    "mean_luma": 232.7,
+    "note": "grid canvas present",
+    "variant": "B"
+   },
+   {
+    "check": "outro_empty_ratio_geometric",
+    "ok": true,
+    "empty_ratio": 0.0571,
+    "limit": 0.1,
+    "union_px": 465829,
+    "safe_area": 494024,
+    "method": "v46 geometric union on safe column",
+    "rects": [
+     [
+      104,
+      180,
+      616,
+      300
+     ],
+     [
+      92,
+      300,
+      628,
+      720
+     ],
+     [
+      140,
+      736,
+      580,
+      782
+     ],
+     [
+      230,
+      807.4,
+      610,
+      1145.4
+     ],
+     [
+      104,
+      807,
+      226,
+      1145
+     ]
+    ],
+    "variant": "B"
+   },
+   {
+    "check": "outro_content_pixels_info",
+    "ok": true,
+    "content_ratio": 0.4852,
+    "note": "info: decoded content vs pure grid canvas",
+    "variant": "B"
+   },
+   {
+    "check": "loop_seam_mad_le2",
+    "ok": true,
+    "seam_mad": 1.02,
+    "variant": "B"
+   },
+   {
+    "check": "deep_bottom_volt_free",
+    "ok": true,
+    "volt_px_per_frame": [
+     0,
+     0,
+     0
+    ],
+    "variant": "B"
+   },
+   {
+    "check": "top_keepout_volt_free",
+    "ok": true,
+    "volt_px_per_frame": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "variant": "B"
+   },
+   {
+    "check": "bf_band_card_present@f470",
+    "ok": true,
+    "card_content_frac": 0.993,
+    "variant": "B"
+   },
+   {
+    "check": "bf_band_card_present@f520",
+    "ok": true,
+    "card_content_frac": 0.987,
+    "variant": "B"
+   },
+   {
+    "check": "bf_band_card_present@f620",
+    "ok": true,
+    "card_content_frac": 0.981,
+    "variant": "B"
+   },
+   {
+    "check": "bf_band_card_present@f1160",
+    "ok": true,
+    "card_content_frac": 0.978,
+    "variant": "B"
+   },
+   {
+    "check": "bf_band_card_present@f1250",
+    "ok": true,
+    "card_content_frac": 0.986,
+    "variant": "B"
+   },
+   {
+    "check": "replay_tape_on_card_corner@f1200",
+    "ok": true,
+    "tape_volt_px": 4369,
+    "variant": "B"
+   },
+   {
+    "check": "loudness_window",
+    "ok": true,
+    "i": -13.9,
+    "tp": -2.1,
+    "window": "-14+/-0.5, TP<=-1.5 (post-AAC)",
+    "variant": "B"
+   },
+   {
+    "check": "frames_1332",
+    "ok": true,
+    "frames": 1332,
+    "variant": "B"
+   },
+   {
+    "check": "red_accent_out_of_keepouts",
+    "ok": true,
+    "red_px": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "variant": "B"
+   }
+  ]
+ },
+ "mog": {
+  "A": {
+   "variant": "A",
+   "G0_render_exists": {
+    "ok": true,
+    "size": 25695153
+   },
+   "G1_motion_variety": {
+    "ok": true,
+    "scene_change_hits_3step": 95
+   },
+   "G2_no_empty_frame": {
+    "ok": true,
+    "worst_frame_std": 33.2,
+    "worst_frame": 456
+   },
+   "G3_end_settle": {
+    "ok": true,
+    "last_pair_mads": [
+     4.3,
+     3.84,
+     2.42,
+     1.64,
+     0.0
+    ],
+    "note": "loop reveal settles into f0 state by 1331"
+   },
+   "G4_typography_plates": {
+    "ok": true,
+    "note": "caption plate dark-pixel presence in band"
+   },
+   "G5_no_chrome_excess": {
+    "ok": true,
+    "outro_laplacian_var": 690.5
+   }
+  },
+  "B": {
+   "variant": "B",
+   "G0_render_exists": {
+    "ok": true,
+    "size": 25981345
+   },
+   "G1_motion_variety": {
+    "ok": true,
+    "scene_change_hits_3step": 93
+   },
+   "G2_no_empty_frame": {
+    "ok": true,
+    "worst_frame_std": 33.18,
+    "worst_frame": 456
+   },
+   "G3_end_settle": {
+    "ok": true,
+    "last_pair_mads": [
+     4.32,
+     3.83,
+     2.43,
+     1.62,
+     0.0
+    ],
+    "note": "loop reveal settles into f0 state by 1331"
+   },
+   "G4_typography_plates": {
+    "ok": true,
+    "note": "caption plate dark-pixel presence in band"
+   },
+   "G5_no_chrome_excess": {
+    "ok": true,
+    "outro_laplacian_var": 617.3
+   }
+  }
+ },
+ "critic": {
+  "A": {
+   "variant": "A",
+   "caption_sync_ratio": 0.727,
+   "chunks_checked": 11,
+   "chunks_matched": 8,
+   "motion_energy_windows": [
+    5.99,
+    5.63,
+    18.18,
+    5.88,
+    1.67,
+    2.46,
+    9.25,
+    5.38,
+    10.06,
+    0.93
+   ],
+   "energy_variance": 23.0,
+   "score_self_measured": 9,
+   "method": "frame-pair deltas in caption band vs ASR chunk frames + motion energy profile"
+  },
+  "B": {
+   "variant": "B",
+   "caption_sync_ratio": 0.909,
+   "chunks_checked": 11,
+   "chunks_matched": 10,
+   "motion_energy_windows": [
+    5.83,
+    5.58,
+    18.09,
+    5.83,
+    1.65,
+    2.45,
+    9.22,
+    5.32,
+    10.05,
+    0.94
+   ],
+   "energy_variance": 22.83,
+   "score_self_measured": 10,
+   "method": "frame-pair deltas in caption band vs ASR chunk frames + motion energy profile"
+  }
+ }
+}

@@ -1,9 +1,9 @@
 {
   "$schema": "baseline-registration",
-  "phase": 50,
-  "registered_utc": "2026-11-30",
+  "phase": 51,
+  "registered_utc": "2026-12-01",
   "name": "f18_vlogwalk_baseline",
-  "role": "F18 outdoor walking-selfie vlog preset: pre-process recipe + v47 face-card adaptation. Trigger = 'outdoor walking selfie talking-head' / 'vlog-walk'.",
+  "role": "F18 outdoor walking-selfie vlog preset — v51 FIX-PASS floor (V50-F1..F5 applied + PL1-PL8). Trigger = 'outdoor walking selfie talking-head' / 'vlog-walk'. Supersedes the v50 registration (same file, updated in place — no duplicate preset).",
   "trigger": ["outdoor walking selfie talking-head", "vlog-walk", "walking talking head"],
   "preprocess_chain_measured": {
     "stabilization": "vidstab shakiness=8 accuracy=15 -> transform smoothing=24 zoom=3 optzoom bicubic crop=black",
@@ -13,9 +13,14 @@
     "face_track_reframe": "cv2 Haar per-frame EMA(0.15)+bilateral window 12, zoom 1.07, eye line -> 33.6% (upper third)",
     "shot_inventory": "scene cuts gt 0.20 + speech-onset beats (librosa); walking selfie = single continuous shot"
   },
-  "caption_style": "dark semi-transparent plates (rgba(8,8,8,0.60)) + white text, active word black-on-volt; karaoke <=6 words, min hold 0.9s; dynamic face keep-out wins: live hook plate ABOVE measured head-top, captions BELOW measured chin (v50: y186-232 hook / y835-988 captions)",
-  "face_element": "v47 face-card system (ONE live rounded card per canvas scene, 24px radius, +2deg, nametag on corner, BF band y65-89.5%); card window crop must CENTER THE SPEAKER (crop math: visible region = [crop.x, crop.x + cardW/scale_in])",
-  "music_policy": "R1 sources license-logged; duck -15.5dB under speech (0.12s ramps); HIT on hook+outro; loudnorm window -14+/-0.5 LUFS TP<=-1.5 TRUE PEAK (ebur128 peak=true); IG/FB intent -> R3 blocked",
-  "master_ref": "download/v50_outdoor_walk_master.mp4 (44.4s, I=-14.2, TP=-1.7, assert 13/13, mog 6/6)",
-  "lesson": "ffmpeg loudnorm (linear+dynamic), alimiter, acompressor all failed the window on this speech-heavy mix - numpy gain + tanh-knee limiter with true-peak margin (-2.16dBFS sample ceiling) verified by ebur128"
+  "caption_style": "dark semi-transparent plates (rgba(8,8,8,0.60)) + white text, active word black-on-volt; karaoke <=6 words, min hold 0.9s; dynamic face keep-out wins: hook plate ABOVE measured head-top, captions BELOW measured chin (v50: y186-232 hook / y835-988 captions)",
+  "face_element": "v47 face-card system (ONE live rounded card per canvas scene, 24px radius, +2deg, nametag/replay tape ON the corner, BF band y65-89.5%)",
+  "F1_card_window_v51": "crop solved from measured face envelope: visible region [crop.y, crop.y+cardH/scale_in] must contain [head_top_min-pad, chin_HaarBox_max+pad], pad = 4% cardH; scale_in >= cardW/720 so the video always covers the card (no black strips). v51 solution: card 380x338 @ x230 y807.4, crop {x:0.8, y:222, scale_in:0.529} -> window y[222,860.9] contains head 250..beard 833 with 4% pads; assert = letterbox strip detector (>=6 consecutive rows/cols >85% black) + face-in-card pad check on decoded master",
+  "F2_mode_dwell_v51": "mode runs LIVE 0-450 / CANVAS 450-780 / LIVE 780-1128 / CANVAS 1128-1332 (all >=75f); quote scene owns 660-780 (v50 3-frame live flash removed); every canvas<->live switch = zoom-through (scale 1->1.10, blur 7px, <=7f) + 12f crossfade entry; assert: run-length + MAD spread at each switch",
+  "F3_landing_v51": "outro = dense final beat on the safe column: halftone band y180-300 + dark lockup panel y300-720 (avatar-ring IG-gradient A / volt B + strike->volt lockup, single-line lockup <=44px in 536px panel) + marquee tape y736 (transcript-only) + face-card 380x338 (52.8%W >= 45%W, LIVE breath + live footage) + replay-cue tape ON card corner + left halftone sliver; empty ratio (v46 geometric union, safe column) = 5.7% <= 10%; loop seam MAD <= 2 (reveal = SIBLING of faded root, never nested)",
+  "F4_voice_v51": "keep highpass/wind-denoise; ADD presence EQ +2.5dB @3.2kHz (q1.2) + de-esser i=0.35 + glue comp 2:1 (threshold -6dB, attack 25ms, release 400ms, NO makeup) — measured delta -0.1 LU (narration stays 0dB rel bed); ship A/B spectrograms + 1-6kHz intelligibility crops",
+  "F5_style_variants": "STYLE VARIETY RULE (permanent): every future edit offers 2 style options upfront; v51 shipped A=volt facecard + B=v39 ref-pixel-worlds (same footage/words/timeline, world grammar W1 dark-red terminal hook+quote / W2 white+volt pixel listicle+outro, one accent per world); B2 proposal F16 explainer logged not rendered",
+  "music_policy": "R1 sources license-logged; duck -15.5dB under speech (0.12s ramps); HIT on hook+outro; loudnorm window -14+/-0.5 LUFS TP<=-1.5 TRUE PEAK (ebur128 peak=true, verified POST-AAC); IG/FB intent -> R3 blocked",
+  "master_ref": "download/v51A_volt_master.mp4 + download/v51B_pixel_master.mp4 (44.46s, A I=-13.9/TP=-2.2, B I=-13.9/TP=-2.1 post-AAC, assert 28/28 + 29/29, mog 6/6 both)",
+  "lesson": "PL1 chain (numpy gain + tanh-knee limiter) with per-track ceiling: -2.16dBFS default, -4.5dBFS for hot AAC-overshooting beds; wave.writeframes needs int16 bytes (float32 doubles the file silently)"
 }

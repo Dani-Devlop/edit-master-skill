@@ -1,0 +1,1071 @@
+{
+ "video": "media/source_prepped.mp4",
+ "fps": 30,
+ "words": [
+  {
+   "word": "Good",
+   "start": 0.14,
+   "end": 0.6
+  },
+  {
+   "word": "morning",
+   "start": 0.6,
+   "end": 0.82
+  },
+  {
+   "word": "everyone.",
+   "start": 0.82,
+   "end": 1.18
+  },
+  {
+   "word": "So",
+   "start": 2.13,
+   "end": 2.59
+  },
+  {
+   "word": "I've",
+   "start": 2.59,
+   "end": 2.67
+  },
+  {
+   "word": "just",
+   "start": 2.67,
+   "end": 2.77
+  },
+  {
+   "word": "had",
+   "start": 2.77,
+   "end": 2.95
+  },
+  {
+   "word": "a",
+   "start": 2.95,
+   "end": 3.09
+  },
+  {
+   "word": "nice",
+   "start": 3.09,
+   "end": 3.27
+  },
+  {
+   "word": "morning",
+   "start": 3.27,
+   "end": 3.55
+  },
+  {
+   "word": "walk",
+   "start": 3.55,
+   "end": 3.89
+  },
+  {
+   "word": "This",
+   "start": 5.19,
+   "end": 5.71
+  },
+  {
+   "word": "is",
+   "start": 5.71,
+   "end": 5.85
+  },
+  {
+   "word": "a",
+   "start": 5.85,
+   "end": 5.93
+  },
+  {
+   "word": "message",
+   "start": 5.93,
+   "end": 6.19
+  },
+  {
+   "word": "to",
+   "start": 6.19,
+   "end": 6.75
+  },
+  {
+   "word": "all",
+   "start": 6.75,
+   "end": 7.47
+  },
+  {
+   "word": "the",
+   "start": 7.47,
+   "end": 7.61
+  },
+  {
+   "word": "men",
+   "start": 7.61,
+   "end": 7.73
+  },
+  {
+   "word": "out",
+   "start": 7.73,
+   "end": 7.95
+  },
+  {
+   "word": "there",
+   "start": 7.95,
+   "end": 8.21
+  },
+  {
+   "word": "who",
+   "start": 8.21,
+   "end": 9.09
+  },
+  {
+   "word": "are",
+   "start": 9.09,
+   "end": 9.33
+  },
+  {
+   "word": "silently",
+   "start": 9.33,
+   "end": 9.97
+  },
+  {
+   "word": "fighting",
+   "start": 9.97,
+   "end": 10.39
+  },
+  {
+   "word": "battles",
+   "start": 10.39,
+   "end": 10.79
+  },
+  {
+   "word": "in",
+   "start": 10.79,
+   "end": 11.01
+  },
+  {
+   "word": "a",
+   "start": 11.01,
+   "end": 11.11
+  },
+  {
+   "word": "red",
+   "start": 11.11,
+   "end": 11.31
+  },
+  {
+   "word": "that",
+   "start": 11.31,
+   "end": 11.49
+  },
+  {
+   "word": "nobody",
+   "start": 11.49,
+   "end": 11.77
+  },
+  {
+   "word": "knows",
+   "start": 11.77,
+   "end": 12.03
+  },
+  {
+   "word": "about",
+   "start": 12.03,
+   "end": 12.37
+  },
+  {
+   "word": "You",
+   "start": 13.13,
+   "end": 13.65
+  },
+  {
+   "word": "got",
+   "start": 13.65,
+   "end": 13.83
+  },
+  {
+   "word": "this",
+   "start": 13.83,
+   "end": 14.05
+  },
+  {
+   "word": "guys",
+   "start": 14.05,
+   "end": 14.35
+  },
+  {
+   "word": "Keep",
+   "start": 15.16,
+   "end": 15.68
+  },
+  {
+   "word": "going",
+   "start": 15.68,
+   "end": 16.08
+  },
+  {
+   "word": "Never",
+   "start": 16.71,
+   "end": 17.23
+  },
+  {
+   "word": "give",
+   "start": 17.23,
+   "end": 17.45
+  },
+  {
+   "word": "up",
+   "start": 17.45,
+   "end": 17.71
+  },
+  {
+   "word": "If",
+   "start": 17.71,
+   "end": 18.71
+  },
+  {
+   "word": "I",
+   "start": 19.16,
+   "end": 19.24
+  },
+  {
+   "word": "can",
+   "start": 19.24,
+   "end": 19.4
+  },
+  {
+   "word": "do",
+   "start": 19.4,
+   "end": 19.56
+  },
+  {
+   "word": "it",
+   "start": 19.56,
+   "end": 19.9
+  },
+  {
+   "word": "You",
+   "start": 20.02,
+   "end": 20.88
+  },
+  {
+   "word": "can",
+   "start": 20.88,
+   "end": 21.08
+  },
+  {
+   "word": "do",
+   "start": 21.08,
+   "end": 21.26
+  },
+  {
+   "word": "it",
+   "start": 21.26,
+   "end": 21.82
+  },
+  {
+   "word": "Talk",
+   "start": 22.11,
+   "end": 22.65
+  },
+  {
+   "word": "to",
+   "start": 22.65,
+   "end": 22.83
+  },
+  {
+   "word": "someone",
+   "start": 22.83,
+   "end": 23.19
+  },
+  {
+   "word": "talking",
+   "start": 23.19,
+   "end": 24.19
+  },
+  {
+   "word": "saved",
+   "start": 24.19,
+   "end": 24.85
+  },
+  {
+   "word": "lives",
+   "start": 24.85,
+   "end": 25.35
+  },
+  {
+   "word": "It",
+   "start": 25.87,
+   "end": 26.37
+  },
+  {
+   "word": "really",
+   "start": 26.37,
+   "end": 26.61
+  },
+  {
+   "word": "does",
+   "start": 26.61,
+   "end": 26.77
+  },
+  {
+   "word": "help",
+   "start": 26.77,
+   "end": 27.01
+  },
+  {
+   "word": "to",
+   "start": 27.01,
+   "end": 27.19
+  },
+  {
+   "word": "open",
+   "start": 27.19,
+   "end": 27.45
+  },
+  {
+   "word": "up",
+   "start": 27.45,
+   "end": 27.63
+  },
+  {
+   "word": "to",
+   "start": 27.63,
+   "end": 27.79
+  },
+  {
+   "word": "someone.",
+   "start": 27.79,
+   "end": 28.09
+  },
+  {
+   "word": "It",
+   "start": 28.25,
+   "end": 28.77
+  },
+  {
+   "word": "helps",
+   "start": 28.77,
+   "end": 29.01
+  },
+  {
+   "word": "me",
+   "start": 29.01,
+   "end": 29.21
+  },
+  {
+   "word": "massively",
+   "start": 29.21,
+   "end": 29.71
+  },
+  {
+   "word": "Come",
+   "start": 30.83,
+   "end": 31.35
+  },
+  {
+   "word": "on",
+   "start": 31.35,
+   "end": 31.49
+  },
+  {
+   "word": "guys.",
+   "start": 31.49,
+   "end": 31.69
+  },
+  {
+   "word": "You",
+   "start": 32.09,
+   "end": 32.13
+  },
+  {
+   "word": "got",
+   "start": 32.13,
+   "end": 32.31
+  },
+  {
+   "word": "this",
+   "start": 32.31,
+   "end": 32.59
+  },
+  {
+   "word": "never",
+   "start": 32.59,
+   "end": 33.63
+  },
+  {
+   "word": "give",
+   "start": 33.63,
+   "end": 33.87
+  },
+  {
+   "word": "up",
+   "start": 33.87,
+   "end": 34.13
+  },
+  {
+   "word": "and",
+   "start": 34.13,
+   "end": 34.87
+  },
+  {
+   "word": "keep",
+   "start": 34.87,
+   "end": 35.09
+  },
+  {
+   "word": "going.",
+   "start": 35.09,
+   "end": 35.45
+  },
+  {
+   "word": "Have",
+   "start": 36.33,
+   "end": 36.85
+  },
+  {
+   "word": "a",
+   "start": 36.85,
+   "end": 36.95
+  },
+  {
+   "word": "great",
+   "start": 36.95,
+   "end": 37.09
+  },
+  {
+   "word": "day",
+   "start": 37.09,
+   "end": 37.31
+  },
+  {
+   "word": "lads",
+   "start": 37.31,
+   "end": 37.61
+  }
+ ],
+ "chunks": [
+  {
+   "words": [
+    {
+     "word": "Good",
+     "start": 0.14,
+     "end": 0.6
+    },
+    {
+     "word": "morning",
+     "start": 0.6,
+     "end": 0.82
+    },
+    {
+     "word": "everyone.",
+     "start": 0.82,
+     "end": 1.18
+    }
+   ],
+   "start": 0.14,
+   "end": 1.18,
+   "mf0": 4,
+   "mf1": 35,
+   "visible": true
+  },
+  {
+   "words": [
+    {
+     "word": "So",
+     "start": 2.13,
+     "end": 2.59
+    },
+    {
+     "word": "I've",
+     "start": 2.59,
+     "end": 2.67
+    },
+    {
+     "word": "just",
+     "start": 2.67,
+     "end": 2.77
+    },
+    {
+     "word": "had",
+     "start": 2.77,
+     "end": 2.95
+    },
+    {
+     "word": "a",
+     "start": 2.95,
+     "end": 3.09
+    },
+    {
+     "word": "nice",
+     "start": 3.09,
+     "end": 3.27
+    }
+   ],
+   "start": 2.13,
+   "end": 3.27,
+   "mf0": 64,
+   "mf1": 98,
+   "visible": true
+  },
+  {
+   "words": [
+    {
+     "word": "morning",
+     "start": 3.27,
+     "end": 3.55
+    },
+    {
+     "word": "walk",
+     "start": 3.55,
+     "end": 3.89
+    }
+   ],
+   "start": 3.27,
+   "end": 3.89,
+   "mf0": 98,
+   "mf1": 125,
+   "visible": true
+  },
+  {
+   "words": [
+    {
+     "word": "This",
+     "start": 5.19,
+     "end": 5.71
+    },
+    {
+     "word": "is",
+     "start": 5.71,
+     "end": 5.85
+    },
+    {
+     "word": "a",
+     "start": 5.85,
+     "end": 5.93
+    },
+    {
+     "word": "message",
+     "start": 5.93,
+     "end": 6.19
+    },
+    {
+     "word": "to",
+     "start": 6.19,
+     "end": 6.75
+    },
+    {
+     "word": "all",
+     "start": 6.75,
+     "end": 7.47
+    }
+   ],
+   "start": 5.19,
+   "end": 7.47,
+   "mf0": 156,
+   "mf1": 224,
+   "visible": true
+  },
+  {
+   "words": [
+    {
+     "word": "the",
+     "start": 7.47,
+     "end": 7.61
+    },
+    {
+     "word": "men",
+     "start": 7.61,
+     "end": 7.73
+    },
+    {
+     "word": "out",
+     "start": 7.73,
+     "end": 7.95
+    },
+    {
+     "word": "there",
+     "start": 7.95,
+     "end": 8.21
+    },
+    {
+     "word": "who",
+     "start": 8.21,
+     "end": 9.09
+    },
+    {
+     "word": "are",
+     "start": 9.09,
+     "end": 9.33
+    }
+   ],
+   "start": 7.47,
+   "end": 9.33,
+   "mf0": 224,
+   "mf1": 280,
+   "visible": true
+  },
+  {
+   "words": [
+    {
+     "word": "silently",
+     "start": 9.33,
+     "end": 9.97
+    },
+    {
+     "word": "fighting",
+     "start": 9.97,
+     "end": 10.39
+    },
+    {
+     "word": "battles",
+     "start": 10.39,
+     "end": 10.79
+    },
+    {
+     "word": "in",
+     "start": 10.79,
+     "end": 11.01
+    },
+    {
+     "word": "a",
+     "start": 11.01,
+     "end": 11.11
+    },
+    {
+     "word": "red",
+     "start": 11.11,
+     "end": 11.31
+    }
+   ],
+   "start": 9.33,
+   "end": 11.31,
+   "mf0": 280,
+   "mf1": 339,
+   "visible": true
+  },
+  {
+   "words": [
+    {
+     "word": "that",
+     "start": 11.31,
+     "end": 11.49
+    },
+    {
+     "word": "nobody",
+     "start": 11.49,
+     "end": 11.77
+    },
+    {
+     "word": "knows",
+     "start": 11.77,
+     "end": 12.03
+    },
+    {
+     "word": "about",
+     "start": 12.03,
+     "end": 12.37
+    }
+   ],
+   "start": 11.31,
+   "end": 12.37,
+   "mf0": 339,
+   "mf1": 371,
+   "visible": true
+  },
+  {
+   "words": [
+    {
+     "word": "You",
+     "start": 13.13,
+     "end": 13.65
+    },
+    {
+     "word": "got",
+     "start": 13.65,
+     "end": 13.83
+    },
+    {
+     "word": "this",
+     "start": 13.83,
+     "end": 14.05
+    },
+    {
+     "word": "guys",
+     "start": 14.05,
+     "end": 14.35
+    }
+   ],
+   "start": 13.13,
+   "end": 14.35,
+   "mf0": 394,
+   "mf1": 430,
+   "visible": true
+  },
+  {
+   "words": [
+    {
+     "word": "Keep",
+     "start": 15.16,
+     "end": 15.68
+    },
+    {
+     "word": "going",
+     "start": 15.68,
+     "end": 16.08
+    }
+   ],
+   "start": 15.16,
+   "end": 16.08,
+   "mf0": 455,
+   "mf1": 482,
+   "visible": false
+  },
+  {
+   "words": [
+    {
+     "word": "Never",
+     "start": 16.71,
+     "end": 17.23
+    },
+    {
+     "word": "give",
+     "start": 17.23,
+     "end": 17.45
+    },
+    {
+     "word": "up",
+     "start": 17.45,
+     "end": 17.71
+    },
+    {
+     "word": "If",
+     "start": 17.71,
+     "end": 18.71
+    },
+    {
+     "word": "I",
+     "start": 19.16,
+     "end": 19.24
+    },
+    {
+     "word": "can",
+     "start": 19.24,
+     "end": 19.4
+    }
+   ],
+   "start": 16.71,
+   "end": 19.4,
+   "mf0": 501,
+   "mf1": 582,
+   "visible": false
+  },
+  {
+   "words": [
+    {
+     "word": "do",
+     "start": 19.4,
+     "end": 19.56
+    },
+    {
+     "word": "it",
+     "start": 19.56,
+     "end": 19.9
+    },
+    {
+     "word": "You",
+     "start": 20.02,
+     "end": 20.88
+    },
+    {
+     "word": "can",
+     "start": 20.88,
+     "end": 21.08
+    },
+    {
+     "word": "do",
+     "start": 21.08,
+     "end": 21.26
+    },
+    {
+     "word": "it",
+     "start": 21.26,
+     "end": 21.82
+    }
+   ],
+   "start": 19.4,
+   "end": 21.82,
+   "mf0": 582,
+   "mf1": 655,
+   "visible": false
+  },
+  {
+   "words": [
+    {
+     "word": "Talk",
+     "start": 22.11,
+     "end": 22.65
+    },
+    {
+     "word": "to",
+     "start": 22.65,
+     "end": 22.83
+    },
+    {
+     "word": "someone",
+     "start": 22.83,
+     "end": 23.19
+    },
+    {
+     "word": "talking",
+     "start": 23.19,
+     "end": 24.19
+    },
+    {
+     "word": "saved",
+     "start": 24.19,
+     "end": 24.85
+    },
+    {
+     "word": "lives",
+     "start": 24.85,
+     "end": 25.35
+    }
+   ],
+   "start": 22.11,
+   "end": 25.35,
+   "mf0": 663,
+   "mf1": 760,
+   "visible": false
+  },
+  {
+   "words": [
+    {
+     "word": "It",
+     "start": 25.87,
+     "end": 26.37
+    },
+    {
+     "word": "really",
+     "start": 26.37,
+     "end": 26.61
+    },
+    {
+     "word": "does",
+     "start": 26.61,
+     "end": 26.77
+    },
+    {
+     "word": "help",
+     "start": 26.77,
+     "end": 27.01
+    },
+    {
+     "word": "to",
+     "start": 27.01,
+     "end": 27.19
+    },
+    {
+     "word": "open",
+     "start": 27.19,
+     "end": 27.45
+    }
+   ],
+   "start": 25.87,
+   "end": 27.45,
+   "mf0": 776,
+   "mf1": 824,
+   "visible": false
+  },
+  {
+   "words": [
+    {
+     "word": "up",
+     "start": 27.45,
+     "end": 27.63
+    },
+    {
+     "word": "to",
+     "start": 27.63,
+     "end": 27.79
+    },
+    {
+     "word": "someone.",
+     "start": 27.79,
+     "end": 28.09
+    },
+    {
+     "word": "It",
+     "start": 28.25,
+     "end": 28.77
+    },
+    {
+     "word": "helps",
+     "start": 28.77,
+     "end": 29.01
+    },
+    {
+     "word": "me",
+     "start": 29.01,
+     "end": 29.21
+    },
+    {
+     "word": "massively",
+     "start": 29.21,
+     "end": 29.71
+    }
+   ],
+   "start": 27.45,
+   "end": 29.71,
+   "mf0": 824,
+   "mf1": 891,
+   "visible": true
+  },
+  {
+   "words": [
+    {
+     "word": "Come",
+     "start": 30.83,
+     "end": 31.35
+    },
+    {
+     "word": "on",
+     "start": 31.35,
+     "end": 31.49
+    },
+    {
+     "word": "guys.",
+     "start": 31.49,
+     "end": 31.69
+    }
+   ],
+   "start": 30.83,
+   "end": 31.69,
+   "mf0": 925,
+   "mf1": 952,
+   "visible": true
+  },
+  {
+   "words": [
+    {
+     "word": "You",
+     "start": 32.09,
+     "end": 32.13
+    },
+    {
+     "word": "got",
+     "start": 32.13,
+     "end": 32.31
+    },
+    {
+     "word": "this",
+     "start": 32.31,
+     "end": 32.59
+    },
+    {
+     "word": "never",
+     "start": 32.59,
+     "end": 33.63
+    },
+    {
+     "word": "give",
+     "start": 33.63,
+     "end": 33.87
+    },
+    {
+     "word": "up",
+     "start": 33.87,
+     "end": 34.13
+    }
+   ],
+   "start": 32.09,
+   "end": 34.13,
+   "mf0": 963,
+   "mf1": 1024,
+   "visible": true
+  },
+  {
+   "words": [
+    {
+     "word": "and",
+     "start": 34.13,
+     "end": 34.87
+    },
+    {
+     "word": "keep",
+     "start": 34.87,
+     "end": 35.09
+    },
+    {
+     "word": "going.",
+     "start": 35.09,
+     "end": 35.45
+    }
+   ],
+   "start": 34.13,
+   "end": 35.45,
+   "mf0": 1024,
+   "mf1": 1064,
+   "visible": true
+  },
+  {
+   "words": [
+    {
+     "word": "Have",
+     "start": 36.33,
+     "end": 36.85
+    },
+    {
+     "word": "a",
+     "start": 36.85,
+     "end": 36.95
+    },
+    {
+     "word": "great",
+     "start": 36.95,
+     "end": 37.09
+    },
+    {
+     "word": "day",
+     "start": 37.09,
+     "end": 37.31
+    },
+    {
+     "word": "lads",
+     "start": 37.31,
+     "end": 37.61
+    }
+   ],
+   "start": 36.33,
+   "end": 37.61,
+   "mf0": 1090,
+   "mf1": 1128,
+   "visible": true
+  }
+ ],
+ "keywords": [
+  "battles",
+  "nobody",
+  "knows",
+  "war",
+  "talk",
+  "talking",
+  "saved",
+  "lives",
+  "open",
+  "massively",
+  "keep",
+  "going",
+  "never",
+  "give",
+  "got",
+  "help"
+ ],
+ "sections": {
+  "hook_end": 90,
+  "canvas1": [
+   450,
+   660
+  ],
+  "quote": [
+   663,
+   777
+  ],
+  "outro_f": 1128,
+  "master_frames": 1332
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "voice_chain_F4": {
+  "in": "/home/z/my-project/scripts/p50/out/p50_audio_clean.wav",
+  "chain": "equalizer f=3200 q=1.2 g=+2.5dB, deesser, acompressor ratio=2 attack=30ms release=400ms makeup=1 (LINEAR params, PL lesson)",
+  "i_before": -18.3,
+  "tp_before": -1.3,
+  "i_after": -18.4,
+  "tp_after": -1.7,
+  "evidence": [
+   "ev_voice_spec_before.png",
+   "ev_voice_spec_after.png",
+   "ev_intell_before.png",
+   "ev_intell_after.png"
+  ]
+ },
+ "beds": {
+  "A": "Life of Riley (Ph50 bed_ducked.wav reused: trim 0.65s, duck -15.5dB, ramps 0.12s, fades)",
+  "B": {
+   "track": "Wallpaper",
+   "bpm": 92.3,
+   "trim_start": 0.62,
+   "duck_db": -15.5,
+   "ramps_s": 0.12
+  }
+ },
+ "pl1": {
+  "A": {
+   "gain_db": null,
+   "i_pre_aac": -13.9,
+   "tp_pre_aac": -2.3,
+   "resumed": true,
+   "sample_ceiling_dbfs": -2.16,
+   "target_i": -14.0,
+   "method": "numpy gain binary-search + tanh-knee limiter (PL1)"
+  },
+  "B": {
+   "gain_db": 8.06,
+   "i_pre_aac": -13.9,
+   "tp_pre_aac": -2.4,
+   "sample_ceiling_dbfs": -4.5,
+   "target_i": -14.0,
+   "method": "numpy gain binary-search + tanh-knee limiter (PL1), ceiling raised for AAC overshoot"
+  }
+ },
+ "masters": {
+  "A": {
+   "file": "/home/z/my-project/download/v51A_volt_master.mp4",
+   "i_post_aac": -13.9,
+   "tp_post_aac": -2.2,
+   "probe": "44.450000,25688881"
+  },
+  "B": {
+   "file": "/home/z/my-project/download/v51B_pixel_master.mp4",
+   "i_post_aac": -13.9,
+   "tp_post_aac": -2.1,
+   "probe": "44.450000,25977259"
+  }
+ },
+ "window": "-14+/-0.5 LUFS, TP<=-1.5 true peak (ebur128 peak=true, post-AAC)"
+}

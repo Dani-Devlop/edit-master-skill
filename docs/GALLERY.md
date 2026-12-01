@@ -1,3 +1,23 @@
+## PHASE 51 — v51 FIX PASS (2026-12-01)
+- **v51-A** v47-volt-facecard on the outdoor walk, V50-F1..F4 applied: F1 card window
+  re-cropped from the measured face envelope (380x338, crop 0.8/222/0.529, window
+  y222-861 covers head 250..beard 833 + 4% pads, zero letterbox strips); F2 mode runs
+  LIVE 0-450 / CANVAS 450-780 / LIVE 780-1128 / CANVAS 1128-1332, quote owns 660-780
+  (v50 3-frame live flash removed), zoom-through + 12f crossfade on all 3 switches;
+  F3 dense landing (halftone band + dark lockup panel + avatar-ring + marquee tape +
+  380x338 LIVE card + replay tape + left sliver; v46 geometric union empty 5.7% <=10%);
+  F4 voice presence EQ 2.5dB@3.2kHz + de-ess + 2:1 glue (delta -0.1 LU, narration 0dB
+  rel bed). **I=-13.9 LUFS TP=-2.2 post-AAC (measured)**. Assert 28/28, mog 6/6,
+  critic self-measured 9/10. Evidence: `download/v51_evidence/`.
+- **v51-B** style variant = v39 ref-pixel-worlds (same footage/words/timeline): W1
+  dark-red terminal hook+quote (scramble-decode, red accent), W2 white+volt pixel
+  listicle+outro, mono type, volt-only ring; music 'Wallpaper' (R1 CC-BY, 92.3 BPM).
+  **I=-13.9 LUFS TP=-2.1 post-AAC (measured)**. Assert 29/29, mog 6/6, critic 10/10.
+  Style-variety rule registered (2 options upfront, permanent).
+- Guard: [v50 | v51A | v51B] triptych + safe-zone overlay + seam pair + F4 spec board
+  in `download/v51_evidence/`; loop seam MAD A=1.01 / B=1.02 (<=2). Render source
+  mirrored to `components/p51-render/src/`.
+
 ## PHASE 43 — TWO EDITS (2026-11-30)
 - **v43-car** Porsche 911 GT3 restrained dark-neon: `download/v43_car_master.mp4` · 14.47s ·
   720x1280@30 · engine Remotion 4.0.547 local · cold-open wing detail, 0.5x/1.5x eased

@@ -1,0 +1,72 @@
+{
+ "label": "EDIT#3 outdoor walking v51 fix-pass (A=volt / B=pixel worlds)",
+ "measured": {
+  "head_top_min_px": 250,
+  "head_top_max_px": 333,
+  "chin_max_px": 809,
+  "chin_haar_box_max_px": 833.3,
+  "eye_line_mean_px": 481,
+  "source": "face_bands.json (cv2 cascade, 1151 frames) + assert round-1 Haar box observation"
+ },
+ "card_window_F1": {
+  "solve": "window=[crop.y, crop.y+cardH/scale_in] must contain [head_top_min - pad, chin_box_max + pad]; pad = 4% cardH; scale_in >= cardW/720 so displayed video covers the card (no black strips); round-1 failure: beard Haar box bottom 833.3 > window bottom 847.9-pad -> window grown via scale_in 0.54 -> 0.529",
+  "pad_card_px": 12.56,
+  "visible_src_y": [222, 860.9],
+  "visible_src_x": [0.8, 719.1],
+  "displayed_video_px": [380.9, 677.1],
+  "covers_card_px": [380, 338]
+ },
+ "live": {
+  "hook_plate": { "top": 186, "h": 46, "max_w": 504 },
+  "caption_band": [835, 988],
+  "chin_out": 825
+ },
+ "power_interrupt": { "frames": [210, 276], "push_to": 1.07 },
+ "quote_plate": { "y": 560, "h": 220, "mf0": 660, "mf1": 780 },
+ "mode_switches": [450, 780, 1128],
+ "mode_runs": {
+  "LIVE": [0, 450],
+  "CANVAS": [450, 780],
+  "LIVE2": [780, 1128],
+  "CANVAS_OUTRO": [1128, 1332]
+ },
+ "scene_entry_fade_f": 12,
+ "canvas1": {
+  "tape": { "y": 606, "text": "YOU GOT THIS GUYS" },
+  "rows_top": 292,
+  "row_gap": 74,
+  "row_fs": 30,
+  "row_f0s": [501, 531, 601],
+  "stagger_frames": 24,
+  "live_card": {
+   "x": 230, "y": 807.4, "w": 380, "h": 338, "radius": 24, "tilt_deg": 2.0,
+   "zone": { "x": [104, 616], "y": [794, 1146] },
+   "host_src_frame": 744,
+   "crop": { "x": 0.8, "y": 222, "scale_in": 0.529 },
+   "nod": { "scale": 0.03, "dur_f": 16, "lean_px": 10 },
+   "breath": { "scale": 0.006, "period_s": 3.2 }
+  },
+  "trails_from": [596, 856],
+  "trail_to": [[110, 318], [110, 392], [110, 466]]
+ },
+ "outro": {
+  "halftone_band": { "y0": 180, "y1": 300 },
+  "panel": { "x": 92, "y": 300, "w": 536, "h": 420, "radius": 20 },
+  "ring": { "cx": 360, "top": 316, "d": 110 },
+  "kicker_top": 446,
+  "text_top": 474,
+  "strike_top": 548,
+  "mono_top": 640,
+  "marquee_tape": { "y": 736, "text": "TALKING SAVED LIVES" },
+  "left_sliver": { "x": 104, "y": 807, "w": 122, "h": 338 },
+  "mf0": 1128,
+  "loop_reveal": [1310, 1332],
+  "live_card": {
+   "x": 230, "y": 807.4, "w": 380, "h": 338, "radius": 24, "tilt_deg": 2.0,
+   "zone": { "x": [104, 616], "y": [794, 1146] },
+   "host_src_frame": 855,
+   "crop": { "x": 0.8, "y": 222, "scale_in": 0.529 },
+   "breath": { "scale": 0.006, "period_s": 3.2 }
+  }
+ }
+}

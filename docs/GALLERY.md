@@ -227,3 +227,26 @@ keyframes each, no internal labels. Captons: "Test Edit Skill — preset <genre>
 - Layout assert **16/16 PASS**. Evidence: `download/v46_evidence/` (guard pairs [v45|v46] x7,
   before/after crops + zooms, 6-frame safe-zone proof, contact sheet, assert/splice/seq-compare JSON).
 - Source: `components/p46-render/`; scripts `scripts/p46_*.py`; commit pushed without CI changes.
+
+## PHASE 52 — V52 RAW-WALK (F19, footage-first) — 2026-12-01
+- **v52_rawwalk** (IG/FB intent): `download/v52_rawwalk_master.mp4` · 41.98s · 720x1280@30 ·
+  Remotion 4.0.547 local (chunks 0-628 + 629-1257, splice seam MAD 7.23 vs local motion
+  median 6.02) · loudness **-13.9 LUFS / TP -2.3 POST-AAC** (window -14±0.5 PASS).
+- First genre born from the **STYLE-FIT GATE**: G1 measured the footage (flow 4.36px/f,
+  walk bob 1.64Hz, single take, ambient raw -7.5dB under voice, tone = emotional/supportive)
+  -> G2 fit scores (F19 9.5 vs volt-facecard 4.0 = the documented v51 MISMATCH) -> owner call
+  confirmed -> G4 critic FIT axis 9/10.
+- F19 grammar shipped: 96.3% live footage (zero canvas hits); 14 single-line <=7-word captions
+  y845-947 below the measured chin (soft volt highlight on 4 lines, 1 serif-italic); 2 dim-40%
+  slams face-safe below the chin; cold-open replay of "silently fighting battles..." (1.98s)
+  as ONE top title; 2 chin-anchored punch-ins 1.0->1.12 (face width ratio measured 1.12, chin
+  pinned); ambient gated -23.3dB under voice in gaps (afftdn fails on gusts -> frame-conditional
+  gap gating); 'Dreams Become Real' - Kevin MacLeod (incompetech.com) CC BY 4.0 bed at -18dB;
+  fade 0.6s -> ONE white line "Talk to someone." (handle omitted per identity rule).
+- Assert **11/11** + mog **6/6** (G1 adapted to F19 grammar, adaptation logged) + guard
+  [v51A|v52]. Evidence: `download/v52_evidence/` (W1-W8 crops, guard pair, spectrograms,
+  REPORT_v52.txt). Source: `components/p52-render/`; preset `presets/v52_rawwalk_baseline.json`.
+- Lessons registered: useCurrentFrame must be called INSIDE Sequence children (root-frame
+  reads silently void every fade — first render shipped invisible overlays); whole-frame text
+  detection invalid on bright sky (band-scoped instead); chunk-splice seams judged against
+  LOCAL motion baseline on handheld footage; afftdn can't track gusts (gap gating can).

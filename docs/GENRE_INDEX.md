@@ -40,12 +40,37 @@ evidence-crop tooling only; Remotion failure → log + fix + retry once, then BL
 
 | `vlog-walk` (F18 outdoor walking selfie) | **v51** | `presets/f18_vlogwalk_baseline.json` | stabilized handheld look + dark plates white text on live footage (volt never on sky) + v47 face-card canvas scenes; STYLE VARIETY: 2 style options offered upfront (A=volt facecard, B=v39 ref-pixel-worlds) | vidstab + wind-denoise + highlight roll-off + face-track reframe (eye line 33.6%); F1 card-window crop solved from measured face envelope (strip detector + 4% pad assert); F2 mode runs >=75f + zoom-through/crossfade switches; F3 dense landing (geometric union empty <=10%, loop seam MAD <=2); F4 voice presence EQ + de-ess + 2:1 glue (delta -0.1 LU) | −14 ±0.5 LUFS, TP ≤ −1.5 TRUE peak post-AAC (v51A −13.9/−2.2, v51B −13.9/−2.1) | dynamic face keep-out wins over fixed bands; assert 28/28 + 29/29; mog 6/6 both; R1 music CC-BY credit line M6; PL1-PL8 encoded |
 
+| `raw-walk` (F19 footage-first emotional monologue) | **v52** | `presets/v52_rawwalk_baseline.json` | NO canvas at all — footage + minimal type: white captions + soft shadow, white slams over footage dimmed 40%, natural autumn grade | W1 ≥90% live footage (v52 = 96.3%, zero canvas hits); W2 single-line ≤7-word captions y62-74% (face keep-out wins, text below chin box 833), ≤1 soft-volt highlight/line (anti-spam cap), serif-italic ≤2; W3 ≤2 emotional slams on dimmed footage placed BELOW the face (V5-TAPE wins over centering), 0.8s fades; W4 cold-open replay ≤2s as ONE top title (no plate stack); W5 handheld kept (walk bob preserved), 1-2 chin-anchored punch-ins 1.0→1.12, no whips, cuts only at speech pauses; W6 ambient gated to −20..-24dB under voice in gaps + very-subtle piano bed −18dB (R1 CC-BY) or NONE; W7 natural grade, no extra LUT; W8 fade 0.6s → ONE white line + optional handle | −14 ±0.5 LUFS, TP ≤ −1.5 TRUE peak post-AAC (v52 measured −13.9 / −2.3) | STYLE-FIT GATE runs FIRST (G1-G4); layout assert 11/11 incl. band-scoped caption detect + face-overlap test + seam-vs-motion-baseline; mog 6/6 (G1 adapted to F19 grammar); critic FIT axis ≥8 required (v52 FIT 9); guard [v51A\|v52]; useCurrentFrame inside Sequence children (frame-context rule) |
+
 ### Style variety rule (registered from PHASE 51)
 
 - **F5-51 STYLE VARIETY (permanent)** — every future edit offers 2 style options
   UPFRONT (owner picks, or default A + second style B rendered for comparison).
   Variant B reuses the SAME footage/words/timeline with a second GENRE_INDEX style
   (default = v39 ref-pixel worlds) and passes the SAME face-safe/layout/loudness gates.
+
+### Style-fit gate (registered from PHASE 52, permanent — runs BEFORE style choice)
+
+- **G1 CLASSIFY the footage first** (measure, never guess): camera-motion magnitude
+  (optical flow px/frame), bg motion (sky/band flow), framing stability (face-envelope
+  variance + flow jitter vs drift), ambient level (speech-masked RMS: wind/steps/room),
+  transcript tone (emotional/supportive vs promo/hype vs educational), setting
+  (studio-static / outdoor-handheld / b-roll / product). Numbers logged to
+  `pXX_g1_classify.json` per edit.
+- **G2 MAP measurements → style**: static-studio + promo/testimonial → v47-volt-facecard;
+  handheld-outdoor + emotional/supportive monologue → **F19 raw-walk**; product/b-roll →
+  v43-car; MV/music → v36; explainer topic → F16/F17; ref-pixel request → v39. Output a
+  fit-score 0–10 per candidate style WITH a one-line reason (mechanics alone never
+  justify a fit score).
+- **G3 warn-once** — if the owner-requested style scores <6 fit: WARN ONCE with the
+  measured reason + propose the best-fit style; then FOLLOW the owner's final choice
+  (owner eyeball = final).
+- **G4 CRITIC FIT axis** — the blind critic gains a FIT axis: "does the style serve THIS
+  footage's emotion/purpose?" scored against genre references. A mechanics-only 10/10
+  is NOT acceptance while FIT < 8. Worked example: v51 volt-facecard on the outdoor
+  support monologue = mechanics 9–10/10, FIT 4/10 → documented MISMATCH, re-edited as
+  v52 F19 raw-walk.
+
 
 ### Face-card rules (F1–F5, registered from PHASE 47)
 

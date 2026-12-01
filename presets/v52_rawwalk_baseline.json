@@ -1,0 +1,46 @@
+{
+    "$schema": "baseline-registration",
+    "phase": 52,
+    "registered_utc": "2026-12-01",
+    "name": "v52_rawwalk_baseline",
+    "role": "F19 raw-walk floor — footage-first outdoor walking support-monologue genre. Trigger = 'raw-walk' / 'outdoor emotional monologue' / G2 map row 'handheld-outdoor + emotional/supportive'. First genre registered AFTER the STYLE-FIT GATE (G1-G4) classified the footage; supersedes v51 volt-facecard on THIS footage class (documented MISMATCH).",
+    "trigger": [
+        "raw-walk",
+        "outdoor emotional monologue",
+        "walking support message",
+        "F19"
+    ],
+    "style_fit_gate": {
+        "G1_measured": {
+            "flow_mean_px_f": 4.36, "flow_p90_px_f": 7.28, "bg_top_band_px_f": 5.16,
+            "jitter_std_px_f": 1.72, "walk_bob_hz": 1.64, "sky_luma_mean": 0.58,
+            "greenery_frac": 0.004, "shots": "single_continuous_shot",
+            "ambient_raw_db_under_voice": -7.5, "wind_lowband_frac": 0.25,
+            "transcript_tone": "emotional/supportive monologue (mental-health encouragement)"
+        },
+        "G2_fit_scores": {
+            "F19 raw-walk": 9.5, "v51B ref-pixel": 4.5, "v51A volt-facecard": 4.0,
+            "v36 mv": 2.5, "F16/F17 explainer": 2.5, "v43-car": 1.5
+        },
+        "G3": "owner call CONFIRMED (fit >= 6, no warn)",
+        "G4_critic_fit_axis": 9
+    },
+    "W1_footage_first": "96.3% runtime live footage (1211/1258f); zero white-canvas hits across all frames (canvas signature scan); NO face-cards, confetti, halftone or quote-cards on canvas",
+    "W2_captions": "14 cues, single line <=7 words (max 7 measured), band y845-947 (66.0-74.0%) with face keep-out override per PL2 (chin Haar box max 833); plain white 800-weight + soft shadow, NO plate; 4 soft-volt highlights (<=1 word/line, anti-spam cap 60% + min gap 2), 1 serif-italic keyword (cap 2); auto-fit 46->28px to the 512px safe column",
+    "W3_text_moments": "exactly 2 full-screen slams over footage dimmed 40% (black overlay 0.40): 'BATTLES NOBODY KNOWS ABOUT.' f337-450, 'TALKING SAVED LIVES.' f720-834; centered white bold 58px placed BELOW the measured face (V5-TAPE rule wins over full centering; block top 848 vs chin box 833); 0.8s (24f) fades",
+    "W4_hook": "cold-open replay of strongest line (speech 9.30-11.30s = 59.4f -> 60f <= 2s) as ONE simple top title (2 lines, white 900, soft shadow, y96-204 above head-top min 250); no eyebrow+plate stack",
+    "W5_camera": "handheld kept (p50 light vidstab; walk bob 1.64Hz preserved); 2 slow punch-ins 1.0->1.12 smootherstep on key lines, transformOrigin chin-anchored (360px 833px) so the face never crosses the caption band at full zoom (assert: face width ratio 1.12, chin pinned <=836); NO whip transitions; cuts only at cold-open entry + fade-out (speech pauses); long take breathes",
+    "W6_sound": "ambient PRESERVED but gated to the W6 band: stage1 ffmpeg highpass 100 + afftdn nf=-24 (afftdn alone FAILS on gusts: -8.0dB at any nf), stage2 numpy frame-conditional ambience gating in speech gaps >=0.7s (STFT 1024/256, low band -24dB / broadband -12dB in gaps only, +-6f crossfade) -> long-gap residual -23.3dB under voice (target -20..-24), speech frames untouched (rms delta -0.02dB); bed 'Dreams Become Real' - Kevin MacLeod (incompetech.com) CC BY 4.0 at -18dB under voice (VERY subtle piano; chosen quietest of fetched candidates), fades in @2.0s out @39.5-41.0; V50-F4 voice clarity chain kept (EQ +2.5dB@3.2kHz, de-ess, 2:1 glue, delta -0.1 LU)",
+    "W7_grade": "p50 prepped chain only (contrast 1.04, sat 1.03, sky highlight roll-off, natural autumn); NO extra LUT/vignette/grain in the composition",
+    "W8_end": "last caption lands f1190 -> fade to black 0.6s (f1190-1208) -> ONE white line 'Talk to someone.' (f1210-1258, fade-in 12f); NO face-card, NO replay tape; handle omitted (identity truth rule)",
+    "master_ref": "download/v52_rawwalk_master.mp4 (41.98s 720x1280@30; Remotion 4.0.547 local, chunks 0-628 + 629-1257 spliced, seam MAD 7.23 vs local motion median 6.02; I=-13.9 TP=-2.3 POST-AAC ebur128 peak=true)",
+    "acceptance": "layout assert 11/11 (incl. band-scoped caption detect + face-overlap test + seam-vs-motion-baseline); mog 6/6 (G1 adapted to F19 grammar: punches/slams/caption switches counted, adaptation logged); critic FIT axis 9/10 overall 9/10; evidence download/v52_evidence/ (W1-W8 crops, guard [v51A|v52], spectrograms)",
+    "lessons": [
+        "useCurrentFrame() MUST be called INSIDE the Sequence child component; in the parent it reads the ROOT frame -> all fades clamp to invisible (first render shipped silent captions/slams) and punch windows shift -60f",
+        "whole-frame text detection is invalid on bright-sky outdoor footage (clouds pass thr 210): scope caption detection to the band rows",
+        "seam checks after chunk splices must compare against LOCAL motion baseline (walking selfie median MAD 6.0) — absolute thresholds misfire on whole-frame handheld motion",
+        "afftdn cannot track gusty wind (stationary model); frame-conditional gap gating hits the W6 band while keeping speech frames natural",
+        "chin-anchored transformOrigin makes punch-ins face-safe without suppressing captions"
+    ],
+    "engine_lock": "Remotion 4.0.547 local ONLY (npx remotion render, h264 crf18, concurrency 2); ffmpeg = audio chain + measurement; cv2/PIL = evidence"
+}

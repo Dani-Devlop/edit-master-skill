@@ -1,0 +1,12 @@
+{
+ "label": "PHASE 52 v52 raw-walk music bed (W6: VERY subtle acoustic/piano, R1 CC-BY)",
+ "track": "Dreams Become Real",
+ "artist": "Kevin MacLeod (incompetech.com)",
+ "license": "CC BY 4.0",
+ "credit_line": "Music: 'Dreams Become Real' - Kevin MacLeod (incompetech.com) - Licensed under CC BY 4.0",
+ "bpm_measured": 152.0,
+ "trim_start_s": 1.63,
+ "duck_db_under_voice": -18,
+ "fades": "in 1.0s @ t=2.0 (after cold open), out 39.5->41.0",
+ "selection": "piano + sustained texture, quietest RMS of 2 fetched candidates (0.031 vs 0.103); fits emotional/supportive tone"
+}

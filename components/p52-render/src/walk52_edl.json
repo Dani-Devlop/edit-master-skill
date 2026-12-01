@@ -1,0 +1,218 @@
+{
+ "label": "PHASE 52 v52 raw-walk (F19) EDL \u2014 footage-first",
+ "fps": 30,
+ "src_frames": 1151,
+ "total_frames": 1258,
+ "duration_s": 41.93,
+ "cold_open": {
+  "src_frame": 279,
+  "dur": 60,
+  "title_lines": [
+   "SILENTLY FIGHTING",
+   "BATTLES NOBODY KNOWS"
+  ],
+  "note": "speech 9.30-11.30 'silently fighting battles in a war'; title words from transcript only"
+ },
+ "main": {
+  "from": 60,
+  "dur": 1151
+ },
+ "caption_band": {
+  "top": 845,
+  "bot": 947,
+  "top_pct": 66.0,
+  "bot_pct": 74.0,
+  "chin_haar_box_max": 833.3,
+  "face_margin_px": 11.7
+ },
+ "slams": [
+  {
+   "f_from": 337,
+   "f_to": 450,
+   "lines": [
+    "BATTLES NOBODY",
+    "KNOWS ABOUT."
+   ],
+   "fade": 24
+  },
+  {
+   "f_from": 720,
+   "f_to": 834,
+   "lines": [
+    "TALKING SAVED",
+    "LIVES."
+   ],
+   "fade": 24
+  }
+ ],
+ "slam_zone": {
+  "center_y": 920,
+  "top": 848,
+  "font": 58,
+  "face_safe": "V5-TAPE wins over 'centered': block below chin box 833 (+15px), horizontally centered"
+ },
+ "punches": [
+  {
+   "f_from": 454,
+   "f_up": 542,
+   "f_back": 590,
+   "mag": 0.12,
+   "label": "You got this guys / Keep going"
+  },
+  {
+   "f_from": 723,
+   "f_up": 820,
+   "f_back": 868,
+   "mag": 0.12,
+   "label": "Talk to someone talking saved lives"
+  }
+ ],
+ "fade_to_black": {
+  "start": 1190,
+  "end": 1208
+ },
+ "end_card": {
+  "from": 1210,
+  "dur": 48,
+  "line": "Talk to someone.",
+  "handle": null,
+  "note": "handle omitted (identity truth rule: never invent)"
+ },
+ "captions": [
+  {
+   "text": "Good morning everyone.",
+   "t0": 0.0,
+   "t1": 1.53,
+   "f_from": 62,
+   "f_to": 106,
+   "highlight": null,
+   "serif": false
+  },
+  {
+   "text": "So I've just had a nice",
+   "t0": 1.98,
+   "t1": 3.62,
+   "f_from": 119,
+   "f_to": 169,
+   "highlight": null,
+   "serif": false
+  },
+  {
+   "text": "morning walk",
+   "t0": 3.12,
+   "t1": 4.24,
+   "f_from": 171,
+   "f_to": 191,
+   "highlight": null,
+   "serif": false
+  },
+  {
+   "text": "This is a message to all the",
+   "t0": 5.04,
+   "t1": 7.96,
+   "f_from": 211,
+   "f_to": 299,
+   "highlight": null,
+   "serif": false
+  },
+  {
+   "text": "men out there who",
+   "t0": 7.46,
+   "t1": 9.18,
+   "f_from": 301,
+   "f_to": 335,
+   "highlight": null,
+   "serif": false
+  },
+  {
+   "text": "You got this guys",
+   "t0": 13.05,
+   "t1": 14.7,
+   "f_from": 452,
+   "f_to": 501,
+   "highlight": "got",
+   "serif": false
+  },
+  {
+   "text": "Keep going Never give up If",
+   "t0": 15.01,
+   "t1": 19.06,
+   "f_from": 510,
+   "f_to": 632,
+   "highlight": null,
+   "serif": false
+  },
+  {
+   "text": "I can do it You can",
+   "t0": 19.01,
+   "t1": 21.43,
+   "f_from": 634,
+   "f_to": 703,
+   "highlight": null,
+   "serif": false
+  },
+  {
+   "text": "do it",
+   "t0": 20.93,
+   "t1": 21.95,
+   "f_from": 705,
+   "f_to": 718,
+   "highlight": null,
+   "serif": false
+  },
+  {
+   "text": "It really does help to open up",
+   "t0": 25.85,
+   "t1": 27.98,
+   "f_from": 836,
+   "f_to": 899,
+   "highlight": "help",
+   "serif": true
+  },
+  {
+   "text": "to someone. It helps me",
+   "t0": 27.48,
+   "t1": 29.56,
+   "f_from": 901,
+   "f_to": 947,
+   "highlight": null,
+   "serif": false
+  },
+  {
+   "text": "massively Come on guys.",
+   "t0": 29.06,
+   "t1": 32.04,
+   "f_from": 949,
+   "f_to": 1021,
+   "highlight": "massively",
+   "serif": false
+  },
+  {
+   "text": "You got this never give up and",
+   "t0": 31.94,
+   "t1": 35.22,
+   "f_from": 1023,
+   "f_to": 1117,
+   "highlight": null,
+   "serif": false
+  },
+  {
+   "text": "keep going. Have a great day lads",
+   "t0": 34.72,
+   "t1": 37.67,
+   "f_from": 1119,
+   "f_to": 1190,
+   "highlight": "going",
+   "serif": false
+  }
+ ],
+ "footage_first": {
+  "footage_frames": 1211,
+  "total": 1258,
+  "pct": 96.3
+ },
+ "band_luma_mean": 78.2,
+ "volt_hilite_ok_on_band": true,
+ "slam_zone_luma_mean": 78.9,
+ "grade_note": "grade = p50 prepped chain only (contrast 1.04, sat 1.03, sky roll-off); no extra LUT (W7)"
+}

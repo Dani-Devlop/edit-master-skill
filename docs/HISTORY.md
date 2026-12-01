@@ -295,3 +295,17 @@ v26b re-render honestly blocked, owner asked once, queue continued per contract.
   subject silhouette, don't shrink-crop it out of the segmentation frame — give isnet the whole
   object and it separates cleanly; and cascade face boxes overshoot the hairline, so footage-
   content face exemptions must be area-based, not strict containment.
+- PHASE 52 (v52_rawwalk, 2026-12-01): owner verdict "volt canvas was wrong fit" on the outdoor
+  walking footage -> STYLE-FIT GATE (G1-G4) registered as permanent STEP 0 (SKILL.md + GENRE
+  INDEX): classify footage by measurement BEFORE style choice, map with fit-scores, warn-once
+  rule, and a FIT axis in the critic ("does the style serve THIS footage's emotion/purpose?" —
+  mechanics-only 10/10 is not acceptance while FIT < 8). Re-edit as F19 raw-walk: footage-first
+  grammar (W1-W8) with minimal type, dim slams, chin-anchored punch-ins, gap-gated ambience and
+  a whisper-level piano bed. Two new field lessons: (1) Remotion useCurrentFrame() called in a
+  Sequence's PARENT reads the root frame — every fade clamped to invisible and the punch windows
+  shifted -60f; the first render shipped silent overlays and was caught by the assert before
+  delivery. (2) On bright-sky handheld footage, whole-frame white-text scans false-positive on
+  clouds — caption detection must be band-scoped; and chunk-splice seams must be compared to the
+  local motion baseline (walking median MAD 6.0), not absolute thresholds. afftdn cannot track
+  gusty wind (stationary-noise model): numpy frame-conditional gap gating brought the ambient
+  from -7.5dB to -23.3dB under voice while leaving speech frames untouched.

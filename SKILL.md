@@ -1401,3 +1401,44 @@ Both v43 presets encode this rule; `docs/GENRE_INDEX.md` carries it cross-genre.
    loudness must measure identical (-14.3 LUFS / TP -1.6). Assert grew to 16 checks
    (BF-band / BF-zone / BF-label / BF-empty 0.10); face-content exemption is area-based
    (>=55% inside the card) because cascade boxes overshoot the hairline.
+
+## Style-Fit Gate + F19 raw-walk genre (PHASE 52, permanent)
+
+**STYLE-FIT GATE — runs BEFORE any style choice (G1-G4):**
+1. **G1 classify the footage** by MEASUREMENT, never guess: camera-motion magnitude
+   (optical flow px/frame), bg motion (sky-band flow), framing stability (face-envelope
+   variance + flow jitter vs drift), ambient level (speech-masked RMS: wind/steps/room),
+   transcript tone (emotional/supportive vs promo/hype vs educational), setting
+   (studio-static / outdoor-handheld / b-roll / product). Log `pXX_g1_classify.json`.
+2. **G2 map → style + fit-score 0-10 with a one-line reason each**:
+   static-studio + promo/testimonial → v47-volt-facecard; handheld-outdoor +
+   emotional/supportive monologue → F19 raw-walk; product/b-roll → v43-car;
+   MV/music → v36; explainer → F16/F17; ref-pixel request → v39.
+3. **G3 warn-once**: owner-requested style fit < 6 → warn ONCE with the measured reason,
+   propose best-fit; then follow the owner's final choice (owner eyeball = final).
+4. **G4 critic FIT axis**: "does the style serve THIS footage's emotion/purpose?"
+   scored against genre references. Mechanics-only 10/10 is NOT acceptance while
+   FIT < 8 (worked example: v51 volt canvas on the outdoor support monologue).
+
+**F19 RAW-WALK spec (W1-W8) — register preset AFTER delivery:**
+- **W1 footage-first**: >= 90% runtime in live footage. NO white-canvas listicles, NO
+  face-cards, NO pixel confetti/halftone canvases, NO quote-cards on canvas.
+- **W2 captions**: single line <= 7 words, lower-third y62-74%; plain white text with
+  soft shadow OR subtle dark plate; highlight <= 1 word/line (soft volt or none);
+  no volt spam; serif-italic keyword rare (<= 2 per video). Dynamic face keep-out wins
+  (PL2): caption text starts below measured chin (+beard budget).
+- **W3 text moments**: max 2 full-screen emotional slams over DARKENED footage
+  (dim 40%), centered white bold, 0.8s fade in/out (e.g. "TALKING SAVED LIVES.");
+  never on white canvas.
+- **W4 hook**: cold-open strongest line as ONE simple top title over footage
+  (no eyebrow+plate stack); <= 2s.
+- **W5 camera**: keep handheld feel — light stabilization (remove jitter, KEEP walk
+  bob); 1-2 slow punch-ins 1.0->1.12 on key lines; NO whip transitions; cuts only at
+  speech pauses; let long takes breathe.
+- **W6 sound**: preserve ambient (wind/birds/steps) at -20..-24dB under voice; music
+  bed VERY subtle acoustic/piano (R1, CC-BY credited) ducked -18dB, or NONE if ambient
+  carries; voice clarity chain from V50-F4 kept (presence EQ + de-ess + 2:1 glue).
+- **W7 grade**: natural autumn/sky colors, slight filmic contrast, no heavy
+  vignette/grain; sky highlight roll-off kept.
+- **W8 end**: last line lands on footage -> fade to black 0.6s -> ONE white line
+  ("Talk to someone.") + optional small handle; no face-card/replay tape.

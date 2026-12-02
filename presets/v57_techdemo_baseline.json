@@ -1,0 +1,32 @@
+{
+  "genre": "tech-talking-head / screen-demo",
+  "version": "v57",
+  "registered": "PHASE 57 (EDIT#6 F21 tech/screen-demo; static tripod studio loft, orange phone)",
+  "engine": "Remotion 4.0.547 local ONLY; ffmpeg = audio/measure; cv2/PIL/mediapipe = evidence+tracking",
+  "palette": "source teal-orange cinematic grade kept (NO extra LUT); single ORANGE accent #E8833A (grade-adjusted from the phone rim #8C5D4C to plate-legible); v53 permanent dark rounded caption plates rgba(10,10,12,0.55) r18",
+  "loudness_target": "-14 +/-0.5 LUFS, TP <= -1.5 TRUE peak post-AAC (v57 measured -14.3 / -1.6)",
+  "fps": 24,
+  "pipeline_steps": [
+    "PREF-UI SIMPLE (one message, plain language; Q2 option 7 = tech/screen-demo permanent)",
+    "R1 RIGHTS FLAG: people/content INSIDE the phone screen = third-party -> warn owner once (TG msg 1008) + store ack",
+    "R2: never auto-name anyone in the screen content; spoken names stay as-heard captions only",
+    "G1-G4 style-fit gate (static tripod 0.07px/f, edu/tech tone, prop-rich, screen-demo window) -> F21 fit 9.2",
+    "D1 screen module: orange-body window -> corner-pin -> perspective unwrap -> LANCZOS 960x440 + unsharp 2.4 -> ONE homography matrix3d insert inside the bezel, 3px inset, 1px white inner border + subtle orange glow; callout tape synced to the on-screen date stamp",
+    "D2 gesture sync: mediapipe HandLandmarker (tasks API) -> two animated height lines at measured hand heights, transcript-fragment labels, spring_pop; counting -> listicle pops only if sequential (none here, logged)",
+    "D3 prop callouts: transcript-named props only, max 2 (v57: none named -> zero, logged)",
+    "D4 grade untouched; captions on v53 plates; dynamic keep-outs win (demo cues -> below screen 833; gesture cues -> below hands; clamp 0.85H)",
+    "D5 hook: phone-reveal replay 48f (<=2s) + ONE plate INSTAGRAM / THE NEW HOME OF DAILY VLOGGING. + bed HIT (thesis line NOT replayed mid-cut)",
+    "D6 music M8: 'Wallpaper' Kevin MacLeod CC-BY, bed -26dB ducked -32 under speech, -33 from the emotional turn (comp 1622), onset-aligned HITs (cold open / demo reveal / end card), end swell+fade 1.2s; room tone preserved (no gating; measured -26..-33dBFS gaps)",
+    "D7 end card: transcript-only line on black 72f",
+    "V50-F4 voice chain (HP80 + de-ess + 2:1 glue) + PL1 limiter; two-pass loudness to -14 LUFS; loudness measured POST-AAC",
+    "layout assert + mog 6/6 (v57 grammar) + blind motion-aware critic + FIT axis; guard [v56|v57]"
+  ],
+  "variants": {
+    "A": "F21 full (default fit 9.2)",
+    "B": "NOT built: transcript contains no real numbers/specs (referential 'one video / another one' does not qualify) - logged"
+  },
+  "guard": "[v56|v57]",
+  "source_components": "components/p57-render",
+  "music": "R1 sources only; M6 attribution line in the Telegram caption",
+  "acceptance": "evidence crops per claim (screen-insert before/after, tape, gesture-sync frames, hook, karaoke, end card); guard pair [v56|v57]; layout assert; mog 6/6; critic + FIT; loudness post-AAC; owner eyeball FINAL"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "p45-volt-platformsafe",
+  "version": "1.0.0",
+  "private": true,
+  "description": "PHASE 45-R3 v45 VOLT polish: 2026 platform safe zones (IG/Shorts/TikTok) + pace + 5 owner fixes (Remotion 4.0.547, layout = data file)",
+  "scripts": {
+    "render": "remotion render"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.547",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.547"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.32",
+    "@types/react-dom": "^18.3.7",
+    "typescript": "5.5"
+  }
+}

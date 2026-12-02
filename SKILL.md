@@ -1476,8 +1476,10 @@ defaults marked, NO internal codes in the owner-facing text). Owner may reply
   strictest safe zones everywhere) | 5 Personal only
 - Q2 Which look? 1 Clean captions (talking-head) | 2 Raw minimal (walk/emotional) |
   3 Volt brand (promo) | 4 Cinematic (car/product) | 5 Explainer + style menu
-  (FULL F20 PDF catalog; propose top-3 fits via coverage map) | 6 AUTO (default;
-  pick by footage via the G1-G4 gate)
+  (FULL F20 PDF catalog; propose top-3 fits via coverage map) | 6 AUTO (pick by
+  footage via the G1-G4 gate) | 7 Tech/screen-demo (F21: phone screen enhanced in
+  place + gesture-synced graphics + orange accent + dark caption plates)
+  (default 6; option 7 permanent from PHASE 57)
 - Q3 Music? 1 AUTO (place by mood) | 2 Soft bed (continuous, low, ducked) |
   3 No music | 4 Your track (attach)   (default 1)
 - Q4 (ONLY if a caption phrase is disputed) Caption wording? 1 As heard (default) |
@@ -1522,3 +1524,42 @@ policy).
   use a persistent-overlap rule (>=60% of the cue window) and any persistent flag
   ships a MANDATORY visual-review crop (haar false-locks on masks/suits — v56 masked
   man lesson: measured chin 0.75H vs real 0.48H).
+
+## TECH/SCREEN-DEMO RULES (registered from PHASE 57, F21 D1-D7)
+
+- **D1 SCREEN MODULE**: detect the phone-present window (orange-body HSV + bright
+  quad); corner-pin the screen; perspective-unwrap per frame; LANCZOS 2x upscale +
+  light unsharp (2.4) + jitter-stabilize; re-composite INSIDE the bezel via ONE
+  homography (static-phone case) as a matrix3d insert with a 1px white inner border +
+  subtle single-accent glow; callout tape synced to ON-SCREEN text (e.g. a date stamp).
+  If the owner supplies a screen recording, use it as the insert source (preferred).
+  Fallback if tracking fails = rounded zoom-punch mask (log honestly). Track notes:
+  bright-blob minAreaRect merges wall/tee — constrain to the phone rect; a thin bezel
+  strip template conf 0.28 = rejected; visual bracketing + max-brightness-frame quad
+  median is the reliable path; inset the composite quad 3px so nothing overruns the
+  bezel. THIRD-PARTY RULE: people/content inside the phone screen are third-party;
+  R1 rights flag applies; never auto-name them (R2).
+- **D2 GESTURE-SYNC GRAPHICS**: hand-height compare gestures -> two animated lines at
+  the MEASURED hand heights (mediapipe HandLandmarker tasks-API; local libEGL via
+  extracted deb packages when no root), labels = transcript fragments only; counting
+  gestures -> listicle pops synced to finger counts ONLY if a sequential count exists;
+  spring_pop entrances; accent = the phone color (single ORANGE, grade-adjusted to
+  plate-legible).
+- **D3 PROP CALLOUTS**: leader-line callouts ONLY for props NAMED in the transcript;
+  max 2 per video; face-safe; auto-fit. Transcript names no prop -> ZERO callouts
+  (v57 logged honestly).
+- **D4 GRADE**: keep the source grade (NO extra LUT); captions on v53 dark rounded
+  plates in the measured band; dynamic keep-outs WIN over the fixed band (F5 rule):
+  demo cues drop below the screen bottom, gesture cues drop below the measured hand
+  heights, bottom clamp 0.85H holds.
+- **D5 HOOK**: cold-open on the phone-reveal moment OR the strongest line (whichever
+  tests sharper); ONE face-safe plate; <=2s cap hard (v57: phone-reveal visual +
+  thesis-plate, bed HIT instead of replaying the 3.4s thesis line mid-cut).
+- **D6 MUSIC M8**: edu/tech tone (not intimate) -> subtle bed allowed; segment map
+  first; HIT on the screen-demo reveal + end card; ambient room tone PRESERVED in
+  gaps (no aggressive gating on quiet rooms); bed onset-aligned to the HIT moments;
+  emotion drop on the emotional turn (M8-P2); R1 sources per Q1 intent.
+- **D7 END**: transcript-only line on black OR owner handle if provided.
+- **VARIANT RULE**: B = A + F20 stat/exploded inserts (S5/S8) ONLY IF the transcript
+  contains real numbers/specs (referential words like "one video" do NOT qualify —
+  v57 logged: no variant B).

@@ -1,7 +1,9 @@
 {
   "genre": "event-interview",
   "version": "v56",
+  "microfix_version": "v56.1",
   "registered": "PHASE 56 (EDIT#5 multi-cam award-stage interview)",
+  "microfix_registered": "PHASE 57 STEP 0 (owner-approved segment re-render + splice; audio untouched)",
   "engine": "Remotion 4.0.547 local ONLY; ffmpeg = audio/measure; cv2/PIL = evidence",
   "palette": "dark stage grade kept untouched; single RED accent #E02020 (matches tie); v53 permanent dark rounded caption plates rgba(10,10,12,0.55) r18",
   "loudness_target": "-14 ±0.5 LUFS, TP <= -1.5 TRUE peak post-AAC (v56 measured -14.0 / -2.3)",
@@ -23,6 +25,14 @@
   "variants": {
     "A": "v37-clean event (default fit; gate 9.0)",
     "B": "A + F20 S8-style stat overlays when transcript contains numbers (R6-V1 auto rule; transcript-only labels; opaque cards swap the caption plate ~1.1s)"
+  },
+  "v56_1_microfix": {
+    "M1": "hook plate = 'THIS IS IKER.' + one subline <=6 words ('ON AND OFF THE PITCH.', transcript-derived); full quote stays verbatim in body captions f1328-1426",
+    "M2": "watermark LEAVE (owner choice) - no crop",
+    "M3": "+1px lighter border rgba(255,255,255,0.30) on caption plates over the two DARK cutaways (lum 36.0 / 17.8; bright cutaways 69.0/87.1 unchanged); 7 cues in master frames 299-1036",
+    "audio": "mix56_final.wav reused; loudness re-verify not required (no audio change); post-AAC measured once for the log: I=-14.0 TP=-2.3",
+    "evidence": "download/v56_evidence/crop561_hook_plate.jpg + crop561_border_punch1_dark.jpg + crop561_border_punch2_dark.jpg + crop561_border_bright_f200.jpg",
+    "reuse": "chunk 3 (f1120-1588) re-encoded byte-identical reuse (f1200 diff 0.00); chunks 1-2 re-rendered same engine flags"
   },
   "guard": "[v37|v56]",
   "source_components": "components/p56-render",

@@ -355,3 +355,24 @@ caught the fade-over-black), with a <Freeze> tail for past-source frames.
   at thr170 inside the plate x-range); (6) sandbox recycling mid-phase killed background
   renders and a repo clone — re-cloned from GitHub (remote HEAD = last pushed commit) and
   switched to synchronous chunk renders.
+- **PHASE 57 (2026-12-02)**: STEP 0 shipped v56.1 owner micro-fixes (M1 hook plate
+  "THIS IS IKER." + subline ≤6 words; M2 watermark LEAVE; M3 +1px lighter border on
+  plates over the two dark cutaways — luminance-classified 36.0/17.8 vs bright 69.0/87.1)
+  via segment re-render (chunks 1-2) + byte-reuse of chunk 3 (f-diff 0.00) + untouched
+  audio; v56 preset + GENRE_INDEX row confirmed and extended with the micro-fix block;
+  F20 ingest CONFIRMED: S1-S18 stable + S19-S54 new (catalog cards 7-60; cards 1-6
+  absent from the PDF — coverage gap logged). EDIT#6 = F21 tech/screen-demo on the 86s
+  static-tripod tech clip: PREF-UI (msg 1007) + R1 screen-content rights flag (msg 1008)
+  sent; AUTO defaults Q1=4/Q2=7/Q3=2/Q4=1 applied with logged reasoning; G1 gate
+  (flow 0.07px/f, edu/tech tone, phone-demo window, gesture moments) -> F21 fit 9.2.
+  Field lessons: (1) bright-blob minAreaRect merges wall/tee through pad margins —
+  constrain to the phone rect and take the max-brightness-frame median; thin-strip
+  templates conf 0.28 are rejected; (2) minAreaRect corner order needs explicit
+  TL/TR/BR/BL re-sorting (sum-sort scrambles the unwrap — date-stamp detector read 0
+  white px until fixed); (3) medaiapipe 1.2.3 dropped mp.solutions — tasks API +
+  hand_landmarker.task; no-root libEGL solved by extracting libglvnd debs locally;
+  (4) alimiter sample-peak limit -1.5dB still yields TP -1.1 (inter-sample overshoot) —
+  limit at -2.0dB and re-center loudness in a 2-iteration loop; (5) karaoke/caption
+  dynamic keep-outs: demo cues drop below the screen, gesture cues below measured hand
+  heights (F5 dynamic-wins rule generalized beyond faces); (6) variant-B gate tightened:
+  referential numbers ("one video") do NOT qualify as stats.

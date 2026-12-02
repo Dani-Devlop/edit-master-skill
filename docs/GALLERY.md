@@ -289,3 +289,35 @@ keyframes each, no internal labels. Captons: "Test Edit Skill — preset <genre>
   music map + manifest shipped; R1 rights-flag ack stored in manifest.
 - Preflight PREF-UI SIMPLE answers: Q1=4 several (strictest safe zones) | Q2=6 AUTO |
   Q3=2 soft bed | Q4=1 as-heard. R2: no names added anywhere.
+
+## v56.1 + v57 — v56.1 owner micro-fixes + EDIT#6 tech/screen-demo (PHASE 57)
+- **v56.1** (STEP 0, owner-approved, audio untouched): M1 hook plate = "THIS IS IKER." +
+  one subline ≤6 words ("ON AND OFF THE PITCH.", transcript-derived); M2 watermark LEAVE
+  (owner choice); M3 +1px lighter border rgba(255,255,255,0.30) on caption plates over
+  the two DARK cutaways (masked man lum 36.0, dark female audience lum 17.8; bright
+  cutaways 69.0/87.1 unchanged; 7 cues f299-1036). Chunks 1-2 re-rendered (same engine
+  flags), chunk 3 byte-reused (f1200 diff 0.00); mix56_final.wav reused; post-AAC
+  I=-14.0/TP=-2.3 (log-only). Seams 3.38/1.79 vs baseline 2.95 OK. Evidence crops:
+  `crop561_hook_plate.jpg`, `crop561_border_punch1_dark.jpg`, `crop561_border_punch2_dark.jpg`,
+  `crop561_border_bright_f200.jpg`. Registrations: v56 preset + GENRE_INDEX row confirmed +
+  v56_1_microfix block; F20 ingest confirmed (S1-S18 stable + S19-S54 new from PDF cards
+  7-60; cards 1-6 absent logged).
+- **v57** EDIT#6 (F21 tech/screen-demo, 86s 23.976fps source -> 2184f @24fps = 91.0s):
+  PREF-UI SIMPLE sent (msg 1007) + R1 rights flag for third-party content INSIDE the phone
+  screen (msg 1008); AUTO defaults applied (Q1=4 / Q2=7 / Q3=2 / Q4=1). D1 screen module:
+  corner-pin (static quad = top-3 bright-frame blob median, 3px bezel inset) -> LANCZOS
+  960x440 + unsharp 2.4 -> ONE homography matrix3d insert + 1px white border + orange
+  glow; date-stamp tape "MAY 19, 2026 / ON SCREEN" synced comp 213-253. D2 gesture sync:
+  mediapipe tasks-API HandLandmarker -> W1 'views-drop' line (comp 499-574, follows the
+  descending hand) + W2 two-hand compare lines (comp 854-926) with transcript labels
+  "WILL STOP"/"START GOING", spring_pop; no sequential counting -> no listicle (logged).
+  D3 zero callouts (no props named in transcript - logged). D4 grade untouched; 48 cues
+  <=7w DP-chunked karaoke ORANGE, dynamic keep-outs (demo cues -> y833, gesture cues ->
+  below hands, clamp 0.85H). D5 hook = phone-reveal 48f + plate INSTAGRAM / THE NEW HOME
+  OF DAILY VLOGGING. + HIT. D6 subtle bed 'Wallpaper' CC-BY -26 ducked -32 (emotion -33
+  from comp 1622), onset-aligned HITs, room tone preserved. D7 transcript-only end card
+  ("But how can you be friends if we barely hang out?"). **I=-14.3/TP=-1.6 post-AAC
+  (measured)**. Assert PASS (band/keep-outs/insert-HF/border/tape/gesture ±60px/karaoke/
+  R1-R2 text-level), mog 6/6 v57 grammar, critic mechanics 9 / FIT 9, guard [v56|v57].
+  Variant B NOT built (no real numbers/specs - logged). Evidence:
+  `download/v57_evidence/`. Render source mirrored to `components/p57-render/`.

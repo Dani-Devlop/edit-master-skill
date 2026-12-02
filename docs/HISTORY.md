@@ -309,3 +309,15 @@ v26b re-render honestly blocked, owner asked once, queue continued per contract.
   local motion baseline (walking median MAD 6.0), not absolute thresholds. afftdn cannot track
   gusty wind (stationary-noise model): numpy frame-conditional gap gating brought the ambient
   from -7.5dB to -23.3dB under voice while leaving speech frames untouched.
+
+PHASE 55 (v55): first M0 usage-intent query (owner: multi -> R1-only policy) + first live
+M8 music placement map (ambient-first for an intimate sofa hot-take: gaps gated -23.6dB,
+piano only as HIT/PAD/swell accents) + v53 dark-plate caption rule promoted to a genre
+baseline. ASR survived a full HF rate-limit outage via openai-whisper (azureedge) after
+vosk-small produced a garbled transcript; the disputed phrase was cross-checked with two
+engines and the owner chose the as-heard wording. Field lessons: frame MAD must be judged
+at half-res on high-ISO indoor footage (full-res was noise-dominated 58.8 vs 1.8); the
+chunk-seam gate is now not-an-outlier (>=5% natural frames above the seam MAD) plus a
+frame-exact source-continuity test (off-by-one would show ~5.6); the main Remotion
+Sequence must span to the end card so the 0.6s fade plays over video (probe f700 mean 0.0
+caught the fade-over-black), with a <Freeze> tail for past-source frames.

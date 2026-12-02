@@ -1,0 +1,19 @@
+{
+ "phase": 55,
+ "usage_intent": "multi",
+ "track": "Dreams Become Real",
+ "artist": "Kevin MacLeod (incompetech.com)",
+ "license": "CC BY 4.0",
+ "source_url": "https://incompetech.com/music/royalty-free/music.html",
+ "tier": "R1",
+ "attribution_line": "Music: 'Dreams Become Real' - Kevin MacLeod (incompetech.com) - Licensed under CC BY 4.0",
+ "sha256": "3521c94b6ce8578a2fe9e9db4bd3d6d0c5cc552583ba545eaa053ab185fbac04",
+ "bpm_measured": 152.0,
+ "duck_curve": "no continuous bed; accents only (hook HIT / emphasis pad / endcard swell+HIT); ambient room tone is the bed per M8-P2 meaningful-ambient rule",
+ "fades": {
+  "hook_hit": "0.05s in, 0.5s out",
+  "pad": "0.4s in/out",
+  "endcard": "swell 1.2s -> hit, fade 1.2s"
+ },
+ "platform_policy": "R1 only (strictest common denominator); R2/R3 BLOCKED"
+}

@@ -1,0 +1,412 @@
+{
+ "label": "PHASE 55 v55 talking-head (v37-clean, v53 plates) EDL \u2014 EDIT#4 sofa",
+ "fps": 30,
+ "src_frames": 632,
+ "total_frames": 755,
+ "duration_s": 25.17,
+ "cold_open": {
+  "src_frame": 61,
+  "dur": 54,
+  "title_lines": [
+   "THIS MAY BE",
+   "A HOT TAKE"
+  ],
+  "note": "replay of spoken words (transcript-only); ONE title on dark plate below face (head_top_max 0.479 -> V5-TAPE wins over top placement; adaptation logged)"
+ },
+ "main": {
+  "from": 54,
+  "dur": 632
+ },
+ "caption_band": {
+  "top": 852,
+  "bot": 1031,
+  "top_pct": 66.6,
+  "bot_pct": 80.5,
+  "chin_haar_box_max": 826.9,
+  "face_margin_px": 25.120000000000005
+ },
+ "plate_style": {
+  "bg": "rgba(10,10,12,0.55)",
+  "radius": 18,
+  "pad_x": 26,
+  "pad_y": 14,
+  "rule": "v53 permanent: dark semi-transparent rounded plate captions"
+ },
+ "accent": {
+  "color": "#E02020",
+  "use": "karaoke active word, single red accent (E2-A)"
+ },
+ "emphasis_moment": {
+  "f_from": 274,
+  "f_to": 382,
+  "lines": [
+   "STRIKE ME DOWN",
+   "SAYING SOMETHING CRAZY."
+  ],
+  "fade": 24,
+  "dim": 0.4
+ },
+ "punches": [],
+ "fade_to_black": {
+  "start": 687,
+  "end": 705
+ },
+ "end_card": {
+  "from": 707,
+  "dur": 48,
+  "line": "maybe I'm the only one that agrees with this.",
+  "handle": null,
+  "note": "transcript-only closer; handle omitted (identity truth rule)"
+ },
+ "captions": [
+  {
+   "text": "And I would also like to add",
+   "t0": 0.0,
+   "t1": 1.71,
+   "f_from": 56,
+   "f_to": 105,
+   "words": [
+    {
+     "w": "And",
+     "f_from": 54,
+     "f_to": 62
+    },
+    {
+     "w": "I",
+     "f_from": 62,
+     "f_to": 65
+    },
+    {
+     "w": "would",
+     "f_from": 65,
+     "f_to": 68
+    },
+    {
+     "w": "also",
+     "f_from": 68,
+     "f_to": 75
+    },
+    {
+     "w": "like",
+     "f_from": 75,
+     "f_to": 81
+    },
+    {
+     "w": "to",
+     "f_from": 81,
+     "f_to": 86
+    },
+    {
+     "w": "add",
+     "f_from": 86,
+     "f_to": 95
+    }
+   ]
+  },
+  {
+   "text": "that um this may be a hot",
+   "t0": 1.21,
+   "t1": 3.63,
+   "f_from": 107,
+   "f_to": 163,
+   "words": [
+    {
+     "w": "that",
+     "f_from": 95,
+     "f_to": 104
+    },
+    {
+     "w": "um",
+     "f_from": 104,
+     "f_to": 116
+    },
+    {
+     "w": "this",
+     "f_from": 116,
+     "f_to": 134
+    },
+    {
+     "w": "may",
+     "f_from": 134,
+     "f_to": 141
+    },
+    {
+     "w": "be",
+     "f_from": 141,
+     "f_to": 145
+    },
+    {
+     "w": "a",
+     "f_from": 145,
+     "f_to": 148
+    },
+    {
+     "w": "hot",
+     "f_from": 148,
+     "f_to": 152
+    }
+   ]
+  },
+  {
+   "text": "take but I may be in the",
+   "t0": 3.13,
+   "t1": 5.63,
+   "f_from": 165,
+   "f_to": 223,
+   "words": [
+    {
+     "w": "take",
+     "f_from": 152,
+     "f_to": 163
+    },
+    {
+     "w": "but",
+     "f_from": 163,
+     "f_to": 188
+    },
+    {
+     "w": "I",
+     "f_from": 188,
+     "f_to": 198
+    },
+    {
+     "w": "may",
+     "f_from": 198,
+     "f_to": 203
+    },
+    {
+     "w": "be",
+     "f_from": 203,
+     "f_to": 208
+    },
+    {
+     "w": "in",
+     "f_from": 208,
+     "f_to": 211
+    },
+    {
+     "w": "the",
+     "f_from": 211,
+     "f_to": 213
+    }
+   ]
+  },
+  {
+   "text": "minority here um so",
+   "t0": 5.13,
+   "t1": 7.3,
+   "f_from": 225,
+   "f_to": 272,
+   "words": [
+    {
+     "w": "minority",
+     "f_from": 212,
+     "f_to": 225
+    },
+    {
+     "w": "here",
+     "f_from": 225,
+     "f_to": 238
+    },
+    {
+     "w": "um",
+     "f_from": 238,
+     "f_to": 256
+    },
+    {
+     "w": "so",
+     "f_from": 256,
+     "f_to": 279
+    }
+   ]
+  },
+  {
+   "text": "but I know this may be controversial",
+   "t0": 10.97,
+   "t1": 12.99,
+   "f_from": 383,
+   "f_to": 444,
+   "words": [
+    {
+     "w": "but",
+     "f_from": 373,
+     "f_to": 397
+    },
+    {
+     "w": "I",
+     "f_from": 397,
+     "f_to": 400
+    },
+    {
+     "w": "know",
+     "f_from": 400,
+     "f_to": 404
+    },
+    {
+     "w": "this",
+     "f_from": 404,
+     "f_to": 408
+    },
+    {
+     "w": "may",
+     "f_from": 408,
+     "f_to": 413
+    },
+    {
+     "w": "be",
+     "f_from": 413,
+     "f_to": 416
+    },
+    {
+     "w": "controversial",
+     "f_from": 415,
+     "f_to": 433
+    }
+   ]
+  },
+  {
+   "text": "um I might just be talking about",
+   "t0": 12.49,
+   "t1": 16.09,
+   "f_from": 446,
+   "f_to": 537,
+   "words": [
+    {
+     "w": "um",
+     "f_from": 433,
+     "f_to": 472
+    },
+    {
+     "w": "I",
+     "f_from": 472,
+     "f_to": 493
+    },
+    {
+     "w": "might",
+     "f_from": 493,
+     "f_to": 497
+    },
+    {
+     "w": "just",
+     "f_from": 497,
+     "f_to": 504
+    },
+    {
+     "w": "be",
+     "f_from": 504,
+     "f_to": 509
+    },
+    {
+     "w": "talking",
+     "f_from": 509,
+     "f_to": 521
+    },
+    {
+     "w": "about",
+     "f_from": 521,
+     "f_to": 526
+    }
+   ]
+  },
+  {
+   "text": "my ass here but maybe I'm the",
+   "t0": 15.59,
+   "t1": 18.89,
+   "f_from": 539,
+   "f_to": 621,
+   "words": [
+    {
+     "w": "my",
+     "f_from": 526,
+     "f_to": 532
+    },
+    {
+     "w": "ass",
+     "f_from": 532,
+     "f_to": 538
+    },
+    {
+     "w": "here",
+     "f_from": 538,
+     "f_to": 545
+    },
+    {
+     "w": "but",
+     "f_from": 545,
+     "f_to": 578
+    },
+    {
+     "w": "maybe",
+     "f_from": 578,
+     "f_to": 601
+    },
+    {
+     "w": "I'm",
+     "f_from": 601,
+     "f_to": 608
+    },
+    {
+     "w": "the",
+     "f_from": 608,
+     "f_to": 610
+    }
+   ]
+  },
+  {
+   "text": "only one that agrees with this um",
+   "t0": 18.39,
+   "t1": 20.95,
+   "f_from": 623,
+   "f_to": 683,
+   "words": [
+    {
+     "w": "only",
+     "f_from": 610,
+     "f_to": 614
+    },
+    {
+     "w": "one",
+     "f_from": 614,
+     "f_to": 619
+    },
+    {
+     "w": "that",
+     "f_from": 619,
+     "f_to": 623
+    },
+    {
+     "w": "agrees",
+     "f_from": 623,
+     "f_to": 629
+    },
+    {
+     "w": "with",
+     "f_from": 629,
+     "f_to": 636
+    },
+    {
+     "w": "this",
+     "f_from": 636,
+     "f_to": 644
+    },
+    {
+     "w": "um",
+     "f_from": 644,
+     "f_to": 672
+    }
+   ]
+  }
+ ],
+ "footage_first": {
+  "footage_frames": 686,
+  "total": 755,
+  "pct": 90.9
+ },
+ "grade_note": "no grade chain (raw indoor footage; v37-clean = natural look)",
+ "owner_decisions": {
+  "usage_intent": "multi (R1 only)",
+  "variant": "A v37-clean (auto gate, fit 8.5)",
+  "music": "M8 auto",
+  "disputed_phrase": "caption as ASR heard"
+ }
+}

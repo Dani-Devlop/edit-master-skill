@@ -1442,3 +1442,25 @@ Both v43 presets encode this rule; `docs/GENRE_INDEX.md` carries it cross-genre.
   vignette/grain; sky highlight roll-off kept.
 - **W8 end**: last line lands on footage -> fade to black 0.6s -> ONE white line
   ("Talk to someone.") + optional small handle; no face-card/replay tape.
+
+## PHASE 55 additions (M0 usage intent + M8 music placement + v53 plates)
+
+- **M0 USAGE-INTENT QUERY (permanent STEP, before music selection)**: ask the owner
+  what the video is for (YouTube / IG-FB / TikTok / multi / personal-offline / other),
+  store the answer in `music_manifest.json`, adjust the R1/R2/R3 policy. `multi` =
+  strictest common denominator: R1 sources only.
+- **M8 MUSIC PLACEMENT (permanent module)**: build a segment map FIRST (ASR pauses +
+  tone keywords + vocal RMS/pitch variance + ambient level), then decide per segment:
+  MUSIC ON (bed dB) / MUSIC OFF (ambient only) / MUSIC HIT (0.5-1.5s accent).
+  Intimate/confession lines stay OFF (ambient IS the bed when characterful); hooks get
+  a short HIT and only leave the bed on for non-intimate tones; outros swell + hit +
+  1.2s fade. Artifacts: music_map.json + manifest + spectrogram + timeline diagram.
+  Owner verdicts append to docs/MUSIC_PLACEMENT.md (P5 learning).
+- **v53 PLATE RULE (permanent for talking-heads)**: captions sit on dark
+  semi-transparent rounded plates (rgba(10,10,12,0.55), radius 18) inside the measured
+  band below the chin; karaoke active word may use a single accent color; pseudo-UI
+  only where the transcript supports it (lists/numbers/promo).
+- **Seam gate v2 (indoor handheld)**: chunk-splice seams pass when (a) the seam MAD is
+  not an outlier (>=5% of natural frames exceed it) AND (b) source continuity is
+  frame-exact (master vs expected source frame; off-by-one shows as the natural-diff
+  magnitude). All MADs at half-res on high-ISO footage.

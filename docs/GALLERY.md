@@ -250,3 +250,23 @@ keyframes each, no internal labels. Captons: "Test Edit Skill — preset <genre>
   reads silently void every fade — first render shipped invisible overlays); whole-frame text
   detection invalid on bright sky (band-scoped instead); chunk-splice seams judged against
   LOCAL motion baseline on handheld footage; afftdn can't track gusts (gap gating can).
+
+## v55 — v37-clean talking-head (v53 plates) on the indoor sofa hot-take (PHASE 55, EDIT#4)
+
+- M0 usage intent = **multi** (R1 only). Style-fit gate: G1 flow 1.61 px/f, jitter 1.39,
+  bg band 0.64, ambient -7.3dB, tone = personal hot-take; G2 fit A 8.5 / B 7.0 / C blocked 3.0
+  (C needs promo tone); owner AUTO -> A. 25.2s master, 8 cues <=7 words on v53 dark rounded
+  plates y852-1031 (chin max 827), karaoke active word in single RED #E02020, pseudo-UI
+  excluded (no list/numbers/promo in transcript), hook = 'this may be a hot take' replay
+  (54f) as ONE plate title below the centered face, 1 emphasis moment dim 40%, no punches,
+  footage-first 90.9%, fade 0.6s over Freeze tail -> ONE transcript-only white line.
+- M8 ambient-first music: room tone gated -7.3 -> -23.6dB in gaps; 'Dreams Become Real'
+  (Kevin MacLeod CC BY 4.0) as hook HIT -13dB / emphasis PAD -24dB / endcard swell -12dB;
+  music_map.json + manifest + timeline diagram shipped; I=-13.9 / TP=-2.3 post-AAC.
+- Assert **11/11**, mog **6/6**, critic overall 9 / FIT 9, guard [v37|v55]. Evidence:
+  `download/v55_evidence/`. Source: `components/p55-render/`; preset
+  `presets/v55_talkinghead_baseline.json`; first `docs/MUSIC_PLACEMENT.md` entries.
+- Lessons: full-res MAD is noise-dominated on high-ISO indoor footage (half-res scale);
+  seam gate = not-an-outlier + frame-exact source continuity; main Sequence must span to
+  the end card (fade-over-video; <Freeze> tail past source end); ASR fallback chain
+  faster-whisper(HF-429) -> vosk-small(garbled) -> openai-whisper(azureedge).

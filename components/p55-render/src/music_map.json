@@ -1,0 +1,66 @@
+{
+ "phase": 55,
+ "master_duration_s": 25.17,
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 1.8,
+   "decision": "MUSIC HIT",
+   "level_dB": -13,
+   "tone_tags": [
+    "cold-open hook",
+    "opinion tease"
+   ],
+   "reason": "P2 hook rule: short HIT; intimate tone -> bed stays OFF after the hit"
+  },
+  {
+   "start": 1.8,
+   "end": 9.13,
+   "decision": "MUSIC OFF",
+   "level_dB": null,
+   "tone_tags": [
+    "conversational",
+    "opinion",
+    "intimate"
+   ],
+   "reason": "P2 intimate tone: ambient room tone IS the bed (M8-P2 meaningful ambient); gaps gated -20..-24dB under voice"
+  },
+  {
+   "start": 9.13,
+   "end": 12.73,
+   "decision": "PAD",
+   "level_dB": -24,
+   "tone_tags": [
+    "key line",
+    "emphasis"
+   ],
+   "reason": "P2 emphasis tool: piano pad enters AT the line start (=the pre-slam silence signal; no dropout needed since ambient sits masked under continuous voice), <=-24dB"
+  },
+  {
+   "start": 12.73,
+   "end": 22.9,
+   "decision": "MUSIC OFF",
+   "level_dB": null,
+   "tone_tags": [
+    "conversational",
+    "punchline",
+    "intimate"
+   ],
+   "reason": "P2 intimate: ambient only; punchline lands dry"
+  },
+  {
+   "start": 22.9,
+   "end": 25.17,
+   "decision": "MUSIC HIT (swell)",
+   "level_dB": -12,
+   "tone_tags": [
+    "outro",
+    "end card"
+   ],
+   "reason": "P2 outro rule: bed swell + final hit + 1.2s fade"
+  }
+ ],
+ "track": "Dreams Become Real",
+ "artist": "Kevin MacLeod (incompetech.com)",
+ "license": "CC BY 4.0"
+}

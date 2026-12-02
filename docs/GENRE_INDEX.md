@@ -42,6 +42,9 @@ evidence-crop tooling only; Remotion failure → log + fix + retry once, then BL
 
 | `raw-walk` (F19 footage-first emotional monologue) | **v52** | `presets/v52_rawwalk_baseline.json` | NO canvas at all — footage + minimal type: white captions + soft shadow, white slams over footage dimmed 40%, natural autumn grade | W1 ≥90% live footage (v52 = 96.3%, zero canvas hits); W2 single-line ≤7-word captions y62-74% (face keep-out wins, text below chin box 833), ≤1 soft-volt highlight/line (anti-spam cap), serif-italic ≤2; W3 ≤2 emotional slams on dimmed footage placed BELOW the face (V5-TAPE wins over centering), 0.8s fades; W4 cold-open replay ≤2s as ONE top title (no plate stack); W5 handheld kept (walk bob preserved), 1-2 chin-anchored punch-ins 1.0→1.12, no whips, cuts only at speech pauses; W6 ambient gated to −20..-24dB under voice in gaps + very-subtle piano bed −18dB (R1 CC-BY) or NONE; W7 natural grade, no extra LUT; W8 fade 0.6s → ONE white line + optional handle | −14 ±0.5 LUFS, TP ≤ −1.5 TRUE peak post-AAC (v52 measured −13.9 / −2.3) | STYLE-FIT GATE runs FIRST (G1-G4); layout assert 11/11 incl. band-scoped caption detect + face-overlap test + seam-vs-motion-baseline; mog 6/6 (G1 adapted to F19 grammar); critic FIT axis ≥8 required (v52 FIT 9); guard [v51A\|v52]; useCurrentFrame inside Sequence children (frame-context rule) |
 
+
+| `talking-head-plate` (indoor sofa opinion monologue) | **v55** | `presets/v55_talkinghead_baseline.json` | v37-clean natural footage + single RED accent; v53 permanent rule: dark semi-transparent rounded caption plates (rgba(10,10,12,0.55) r18) in measured band | M0 usage-intent query FIRST (permanent STEP); G1-G4 style-fit gate; 8 single-line <=7w cues below measured chin, karaoke active word RED #E02020, pseudo-UI only where transcript supports; hook = replay of strongest spoken line (<=2s) as ONE plate title BELOW face when face is centered (V5-TAPE wins over top placement); exactly 1 emphasis moment dim 40% face-safe; no punches without a music grid; M8 ambient-first music (HIT/PAD/swell, no continuous bed on intimate tone) | −14 ±0.5 LUFS, TP ≤ −1.5 TRUE peak post-AAC (v55 measured −13.9 / −2.3) | layout assert 11/11 incl. plate-dark-bg detect + face-overlap + seam-distribution gate (≥5% natural frames above seam MAD) + frame-exact source continuity; mog 6/6 (talking-head grammar); critic FIT 9; guard [v37\|v55]; M0=multi -> R1 only; first docs/MUSIC_PLACEMENT.md entries |
+
 ### Style variety rule (registered from PHASE 51)
 
 - **F5-51 STYLE VARIETY (permanent)** — every future edit offers 2 style options
@@ -95,3 +98,16 @@ evidence-crop tooling only; Remotion failure → log + fix + retry once, then BL
 - **Genre bank (docs-only, on-demand render)** — F16 animated story shorts
   (claude-animated-shorts, MIT), F17 stickman explainer (stickman-skill + stickman-video-
   director, MIT; Kokoro = TTS option, not an engine). three.js only INSIDE Remotion.
+
+### M8 music placement intelligence + M0 usage-intent (registered from PHASE 55, permanent)
+
+- **M0 USAGE INTENT QUERY runs FIRST** (before music selection): ask owner
+  YouTube / IG-FB / TikTok / multi / personal-offline / other; store in
+  `music_manifest.json`; multi = strictest denominator (R1 only).
+- **M8-P1/P2 segment map**: split via ASR pauses + tone keywords + RMS/pitch variance;
+  per segment decide MUSIC ON / OFF / HIT with levels (intimate confession -> OFF;
+  hook -> HIT then OFF if intimate; b-roll -> bed -14..-18; outro -> swell+hit+1.2s fade).
+- **P4 artifacts**: music_map.json + manifest + duck spectrogram + timeline diagram ship
+  with every edit; **P5 learning**: owner verdicts append to docs/MUSIC_PLACEMENT.md.
+- **M5/M6**: manifest carries license/tier/attribution/sha/usage_intent; CC-BY credit
+  line ships in the Telegram caption.

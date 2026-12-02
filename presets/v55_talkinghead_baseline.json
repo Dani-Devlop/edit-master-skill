@@ -1,0 +1,55 @@
+{
+    "$schema": "baseline-registration",
+    "phase": 55,
+    "registered_utc": "2026-12-02",
+    "name": "v55_talkinghead_baseline",
+    "role": "v37-clean talking-head floor for indoor sofa/selfie opinion monologues with the v53 permanent plate rule (dark semi-transparent rounded caption plates) + M8 music placement intelligence. Trigger = 'talking-head' / 'sofa selfie monologue' / G2 map row 'indoor-static + personal/opinion tone'. First genre registered AFTER the M0 usage-intent query became a permanent STEP; carries the first docs/MUSIC_PLACEMENT.md entries.",
+    "trigger": [
+        "talking-head",
+        "sofa monologue",
+        "indoor opinion monologue",
+        "v55"
+    ],
+    "M0_usage_intent": "multi (owner) -> R1 only, strictest common denominator; R2/R3 BLOCKED; platform_policy = YouTube+IG/FB+TikTok safe via R1 attribution",
+    "style_fit_gate": {
+        "G1_measured": {
+            "flow_mean_px_f": 1.61, "flow_p90_px_f": 3.63, "bg_top_band_px_f": 0.64,
+            "jitter_std_px_f": 1.39, "micro_bob_hz": 2.04, "top_band_luma_mean": 0.473,
+            "face_w_frac": 0.524, "chin_max_frac": 0.646, "head_top_max_frac": 0.479,
+            "ambient_raw_db_under_voice": -7.3, "lowband_rumble_frac": 0.24,
+            "transcript_tone": "personal hot-take opinion monologue (intimate, conversational)"
+        },
+        "G2_fit_scores": {
+            "A v37-clean talking-head": 8.5, "B F19-raw minimal (indoor)": 7.0,
+            "C v47-volt-facecard": 3.0, "v36 mv": 2.0, "v43-car": 1.0, "v39 ref-pixel": 2.5
+        },
+        "G3": "owner picked AUTO via fit gate -> A (8.5, no warn; C ineligible: E2 rule requires promo/testimonial tone)",
+        "G4_critic_fit_axis": 9
+    },
+    "E3_build": {
+        "captions": "8 cues, single line <=7 words (max 7 measured), v53 dark rounded plates rgba(10,10,12,0.55) r18 in measured band y852-1031 (chin box max 827, margin 25px); karaoke active word in single RED accent #E02020 (E2-A spec); pseudo-UI EXCLUDED (no list/numbers/promo in transcript - logged)",
+        "hook": "cold-open replay of spoken 'this may be a hot take' (54f <= 1.8s) as ONE title on a dark plate BELOW the face - face centered (head_top_max 0.479) so V5-TAPE wins over v52's top-title placement (adaptation logged)",
+        "emphasis_moment": "exactly 1: 'STRIKE ME DOWN / SAYING SOMETHING CRAZY.' dim 40% + white 900 below face (f274-382), captions excluded there",
+        "camera": "no punches (no music grid to sync; handheld micro-motion preserved, flow 1.61 px/f); single take",
+        "end": "0.6s fade over Freeze-tail (main sequence spans to end card; past-source frames freeze at the settle) -> ONE white line 'maybe I'm the only one that agrees with this.' (transcript-only)",
+        "footage_first_pct": 90.9
+    },
+    "M8_music": {
+        "map_segments": 5,
+        "decisions": "hook HIT -13dB (intimate tone -> bed OFF after hit) | ambient room tone IS the bed (gaps gated -7.3 -> -23.6dB under voice) | emphasis PAD -24dB (enters AT line start = the pre-slam silence signal) | ambient only | endcard swell+HIT -12dB + 1.2s fade",
+        "track": "Dreams Become Real - Kevin MacLeod (incompetech.com) CC BY 4.0 (R1; M6 credit shipped in video caption)",
+        "bpm_measured": 152.0,
+        "artifacts": "music_map.json + music_manifest.json + ev55_music_map_timeline.png + ev55_master_spectrum.png"
+    },
+    "audio_chain": "numpy frame-conditional gap gating (STFT 1024/256, low<250Hz -24dB / broadband -12dB in gaps >=0.5s) -> V50-F4 voice clarity chain (EQ +2.5dB@3.2kHz, de-ess, 2:1 glue, delta +0.4 LU) -> M8 accents -> PL1 numpy gain binary-search + tanh-knee limiter (gain +16.97dB, ceiling -2.16dBFS)",
+    "master_ref": "download/v55_talkinghead_master.mp4 (25.22s 720x1280@30; Remotion 4.0.547 local, chunks 0-399 + 400-754 spliced, seam MAD 4.37 at p90.5 of natural distribution, frame-exact source continuity 1.51/1.46; I=-13.9 TP=-2.3 POST-AAC ebur128 peak=true)",
+    "acceptance": "layout assert 11/11 (plate band + plate-dark-bg detect + face-overlap test + hook plate face-safe + no-punch + seam-distribution gate + loudness + M8 audio); mog 6/6 (talking-head grammar); critic FIT 9 overall 9; guard [v37|v55]; evidence download/v55_evidence/",
+    "lessons": [
+        "full-res frame MAD is noise-dominated on high-ISO indoor footage (median 58.8 vs 1.8 half-res): judge motion/seams at noise-averaged (half-res) scale",
+        "the v52 1.6x-local-median seam rule misfires on bursty handheld noise; seam gate = NOT-an-outlier (>=5% of natural frames exceed the seam MAD) AND frame-exact source continuity (master-vs-expected-source-frame MAD; a skip/duplicate shows as the off-by-one diff)",
+        "Remotion main Sequence must span to the end card so the fade-to-black plays OVER video; past the source end use <Freeze> at the last frame - fade-over-black was caught by probe frame f700 (mean 0.0)",
+        "ASR resilience chain: faster-whisper (HF 429-blocked) -> vosk-small (garbled transcript) -> openai-whisper small (weights on openaipublic.azureedge.net, not HF-rate-limited); cross-check disputed phrases with a second engine and let the owner decide caption wording",
+        "M8-P2 intimate tone: ambient room tone IS the bed; piano accents only as HIT/PAD/swell - no continuous ducked bed"
+    ],
+    "engine_lock": "Remotion 4.0.547 local ONLY (npx remotion render, h264 crf18, concurrency 2, chunked + spliced); ffmpeg = audio chain + measurement; cv2/PIL = evidence"
+}

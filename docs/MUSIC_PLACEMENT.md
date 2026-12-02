@@ -44,3 +44,23 @@
   worked there because the tone was supportive encouragement, not intimate confession;
   ambient (wind) was gated -23.3dB in gaps. Filed as the contrast case for the
   intimate-vs-supportive bed decision.
+
+### v56 — multi-cam award-stage event interview, public confident tone (2026-12-02)
+
+- Footage class: stage A-cam (suit + red tie + headset mic) + audience/guest cutaways;
+  venue ambience raw **-4.6dB under voice — the hottest yet** (crowd/PA, near-speech in
+  some gaps). Owner PREF-UI Q3=2 (SOFT BED) overrides the M8-auto default.
+- Map (3 segments): hook HIT -13dB -> continuous soft bed -18dB base DUCKED to -23.5dB
+  under speech (200ms ramps) -> endcard swell + HIT -12dB + 1.4s fade.
+- VENUE-ADAPTIVE GATE (new): fixed-depth gating failed (-7.6dB residual vs -20..-24
+  target). Per-run rule: each gap >=0.5s is pulled to -22dB under voice individually
+  (attenuation = clip(lvl_db + 22, 0, 30), low band extra -6dB). Long-gap residual
+  measured **-22.0dB** — in band. Gap levels ranged -2.7 to -21.6dB -> attenuations
+  0-19.3dB per gap.
+- Track: 'Life of Riley' — Kevin MacLeod (incompetech.com), CC BY 4.0 (R1), BPM 103.4,
+  confident/upbeat — matches the award-stage tone; HIT cut at the track's strongest
+  onset (27.7s).
+- WORKED: ducking envelope keeps the bed alive in gaps without glazing speech; the
+  adaptive gate preserves crowd presence at -22dB instead of killing it.
+- RULE EXTENDED: "venue-adaptive per-run attenuation" replaces fixed-depth gating for
+  loud venues; intimate rule (v55) unchanged for intimate footage.

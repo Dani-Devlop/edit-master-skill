@@ -1,0 +1,1004 @@
+{
+ "fps": 30,
+ "src_frames": 1430,
+ "main": {
+  "from": 96,
+  "dur": 1430
+ },
+ "caption_band": {
+  "top": 810,
+  "bot": 989,
+  "top_pct": 63.3,
+  "bot_pct": 77.3,
+  "basis": "chin p95 on captioned frames = 0.613 (+0.02 margin); bottom clamped 0.85H (strictest multi-platform, owner Q1=4)"
+ },
+ "plate_style": {
+  "bg": "rgba(10,10,12,0.55)",
+  "radius": 18,
+  "pad_x": 26,
+  "pad_y": 14,
+  "rule": "v53 permanent: dark semi-transparent rounded plate captions"
+ },
+ "accent": {
+  "color": "#E02020",
+  "use": "karaoke active word + stat underline, single RED accent (matches tie, R3)"
+ },
+ "slams": [
+  {
+   "f_from": 811,
+   "f_to": 898,
+   "lines": [
+    "FANTASTIC LIFE",
+    "AND I ENJOY A LOT."
+   ],
+   "fade": 24,
+   "dim": 0.4,
+   "src_t": [
+    23.82,
+    26.72
+   ]
+  },
+  {
+   "f_from": 1140,
+   "f_to": 1220,
+   "lines": [
+    "SOMETIMES WE DON'T",
+    "APPRECIATE WHAT WE HAVE."
+   ],
+   "fade": 24,
+   "dim": 0.4,
+   "src_t": [
+    34.8,
+    37.45
+   ]
+  }
+ ],
+ "punches": [
+  {
+   "f_from": 334,
+   "f_to": 570,
+   "scale_to": 1.08,
+   "origin": [
+    0.629,
+    0.3
+   ],
+   "shot": [
+    238,
+    474
+   ],
+   "cam": "B-interviewer/other"
+  },
+  {
+   "f_from": 818,
+   "f_to": 1005,
+   "scale_to": 1.08,
+   "origin": [
+    0.375,
+    0.3
+   ],
+   "shot": [
+    722,
+    909
+   ],
+   "cam": "B-interviewer/other"
+  },
+  {
+   "f_from": 1005,
+   "f_to": 1143,
+   "scale_to": 1.08,
+   "origin": [
+    0.507,
+    0.3
+   ],
+   "shot": [
+    909,
+    1047
+   ],
+   "cam": "cutaway-audience"
+  },
+  {
+   "f_from": 1431,
+   "f_to": 1526,
+   "scale_to": 1.08,
+   "origin": [
+    0.588,
+    0.3
+   ],
+   "shot": [
+    1335,
+    1430
+   ],
+   "cam": "cutaway-audience"
+  }
+ ],
+ "fade_to_black": {
+  "start": 1521,
+  "end": 1539
+ },
+ "end_card": {
+  "from": 1541,
+  "dur": 48,
+  "line": "He gives a great example for all of us.",
+  "handle": null,
+  "note": "transcript-only closer; handle omitted (identity truth rule)"
+ },
+ "owner_decisions": {
+  "post_target": "several (strictest safe zones)",
+  "look": "AUTO -> gate A 9.0 (B built too: numbers 36/15/2)",
+  "music": "soft bed (Q3=2): continuous -18dB ducked + HITs (R4)",
+  "captions": "as heard (Q4=1)"
+ },
+ "r2_note": "NO names added by editor; no lower-thirds; spoken name appears only as transcript caption (as-heard)",
+ "r1_note": "third-party broadcast footage rights flag sent to owner (TG msg 991) before edit; acknowledgment stored in manifest",
+ "label": "PHASE 56 EDIT#5 v56 variant B \u2014 v37-clean event (v53 plates) + F20 stat overlays",
+ "cold_open": {
+  "src_frame": 1235,
+  "dur": 96,
+  "title_lines": [
+   "THIS IS IKER,",
+   "NOT JUST IN THE PITCH",
+   "BUT OUTSIDE THE PITCH."
+  ],
+  "note": "strongest single-shot quote replay (A-cam shot5 only); ONE title plate below face (v55 face-safe adaptation); R3 event override of v52 <=2s cap: full-quote integrity, 96f=3.20s (logged)"
+ },
+ "captions": [
+  {
+   "text": "For me it's nice.",
+   "t0": 0.0,
+   "t1": 1.03,
+   "f_from": 97,
+   "f_to": 127,
+   "words": [
+    {
+     "w": "For",
+     "f_from": 96,
+     "f_to": 107
+    },
+    {
+     "w": "me",
+     "f_from": 107,
+     "f_to": 111
+    },
+    {
+     "w": "it's",
+     "f_from": 111,
+     "f_to": 116
+    },
+    {
+     "w": "nice.",
+     "f_from": 116,
+     "f_to": 122
+    }
+   ]
+  },
+  {
+   "text": "I'm 36 soon but I still",
+   "t0": 1.81,
+   "t1": 5.03,
+   "f_from": 150,
+   "f_to": 247,
+   "words": [
+    {
+     "w": "I'm",
+     "f_from": 155,
+     "f_to": 169
+    },
+    {
+     "w": "36",
+     "f_from": 169,
+     "f_to": 181
+    },
+    {
+     "w": "soon",
+     "f_from": 181,
+     "f_to": 223
+    },
+    {
+     "w": "but",
+     "f_from": 223,
+     "f_to": 229
+    },
+    {
+     "w": "I",
+     "f_from": 229,
+     "f_to": 235
+    },
+    {
+     "w": "still",
+     "f_from": 235,
+     "f_to": 242
+    }
+   ]
+  },
+  {
+   "text": "enjoy the football. My life,",
+   "t0": 4.73,
+   "t1": 6.73,
+   "f_from": 248,
+   "f_to": 298,
+   "words": [
+    {
+     "w": "enjoy",
+     "f_from": 242,
+     "f_to": 253
+    },
+    {
+     "w": "the",
+     "f_from": 253,
+     "f_to": 257
+    },
+    {
+     "w": "football.",
+     "f_from": 257,
+     "f_to": 265
+    },
+    {
+     "w": "My",
+     "f_from": 274,
+     "f_to": 284
+    },
+    {
+     "w": "life,",
+     "f_from": 284,
+     "f_to": 293
+    }
+   ]
+  },
+  {
+   "text": "I'm happy with my girlfriend,",
+   "t0": 6.65,
+   "t1": 9.01,
+   "f_from": 299,
+   "f_to": 366,
+   "words": [
+    {
+     "w": "I'm",
+     "f_from": 300,
+     "f_to": 305
+    },
+    {
+     "w": "happy",
+     "f_from": 305,
+     "f_to": 315
+    },
+    {
+     "w": "with",
+     "f_from": 315,
+     "f_to": 321
+    },
+    {
+     "w": "my",
+     "f_from": 321,
+     "f_to": 328
+    },
+    {
+     "w": "girlfriend,",
+     "f_from": 328,
+     "f_to": 362
+    }
+   ]
+  },
+  {
+   "text": "with my kids.",
+   "t0": 8.91,
+   "t1": 9.67,
+   "f_from": 367,
+   "f_to": 386,
+   "words": [
+    {
+     "w": "with",
+     "f_from": 368,
+     "f_to": 370
+    },
+    {
+     "w": "my",
+     "f_from": 370,
+     "f_to": 374
+    },
+    {
+     "w": "kids.",
+     "f_from": 374,
+     "f_to": 382
+    }
+   ]
+  },
+  {
+   "text": "I do",
+   "t0": 10.13,
+   "t1": 10.99,
+   "f_from": 400,
+   "f_to": 426,
+   "words": [
+    {
+     "w": "I",
+     "f_from": 404,
+     "f_to": 407
+    },
+    {
+     "w": "do",
+     "f_from": 407,
+     "f_to": 421
+    }
+   ]
+  },
+  {
+   "text": "everything the same that I did",
+   "t0": 10.69,
+   "t1": 12.73,
+   "f_from": 427,
+   "f_to": 478,
+   "words": [
+    {
+     "w": "everything",
+     "f_from": 421,
+     "f_to": 441
+    },
+    {
+     "w": "the",
+     "f_from": 441,
+     "f_to": 450
+    },
+    {
+     "w": "same",
+     "f_from": 450,
+     "f_to": 459
+    },
+    {
+     "w": "that",
+     "f_from": 459,
+     "f_to": 464
+    },
+    {
+     "w": "I",
+     "f_from": 464,
+     "f_to": 468
+    },
+    {
+     "w": "did",
+     "f_from": 468,
+     "f_to": 473
+    }
+   ]
+  },
+  {
+   "text": "15 years ago.",
+   "t0": 12.43,
+   "t1": 13.75,
+   "f_from": 479,
+   "f_to": 508,
+   "words": [
+    {
+     "w": "15",
+     "f_from": 473,
+     "f_to": 487
+    },
+    {
+     "w": "years",
+     "f_from": 487,
+     "f_to": 496
+    },
+    {
+     "w": "ago.",
+     "f_from": 496,
+     "f_to": 504
+    }
+   ]
+  },
+  {
+   "text": "The same routines, the same work.",
+   "t0": 13.89,
+   "t1": 16.27,
+   "f_from": 513,
+   "f_to": 584,
+   "words": [
+    {
+     "w": "The",
+     "f_from": 517,
+     "f_to": 521
+    },
+    {
+     "w": "same",
+     "f_from": 521,
+     "f_to": 528
+    },
+    {
+     "w": "routines,",
+     "f_from": 528,
+     "f_to": 539
+    },
+    {
+     "w": "the",
+     "f_from": 557,
+     "f_to": 562
+    },
+    {
+     "w": "same",
+     "f_from": 562,
+     "f_to": 569
+    },
+    {
+     "w": "work.",
+     "f_from": 569,
+     "f_to": 580
+    }
+   ]
+  },
+  {
+   "text": "Even my girlfriend sometimes I arrive",
+   "t0": 16.59,
+   "t1": 18.43,
+   "f_from": 594,
+   "f_to": 649,
+   "words": [
+    {
+     "w": "Even",
+     "f_from": 598,
+     "f_to": 605
+    },
+    {
+     "w": "my",
+     "f_from": 605,
+     "f_to": 613
+    },
+    {
+     "w": "girlfriend",
+     "f_from": 613,
+     "f_to": 621
+    },
+    {
+     "w": "sometimes",
+     "f_from": 621,
+     "f_to": 631
+    },
+    {
+     "w": "I",
+     "f_from": 631,
+     "f_to": 639
+    },
+    {
+     "w": "arrive",
+     "f_from": 639,
+     "f_to": 644
+    }
+   ]
+  },
+  {
+   "text": "at 2 o'clock in the morning,",
+   "t0": 18.13,
+   "t1": 19.45,
+   "f_from": 650,
+   "f_to": 680,
+   "words": [
+    {
+     "w": "at",
+     "f_from": 644,
+     "f_to": 648
+    },
+    {
+     "w": "2",
+     "f_from": 648,
+     "f_to": 651
+    },
+    {
+     "w": "o'clock",
+     "f_from": 651,
+     "f_to": 658
+    },
+    {
+     "w": "in",
+     "f_from": 658,
+     "f_to": 665
+    },
+    {
+     "w": "the",
+     "f_from": 665,
+     "f_to": 668
+    },
+    {
+     "w": "morning,",
+     "f_from": 667,
+     "f_to": 675
+    }
+   ]
+  },
+  {
+   "text": "we go to the spa, she do",
+   "t0": 19.73,
+   "t1": 21.31,
+   "f_from": 688,
+   "f_to": 735,
+   "words": [
+    {
+     "w": "we",
+     "f_from": 692,
+     "f_to": 698
+    },
+    {
+     "w": "go",
+     "f_from": 698,
+     "f_to": 703
+    },
+    {
+     "w": "to",
+     "f_from": 703,
+     "f_to": 707
+    },
+    {
+     "w": "the",
+     "f_from": 707,
+     "f_to": 712
+    },
+    {
+     "w": "spa,",
+     "f_from": 712,
+     "f_to": 719
+    },
+    {
+     "w": "she",
+     "f_from": 724,
+     "f_to": 726
+    },
+    {
+     "w": "do",
+     "f_from": 726,
+     "f_to": 731
+    }
+   ]
+  },
+  {
+   "text": "me a massage to recover",
+   "t0": 21.01,
+   "t1": 22.73,
+   "f_from": 736,
+   "f_to": 778,
+   "words": [
+    {
+     "w": "me",
+     "f_from": 731,
+     "f_to": 735
+    },
+    {
+     "w": "a",
+     "f_from": 735,
+     "f_to": 742
+    },
+    {
+     "w": "massage",
+     "f_from": 742,
+     "f_to": 748
+    },
+    {
+     "w": "to",
+     "f_from": 748,
+     "f_to": 756
+    },
+    {
+     "w": "recover",
+     "f_from": 756,
+     "f_to": 773
+    }
+   ]
+  },
+  {
+   "text": "for the next day.",
+   "t0": 22.43,
+   "t1": 23.47,
+   "f_from": 779,
+   "f_to": 800,
+   "words": [
+    {
+     "w": "for",
+     "f_from": 773,
+     "f_to": 781
+    },
+    {
+     "w": "the",
+     "f_from": 781,
+     "f_to": 784
+    },
+    {
+     "w": "next",
+     "f_from": 784,
+     "f_to": 788
+    },
+    {
+     "w": "day.",
+     "f_from": 788,
+     "f_to": 796
+    }
+   ]
+  },
+  {
+   "text": "Iker, they give great",
+   "t0": 26.77,
+   "t1": 28.63,
+   "f_from": 899,
+   "f_to": 955,
+   "words": [
+    {
+     "w": "Iker,",
+     "f_from": 902,
+     "f_to": 911
+    },
+    {
+     "w": "they",
+     "f_from": 918,
+     "f_to": 928
+    },
+    {
+     "w": "give",
+     "f_from": 928,
+     "f_to": 944
+    },
+    {
+     "w": "great",
+     "f_from": 944,
+     "f_to": 950
+    }
+   ]
+  },
+  {
+   "text": "examples to us one year ago",
+   "t0": 28.33,
+   "t1": 31.35,
+   "f_from": 956,
+   "f_to": 1036,
+   "words": [
+    {
+     "w": "examples",
+     "f_from": 950,
+     "f_to": 963
+    },
+    {
+     "w": "to",
+     "f_from": 963,
+     "f_to": 970
+    },
+    {
+     "w": "us",
+     "f_from": 970,
+     "f_to": 977
+    },
+    {
+     "w": "one",
+     "f_from": 977,
+     "f_to": 1018
+    },
+    {
+     "w": "year",
+     "f_from": 1018,
+     "f_to": 1022
+    },
+    {
+     "w": "ago",
+     "f_from": 1022,
+     "f_to": 1032
+    }
+   ]
+  },
+  {
+   "text": "when something happened with him.",
+   "t0": 31.05,
+   "t1": 32.81,
+   "f_from": 1037,
+   "f_to": 1080,
+   "words": [
+    {
+     "w": "when",
+     "f_from": 1032,
+     "f_to": 1039
+    },
+    {
+     "w": "something",
+     "f_from": 1039,
+     "f_to": 1052
+    },
+    {
+     "w": "happened",
+     "f_from": 1052,
+     "f_to": 1062
+    },
+    {
+     "w": "with",
+     "f_from": 1062,
+     "f_to": 1069
+    },
+    {
+     "w": "him.",
+     "f_from": 1069,
+     "f_to": 1076
+    }
+   ]
+  },
+  {
+   "text": "It's a great example for us that",
+   "t0": 33.07,
+   "t1": 34.75,
+   "f_from": 1088,
+   "f_to": 1138,
+   "words": [
+    {
+     "w": "It's",
+     "f_from": 1093,
+     "f_to": 1100
+    },
+    {
+     "w": "a",
+     "f_from": 1100,
+     "f_to": 1103
+    },
+    {
+     "w": "great",
+     "f_from": 1103,
+     "f_to": 1109
+    },
+    {
+     "w": "example",
+     "f_from": 1109,
+     "f_to": 1121
+    },
+    {
+     "w": "for",
+     "f_from": 1121,
+     "f_to": 1128
+    },
+    {
+     "w": "us",
+     "f_from": 1128,
+     "f_to": 1136
+    },
+    {
+     "w": "that",
+     "f_from": 1136,
+     "f_to": 1142
+    }
+   ]
+  },
+  {
+   "text": "what the footballs bring to us,",
+   "t0": 37.73,
+   "t1": 39.75,
+   "f_from": 1228,
+   "f_to": 1288,
+   "words": [
+    {
+     "w": "what",
+     "f_from": 1232,
+     "f_to": 1240
+    },
+    {
+     "w": "the",
+     "f_from": 1240,
+     "f_to": 1243
+    },
+    {
+     "w": "footballs",
+     "f_from": 1243,
+     "f_to": 1261
+    },
+    {
+     "w": "bring",
+     "f_from": 1261,
+     "f_to": 1268
+    },
+    {
+     "w": "to",
+     "f_from": 1268,
+     "f_to": 1275
+    },
+    {
+     "w": "us,",
+     "f_from": 1275,
+     "f_to": 1284
+    }
+   ]
+  },
+  {
+   "text": "our family.",
+   "t0": 39.75,
+   "t1": 40.69,
+   "f_from": 1289,
+   "f_to": 1317,
+   "words": [
+    {
+     "w": "our",
+     "f_from": 1293,
+     "f_to": 1299
+    },
+    {
+     "w": "family.",
+     "f_from": 1299,
+     "f_to": 1312
+    }
+   ]
+  },
+  {
+   "text": "This is Iker,",
+   "t0": 41.05,
+   "t1": 42.11,
+   "f_from": 1328,
+   "f_to": 1359,
+   "words": [
+    {
+     "w": "This",
+     "f_from": 1332,
+     "f_to": 1338
+    },
+    {
+     "w": "is",
+     "f_from": 1338,
+     "f_to": 1343
+    },
+    {
+     "w": "Iker,",
+     "f_from": 1343,
+     "f_to": 1355
+    }
+   ]
+  },
+  {
+   "text": "not just in the pitch but outside",
+   "t0": 42.03,
+   "t1": 43.85,
+   "f_from": 1360,
+   "f_to": 1412,
+   "words": [
+    {
+     "w": "not",
+     "f_from": 1361,
+     "f_to": 1367
+    },
+    {
+     "w": "just",
+     "f_from": 1367,
+     "f_to": 1374
+    },
+    {
+     "w": "in",
+     "f_from": 1374,
+     "f_to": 1382
+    },
+    {
+     "w": "the",
+     "f_from": 1382,
+     "f_to": 1384
+    },
+    {
+     "w": "pitch",
+     "f_from": 1384,
+     "f_to": 1391
+    },
+    {
+     "w": "but",
+     "f_from": 1391,
+     "f_to": 1397
+    },
+    {
+     "w": "outside",
+     "f_from": 1397,
+     "f_to": 1407
+    }
+   ]
+  },
+  {
+   "text": "the pitch.",
+   "t0": 43.55,
+   "t1": 44.29,
+   "f_from": 1413,
+   "f_to": 1426,
+   "words": [
+    {
+     "w": "the",
+     "f_from": 1407,
+     "f_to": 1412
+    },
+    {
+     "w": "pitch.",
+     "f_from": 1412,
+     "f_to": 1420
+    }
+   ]
+  },
+  {
+   "text": "He gives a great example",
+   "t0": 44.09,
+   "t1": 45.87,
+   "f_from": 1427,
+   "f_to": 1472,
+   "words": [
+    {
+     "w": "He",
+     "f_from": 1423,
+     "f_to": 1426
+    },
+    {
+     "w": "gives",
+     "f_from": 1424,
+     "f_to": 1427
+    },
+    {
+     "w": "a",
+     "f_from": 1427,
+     "f_to": 1440
+    },
+    {
+     "w": "great",
+     "f_from": 1440,
+     "f_to": 1454
+    },
+    {
+     "w": "example",
+     "f_from": 1454,
+     "f_to": 1468
+    }
+   ]
+  },
+  {
+   "text": "for all of us.",
+   "t0": 45.57,
+   "t1": 47.19,
+   "f_from": 1473,
+   "f_to": 1512,
+   "words": [
+    {
+     "w": "for",
+     "f_from": 1468,
+     "f_to": 1477
+    },
+    {
+     "w": "all",
+     "f_from": 1477,
+     "f_to": 1487
+    },
+    {
+     "w": "of",
+     "f_from": 1487,
+     "f_to": 1501
+    },
+    {
+     "w": "us.",
+     "f_from": 1501,
+     "f_to": 1507
+    }
+   ]
+  }
+ ],
+ "stat_inserts": [
+  {
+   "num": "36",
+   "label": "SOON",
+   "src_t": [
+    2.3,
+    3.4
+   ],
+   "f_from": 165,
+   "f_to": 198
+  },
+  {
+   "num": "15",
+   "label": "YEARS AGO",
+   "src_t": [
+    12.45,
+    13.55
+   ],
+   "f_from": 470,
+   "f_to": 502
+  },
+  {
+   "num": "2",
+   "label": "O'CLOCK IN THE MORNING",
+   "src_t": [
+    18.26,
+    19.36
+   ],
+   "f_from": 644,
+   "f_to": 677
+  }
+ ],
+ "stat_note": "F20 S8-style stat cards = OPAQUE overlays that swap the caption plate for ~1.1s at number moments; captions NOT trimmed (no caption loss); transcript-only labels",
+ "footage_first": {
+  "footage_frames": 1526,
+  "total": 1589,
+  "pct": 96.0
+ }
+}

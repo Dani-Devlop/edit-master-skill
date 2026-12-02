@@ -321,3 +321,37 @@ chunk-seam gate is now not-an-outlier (>=5% natural frames above the seam MAD) p
 frame-exact source-continuity test (off-by-one would show ~5.6); the main Remotion
 Sequence must span to the end card so the 0.6s fade plays over video (probe f700 mean 0.0
 caught the fade-over-black), with a <Freeze> tail for past-source frames.
+
+
+## PHASE 56 — EDIT#5 event interview + F20 full PDF catalog ingest + PREF-UI SIMPLE (2026-12-02)
+
+- **F20-EXPAND**: owner-supplied 9-page style-catalog PDF (salitricks carousel 10/11 ->
+  2/11) parsed end-to-end: 54 cards (7-60) — v1 IDs S1-S18 kept STABLE (cards 7-24 match
+  the v1 recipe list exactly), cards 25-60 registered as S19-S54 with recipes, Remotion
+  implementation notes (2D CSS/SVG vs @remotion/three), difficulty, render cost; families
+  grouped; X5 coverage map + propose-3 protocol registered; GENRE_INDEX X6 rows coupled.
+  Cards 1-6 absent from the PDF (carousel page 1/11 missing) — logged as a coverage gap.
+  PDF = recipe source ONLY (0 thumbnails copied as assets).
+- **EDIT#5**: multi-cam award-stage interview (stage A-cam suit+red tie+headset; audience
+  cutaways incl. masked man + dark-venue woman; second stage guest named in the speech).
+  R1 rights flag warned once via Telegram (msg 991) + ack stored in manifest. R2 enforced:
+  no names added anywhere. PREF-UI SIMPLE shipped (Q1=4 / Q2=6 / Q3=2 / Q4=1) -> AUTO gate
+  picked A (9.0) and built B too (transcript numbers 36/15/2 -> R6-V1).
+  Hook = strongest single-shot quote ("This is Iker, not just in the pitch but outside the
+  pitch." 41.18-44.15s, A-cam only) replayed 96f below the face — R3 full-quote cap-override
+  logged. 25 DP-chunked cues (pause/punct hard breaks + badness DP), 2 slams, 4 cutaway
+  punch-ins 1.0->1.08. Venue-adaptive per-run gap gating (raw -4.6dB -> gaps -22.0dB);
+  soft bed 'Life of Riley' CC-BY -18dB ducked -23.5. I=-14.0/TP=-2.3 post-AAC.
+  Assert 11/11 + 12/12, mog 6/6 x2, critic 9 / FIT 9, guard [v37|v56].
+- **PREF-UI SIMPLE** registered as the permanent owner-facing question set (plain language,
+  defaults marked, no internal codes; "auto all" accepted).
+- Field lessons: (1) loud-venue gating must be per-run adaptive — fixed -12dB broadband
+  left residual -2.7dB; (2) karaoke red needs probes clamped to the visible∩active
+  intersection — caption fades blend the red word (0.6-opacity red fails strict windows);
+  (3) display windows must not outrun their words (orphan-red on 'the pitch.' — display
+  capped at last-word+6f); (4) haar false-locks on masked faces (measured chin 0.75H vs
+  real 0.48H) -> persistent-overlap rule + mandatory visual-review crops shipped to the
+  owner; (5) h264 4:2:0 + crf18 softens thin white glyphs below thr195 (short-cue detect
+  at thr170 inside the plate x-range); (6) sandbox recycling mid-phase killed background
+  renders and a repo clone — re-cloned from GitHub (remote HEAD = last pushed commit) and
+  switched to synchronous chunk renders.

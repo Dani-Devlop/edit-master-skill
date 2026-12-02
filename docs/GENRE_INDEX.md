@@ -111,3 +111,23 @@ evidence-crop tooling only; Remotion failure → log + fix + retry once, then BL
   with every edit; **P5 learning**: owner verdicts append to docs/MUSIC_PLACEMENT.md.
 - **M5/M6**: manifest carries license/tier/attribution/sha/usage_intent; CC-BY credit
   line ships in the Telegram caption.
+
+
+| `event-interview` (F20 era, multi-cam stage) | **v56** | `presets/v56_event_interview_baseline.json` | dark stage grade untouched + single RED accent (tie-matched); v53 dark rounded karaoke plates in measured band y810-989 | R1 rights flag warn-once + manifest ack; R2 no names (spoken name only as transcript caption); hook = strongest single-shot quote replay 96f as ONE plate below face (cap-override logged); 25 DP-chunked cues <=7w karaoke RED; 2 dim-40% slams; 1.0->1.08 punch-ins on the 4 non-A-cam cutaways; venue-adaptive per-run gap gating to -22dB (raw -4.6dB venue); SOFT BED 'Life of Riley' -18dB ducked -23.5 (owner Q3=2) + HIT hook/end; end card ONE white line transcript-only | −14 ±0.5 LUFS, TP ≤ −1.5 TRUE peak post-AAC (v56 measured −14.0 / −2.3) | layout assert 11/11 (A) + 12/12 (B incl. F20 S8 stat overlays on transcript numbers 36/15/2); mog 6/6 event grammar; critic 9 / FIT 9; guard [v37\|v56]; evidence crops per claim incl. mandatory visual-review crops for haar false-locks; owner eyeball FINAL |
+
+### F20 EXPAND (registered from PHASE 56 — full PDF style catalog, permanent)
+
+- **docs/F20_STYLE_MENU.md v2** = 54 styles (S1-S18 stable from v1 recipes, cards 7-24;
+  S19-S54 new from catalog cards 25-60). Source: owner-supplied salitricks PDF — recipe
+  reference ONLY, 0 thumbnails copied as assets (all implementations procedural).
+- **COVERAGE MAP (wide-spectrum)**: science/bio -> body-glow, earth-layers, cosmic-scale;
+  product/tech -> exploded-parts, turntable, blueprint, glass-icons; data/finance ->
+  data-city, size-row, toy-box-bars; geo/history -> low-poly-atlas, globe-routes (histmap
+  F12 sibling); edu/explainer -> cartoon-infographic, whiteboard, paper-craft; kids ->
+  claymation, paper-craft, cartoon; retro/gaming -> neon-grid; UI/app -> isometric-cutaway,
+  glass-icons. Full table in F20_STYLE_MENU.md.
+- **X6 coupling**: rows for explainer / edu / science / product / finance / kids genres ->
+  "F20 catalog (propose 3 via coverage map)". When the owner orders those genres WITHOUT a
+  style: propose top-3 fits numbered in plain language; owner picks or AUTO with logged reason.
+- Worked example: EDIT#5 variant B stat overlays (36 / 15 / 2 o'clock) built from the
+  data/finance row (S8 data-city adaptation), transcript-only labels.

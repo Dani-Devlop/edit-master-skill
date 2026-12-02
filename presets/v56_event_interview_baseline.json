@@ -1,0 +1,31 @@
+{
+  "genre": "event-interview",
+  "version": "v56",
+  "registered": "PHASE 56 (EDIT#5 multi-cam award-stage interview)",
+  "engine": "Remotion 4.0.547 local ONLY; ffmpeg = audio/measure; cv2/PIL = evidence",
+  "palette": "dark stage grade kept untouched; single RED accent #E02020 (matches tie); v53 permanent dark rounded caption plates rgba(10,10,12,0.55) r18",
+  "loudness_target": "-14 ±0.5 LUFS, TP <= -1.5 TRUE peak post-AAC (v56 measured -14.0 / -2.3)",
+  "pipeline_steps": [
+    "PREF-UI SIMPLE (one message, plain language, numbered, defaults marked; internal codes never shown)",
+    "R1 RIGHTS FLAG: third-party broadcast footage of public figures -> warn owner once + store ack in manifest",
+    "R2 NAMES: lower-thirds with names ONLY if owner confirms; else NO names anywhere (spoken name may appear as transcript caption per as-heard rule)",
+    "shot/camera classification (HSV-hist cuts + red-tie score + face cov) -> A-cam speaker vs B-cam/cutaways",
+    "G1-G4 style-fit gate (event variant); AUTO -> v37-clean event (R3)",
+    "PL2 caption band = chin p95 on CAPTIONED frames +0.02, bottom clamp 0.85H (strictest multi-platform)",
+    "hook = strongest SINGLE-SHOT quote replay as ONE plate below face; cap-override allowed with logged reason (full-quote integrity)",
+    "cues <=7 words, DP-chunked at punctuation/pauses, display window capped at last-word+6f (orphan-red lesson)",
+    "<=2 dim-40% slams on key lines, captions excluded during slams",
+    "punch-ins 1.0->1.08 on non-A-cam cutaways only, linear ramp = quote-beat sync",
+    "R4 music map (M8): intent from PREF-UI Q3; soft bed = continuous -18dB ducked -23.5 under speech; HIT hook+end; venue-adaptive per-run gap attenuation to -22dB under voice",
+    "V50-F4 voice chain; PL1 limiter; loudness measured POST-AAC",
+    "layout assert 11/11 (A) + 12/12 (B) incl. persistent-chin-overlap rule with mandatory visual-review crops; mog 6/6 event grammar; critic + FIT >=8"
+  ],
+  "variants": {
+    "A": "v37-clean event (default fit; gate 9.0)",
+    "B": "A + F20 S8-style stat overlays when transcript contains numbers (R6-V1 auto rule; transcript-only labels; opaque cards swap the caption plate ~1.1s)"
+  },
+  "guard": "[v37|v56]",
+  "source_components": "components/p56-render",
+  "music": "R1 sources only; M6 attribution line in Telegram caption",
+  "acceptance": "evidence crops per claim; music_map + manifest + rights-flag ack; layout assert; mog 6/6; motion-aware critic + FIT axis; owner eyeball FINAL"
+}

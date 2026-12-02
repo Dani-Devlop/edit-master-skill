@@ -270,3 +270,22 @@ keyframes each, no internal labels. Captons: "Test Edit Skill — preset <genre>
   seam gate = not-an-outlier + frame-exact source continuity; main Sequence must span to
   the end card (fade-over-video; <Freeze> tail past source end); ASR fallback chain
   faster-whisper(HF-429) -> vosk-small(garbled) -> openai-whisper(azureedge).
+
+## v56 — event interview, multi-cam stage (PHASE 56, EDIT#5)
+
+- Master A: `download/v56_event_interview_master.mp4` (52.97s, 720x1280@30) — v37-clean
+  event variant: hook = strongest single-shot quote replay 96f as ONE plate below face,
+  25 karaoke dark-plate cues <=7w (RED accent matches tie), 2 dim-40% slams, 1.0->1.08
+  punch-ins on the 4 non-A-cam cutaways, fade -> ONE white transcript-line end card.
+- Master B: `download/v56_event_interview_stats_master.mp4` — A + 3 F20 S8-style stat
+  overlays (36 / 15 / 2 o'clock; transcript-only labels) on measured numbers (R6-V1).
+- Audio: venue-adaptive per-run gap gating (raw -4.6dB venue -> gaps -22.0dB residual);
+  SOFT BED 'Life of Riley' Kevin MacLeod CC-BY at -18dB ducked -23.5dB under speech;
+  HIT hook -13dB / endcard swell -12dB. I=-14.0 / TP=-2.3 post-AAC.
+- Assert **11/11** (A) / **12/12** (B), mog **6/6** both, critic overall 9 / FIT 9,
+  guard [v37|v56]. Evidence: `download/v56_evidence/` (19 items incl. mandatory
+  visual-review crops for the haar false-lock on the masked-man shot). Source:
+  `components/p56-render/`; preset `presets/v56_event_interview_baseline.json`;
+  music map + manifest shipped; R1 rights-flag ack stored in manifest.
+- Preflight PREF-UI SIMPLE answers: Q1=4 several (strictest safe zones) | Q2=6 AUTO |
+  Q3=2 soft bed | Q4=1 as-heard. R2: no names added anywhere.

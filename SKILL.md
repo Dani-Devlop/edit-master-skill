@@ -1464,3 +1464,61 @@ Both v43 presets encode this rule; `docs/GENRE_INDEX.md` carries it cross-genre.
   not an outlier (>=5% of natural frames exceed it) AND (b) source continuity is
   frame-exact (master vs expected source frame; off-by-one shows as the natural-diff
   magnitude). All MADs at half-res on high-ISO footage.
+
+
+## PREF-UI SIMPLE (permanent from PHASE 56 — the owner-facing question set)
+
+Before any edit, send ONE plain-language message with these questions (numbered,
+defaults marked, NO internal codes in the owner-facing text). Owner may reply
+"auto all". Store answers in the EDL owner_decisions.
+
+- Q1 Where will you post? 1 IG/FB | 2 YouTube | 3 TikTok | 4 Several (default =
+  strictest safe zones everywhere) | 5 Personal only
+- Q2 Which look? 1 Clean captions (talking-head) | 2 Raw minimal (walk/emotional) |
+  3 Volt brand (promo) | 4 Cinematic (car/product) | 5 Explainer + style menu
+  (FULL F20 PDF catalog; propose top-3 fits via coverage map) | 6 AUTO (default;
+  pick by footage via the G1-G4 gate)
+- Q3 Music? 1 AUTO (place by mood) | 2 Soft bed (continuous, low, ducked) |
+  3 No music | 4 Your track (attach)   (default 1)
+- Q4 (ONLY if a caption phrase is disputed) Caption wording? 1 As heard (default) |
+  2 Clean version | 3 Skip line
+
+Rules: internal codes (S-numbers, preset names, guard tags) NEVER shown to the
+owner; each answer is stored and drives the corresponding module (Q1 -> platform
+safe zones + R1/R2/R3 music tier; Q2 -> style gate; Q3 -> M8 map mode; Q4 -> caption
+policy).
+
+## EVENT-INTERVIEW RULES (registered from PHASE 56, R1-R6)
+
+- **R1 RIGHTS FLAG (warn-once)**: third-party broadcast footage of public figures ->
+  warn the owner (posting rights / transformative use; platforms may Content-ID the
+  VIDEO itself, separate from music policy); store the acknowledgment in the music
+  manifest before the edit starts.
+- **R2 NO AUTO-IDENTIFICATION**: lower-thirds with names ONLY if the owner confirms;
+  otherwise NO names added by the editor anywhere (no lower-thirds, no name plates,
+  no names in metadata); a spoken name may appear inside a transcript caption under
+  the as-heard rule.
+- **R3 v37-clean EVENT variant**: dark stage grade kept; single RED accent matched
+  to the footage (e.g. tie); v53 karaoke dark rounded plates in the PL2-measured band;
+  hook = strongest SINGLE-SHOT quote replay as ONE plate below the face (full-quote
+  integrity may override the <=2s cap with a logged reason); <=2 dim-40% slams on key
+  lines; audience/guest cutaways stay B-roll with subtle 1.0->1.08 punch-ins synced to
+  quote beats; NO pseudo-UI unless the transcript has lists/numbers (numbers -> offer
+  F20 S8/S6-style stat inserts as variant B); end card = transcript line or owner
+  handle if provided.
+- **R4 EVENT MUSIC**: public confident interview (not intimate) -> subtle bed allowed:
+  segment map first; soft bed -18dB ducked (~-23.5 under speech) when the owner picks
+  it; HIT on hook + end; venue/stage room tone preserved at -20..-24dB under voice in
+  gaps via VENUE-ADAPTIVE per-run attenuation (each gap pulled to -22dB, bounded 30dB
+  — a fixed-depth gate fails on loud venues; raw ambient measured -4.6dB under voice
+  here, the hottest yet). R1 sources only.
+- **R6 VARIANTS (V1)**: A = v37-clean event (default fit) | B = A + F20 stat inserts
+  if the transcript contains numbers/records; owner picks or AUTO with logged reason.
+- **Karaoke-sync caps (cue builder)**: display window capped at last-word +6f; tails
+  +0.15s; a display window that outruns its words orphans the red active word (v56
+  'the pitch.' lesson). Probe asserts must clamp to the visible∩active intersection.
+- **PL2 caption band (multi-cam)**: chin p95 measured on CAPTIONED frames +0.02,
+  bottom clamped 0.85H for strictest multi-platform safe zones; face-overlap asserts
+  use a persistent-overlap rule (>=60% of the cue window) and any persistent flag
+  ships a MANDATORY visual-review crop (haar false-locks on masks/suits — v56 masked
+  man lesson: measured chin 0.75H vs real 0.48H).

@@ -1,0 +1,24 @@
+{
+  "phase": 56,
+  "edit": "EDIT#5 multi-cam event interview",
+  "usage_intent": "multi (owner PREF-UI Q1=4: several platforms -> strictest denominator)",
+  "track": "Life of Riley",
+  "artist": "Kevin MacLeod (incompetech.com)",
+  "license": "CC BY 4.0",
+  "source_url": "https://incompetech.com/music/royalty-free/music.html",
+  "tier": "R1",
+  "attribution_line": "Music: 'Life of Riley' - Kevin MacLeod (incompetech.com) - Licensed under CC BY 4.0",
+  "sha256": "see audio_report56.json m8_soft_bed.sha256",
+  "bpm_measured": 103.4,
+  "mode": "SOFT BED (owner PREF-UI Q3=2): continuous bed -18dB base, DUCKED -23.5dB under speech (200ms ramps)",
+  "accents": {"hook_hit_db": -13, "endcard_swell_db": -12, "hit_src_t": 27.7},
+  "duck_curve": "bed -18dB in gaps -> -23.5dB under ASR speech mask; venue room tone per-gap pulled to -22dB under voice (R4 band -20..-24), low band extra -6dB",
+  "fades": {"hook_hit": "0.05s in, 0.5s out before hook end", "endcard": "swell 1.2s -> hit, fade 1.4s"},
+  "platform_policy": "YouTube+IG/FB+TikTok safe via R1 attribution (CC-BY)",
+  "rights_flag": {
+    "rule": "R1: third-party broadcast footage of public figures",
+    "warning_sent": "Telegram message id 991 (logged before edit started)",
+    "ack": "owner proceeded with the edit per PHASE 56-R2 order; platform may Content-ID the VIDEO itself (separate from music policy); acknowledgment stored here"
+  },
+  "r2_note": "NO names/lower-thirds added by editor anywhere; spoken name kept only as transcript caption (owner Q4=1 as-heard)"
+}

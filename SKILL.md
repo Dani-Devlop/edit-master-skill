@@ -1563,3 +1563,57 @@ policy).
 - **VARIANT RULE**: B = A + F20 stat/exploded inserts (S5/S8) ONLY IF the transcript
   contains real numbers/specs (referential words like "one video" do NOT qualify —
   v57 logged: no variant B).
+
+## CREATIVITY PROTOCOL (permanent from PHASE 58, C1-C7)
+
+Applies on TOP of every genre spec (additive; never overrides a genre's grade/audio/
+rights rules). Registered on the v57.1 tech-demo creative pass (EDIT: v57.1 = v57 master
++ C2/C3/C4 layers + PL9 fix, audio untouched).
+
+- **C1 IDEA DENSITY QUOTA**: >= 1 visual event per <= 5s (punch-in/zoom, card drop,
+  transition, callout, gesture graphic, accent move). Assert events/min >= 12 in the
+  layout assert JSON, computed from the baked events manifest; under quota -> add from
+  the banks. v57.1 measured: 33 events / 91.0s = 21.8/min.
+- **C2 ZOOM GRAMMAR (kill the static talking-head)**: push-in drift 1.0 -> 1.06-1.10 over
+  4-6s on static shots; snap punch 1.12-1.2 on accent words (<= 6f in, eased-out decay);
+  zoom-out reset to 1.0 at section change; micro-pan alternates L/R per section and ramps
+  with drift so edges never gap; face-safe ALWAYS (anchor the transform at the CHIN: the
+  face grows up/out, never invades the caption band; eyes drift toward frame center,
+  never cropped); TOTAL scale clamped 1.20 (drift x punch). LIP-SYNC LOCK: when the audio
+  mix is a continuous untouched track, NO cuts and NO speed ramps — every creative event
+  is a time-preserving transform or overlay.
+- **C3 KEY-POINT CARD DROPS**: small rounded note cards (<= 4 words, transcript-only)
+  spring_pop in beside the shoulder (opposite side of the active gesture hand), tilt
+  +/-3deg, accent border, stack max 3 visible, fly-out on the next section; content =
+  key points from transcript beats. Placement measured: face clearance must hold at the
+  MAX total scale inside the card window (zoomed face box vs card bbox, 12px margin).
+- **C4 TRANSITION MENU (section boundaries MUST use one; plain cuts only inside
+  sections)**: whip <= 6f / blur-dip / luma-wipe / MASK-WIPE VIA PROP (phone screen
+  crosses frame = wipe) / match-cut on gesture / zoom-through to card / 90deg spin.
+  Pick by C5. Whip + blur apply to the scene layer only (captions stay crisp); whip
+  translate is scale-compensated (no edge gaps).
+- **C5 IDEATION + MURCH SCORING**: per transcript beat generate 5 gag candidates from
+  banks (F20 menu, L1-L4, motion-skills, ghost styles, histmap helpers, motion-anything
+  verbs/triggers, open-edits harness ideas) + 1 wildcard; score = .51*emotion +
+  .23*story + .10*rhythm + .07*eyetrace + .05*plane2d + .04*space3d (0-10 each); pick
+  the top REALIZABLE candidate; log top-3 + scores + reasons in ideas_log.json (owner
+  can swap post-hoc). Unrealizable wildcards are logged with the reason, never picked.
+- **C6 SURPRISE BUDGET**: >= 1 unexpected moment per 10-15s (prop-as-mask, gesture line,
+  card drop, screen-insert zoom, ambient gag; 0.5x ramps only when audio is re-cut).
+- **C7 REF MINING**: at project start pull L3 top-3 view-ranked in the niche + 2 from L1
+  as gag inspiration (vocabulary only, never assets). New banks are graded REF-ONLY/
+  additive BEFORE use (zhuyansen-first grade note; vocabulary adoption = zero code
+  adopted = zero security surface). v58 banks: kevinbadi/open-edits, nexu-io/
+  motion-anything (13 verbs/4 triggers not enumerated publicly - logged honestly),
+  wentianli/awesome-video-editing (paper index), sparki transition guide (C4 menu is the
+  working source).
+- **PL9 END-CARD AUTO-FIT (bug class, permanent)**: ALL text including end cards uses
+  the histmap auto-fit (PIL textbbox; step 34 -> 24 in -2 steps whenever tw > W-56;
+  balanced 2-line fallback at floor). Assert the text bbox is inside the frame on EVERY
+  card/end frame of the delivered master. Root cause class: fixed font sizes with
+  nowrap overflow (v57 shipped "we barely hang out" clipped; v57.1 measured fit 26px,
+  tw 613 <= 664, 62/62 visible end frames inside margins).
+- **Measurement note (zoom grammar)**: haar face-width ratio is quantization-noisy
+  (+/-5-6%) and haar misses cap+glasses speakers 6/8 times; measure zoom grammar with
+  SIFT + RANSAC similarity scale between master and source at mapped frames (v57.1: 8/8
+  probes matched the baked zoom map, drift/punch/reset all measured on content).

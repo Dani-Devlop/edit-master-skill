@@ -28,5 +28,19 @@
   "guard": "[v56|v57]",
   "source_components": "components/p57-render",
   "music": "R1 sources only; M6 attribution line in the Telegram caption",
-  "acceptance": "evidence crops per claim (screen-insert before/after, tape, gesture-sync frames, hook, karaoke, end card); guard pair [v56|v57]; layout assert; mog 6/6; critic + FIT; loudness post-AAC; owner eyeball FINAL"
+  "acceptance": "evidence crops per claim (screen-insert before/after, tape, gesture-sync frames, hook, karaoke, end card); guard pair [v56|v57]; layout assert; mog 6/6; critic + FIT; loudness post-AAC; owner eyeball FINAL",
+  "creative_pass_v571": {
+    "version": "v57.1",
+    "registered": "PHASE 58 (CREATIVITY PROTOCOL C1-C7 applied to the v57 tech master; timeline/audio unchanged)",
+    "timeline": "identical to v57: 2184f @24fps (48f cold open + 2063f body + 72f end card); audio = mix57_final.wav stream-copied, loudness measured identical (-14.3/-1.6)",
+    "c2_zoom_grammar": "chin-anchored (face cx 366, chin 637) per-section drift 1.0->target over 120f ramp: S1 1.06 pan L, DEMO 1.00 (quad-assert safe), S2 1.08 pan R, S3 1.06 pan L, S4 1.07 pan R, S5 1.07 pan L, S6 1.09 pan R; 10 snap punches on EDL-measured accent words (love/stopped/lower/less/every/multiple/magical/connection/friends/barely), 6f in eased-out 30f decay, TOTAL scale clamped 1.20; micro-pan 8px ramped with drift; zoom-out resets at every section start",
+    "c3_cards": "4 transcript-fragment cards (STOPPED RECOMMENDING / VIEWS MUCH LOWER / EVERY SINGLE DAY / FEELING OF CONNECTION), spring_pop d12 m0.9, tilt +-2.5deg, accent border, PIL-measured text fit (fs 22-26), right-side placement opposite the W1 gesture hand, face clearance verified at max window scale (SIFT-verified zoom), fly-out on section change, stack<=1",
+    "c4_transitions": "mask-wipe via phone screen at demo enter 164 + exit 351 (rounded phone-screen shape sweeps frame, accent border + glow); blur-dip 7f at 770 + 1264; whip 6f scale-compensated at 931 + 1623; plain cuts inside sections",
+    "c1_density": "33 events / 91.0s = 21.8/min >= 12 quota (asserted from the baked events manifest)",
+    "c5_ideas": "ideas_log.json: 7 beats x 6 candidates Murch-scored (.51/.23/.10/.07/.05/.04), top-3 + reasons logged; unrealizable wildcard (reshoot blocking gag) logged not picked",
+    "pl9_endcard_autofit": "PIL textbbox rule: single line fit 34->26, tw 634 (PIL) / 613 measured <= 664 (W-56); assert bbox inside frame on EVERY end frame (62/62 visible frames)",
+    "measurement": "zoom grammar verified via SIFT+RANSAC similarity scale master-vs-source (8/8 probes; haar face-width ratio rejected as noisy + haar misses cap+glasses speakers)",
+    "guard": "[v57|v57.1]",
+    "acceptance_v571": "assert 19/19 PASS incl. events/min + SIFT zoom probes + card presence + transition presence + PL9 bbox-per-frame; mog 6/6; critic mechanics 9 / FIT 9; loudness post-AAC -14.3/-1.6 (unchanged); evidence download/v57.1_evidence/"
+  }
 }

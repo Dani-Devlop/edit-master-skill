@@ -376,3 +376,43 @@ caught the fade-over-black), with a <Freeze> tail for past-source frames.
   dynamic keep-outs: demo cues drop below the screen, gesture cues below measured hand
   heights (F5 dynamic-wins rule generalized beyond faces); (6) variant-B gate tightened:
   referential numbers ("one video") do NOT qualify as stats.
+
+### PHASE 58 — v57.1 creative pass (C1-C7 permanent) + PL9 end-card auto-fit (2026-12-02)
+
+- **What**: v57.1 = segment grammar pass on the delivered v57 tech/screen-demo master.
+  C2 zoom grammar (chin-anchored drift 1.06-1.09 per section, 10 accent-word snap punches
+  6f-in/eased-out with TOTAL scale clamped 1.20, zoom-out resets at section starts,
+  alternating micro-pan ramped with drift so edges never gap), C3 four transcript-fragment
+  card drops (measured placement opposite the W1 gesture hand, face clearance computed at
+  the max zoomed scale in each card window), C4 transitions (phone-screen mask-wipe at
+  demo enter 164 / exit 351, blur-dip at 770/1264, whip at 931/1623, plain cuts inside
+  sections), C1 density quota asserted (33 events / 91.0s = 21.8/min >= 12), C5
+  ideas_log.json (7 beats x 6 candidates, Murch weights .51/.23/.10/.07/.05/.04, top-3 +
+  reasons), C7 ref mining (L3 top-3 + L1 x2 vocabulary; new banks REF-ONLY/additive:
+  open-edits, motion-anything, awesome-video-editing, sparki — grade note logged).
+  P4 kept D1 insert + tape + D2 gesture lines + captions + hook verbatim (all inside the
+  same scene transform wrapper so the insert stays glued to the phone while the grammar
+  moves). P6 music map unchanged; mix57_final.wav stream-copied, loudness re-measured
+  identical (-14.3/-1.6 post-AAC). P5/PL9: end card re-fit with the histmap auto-fit rule
+  (PIL textbbox 34->26, tw 613 <= 664; bbox asserted inside the frame on every end frame).
+- **Field lessons**: (1) LIP-SYNC LOCK — a continuous untouched audio mix bans cuts and
+  speed ramps; all creative events must be time-preserving transforms/overlays (0.5x ramp
+  gags scored high but were rejected for desync). (2) Zoom anchor = CHIN, not eyes/face
+  center: the face grows up/out and the chin line stays fixed, so the caption band and
+  face-safe asserts survive zooms. (3) TOTAL scale = drift x punch must clamp at 1.20 or
+  late-section punches overshoot the C2 cap. (4) haar face-width ratio is quantization-
+  noisy (+/-5-6%) and haar misses cap+glasses speakers 6/8 times — SIFT+RANSAC similarity
+  scale between master and source frames measures zoom drift/punch/reset to ~1% (8/8
+  probes matched). (5) Whip translate must be scale-compensated (scale 1 + 2|tx|/720) or
+  the pan exposes black edge gaps at scale 1.0. (6) Card text needs PIL-measured fit +
+  zoomed-face clearance (face box at s_max + 12px) BEFORE baking; card windows shifted
+  after punch decay windows to avoid the zoomed face. (7) End-card auto-fit is a BUILD-
+  time PIL measurement baked into the EDL (no font-loading races in the renderer) and a
+  RUN-time per-frame pixel assert on the delivered master.
+- **Artifacts**: master `download/v57.1_techdemo_master.mp4` (91.0s, 24.5MB); evidence
+  `download/v57.1_evidence/` (C2 drift/punch/reset pairs, 4 card crops, mask-wipe strip,
+  whip/blur-dip pairs, PL9 end-card before/after, guard [v57|v57.1], contact sheet,
+  creativity density chart, ideas_log.json, assert_p571.json, render_report571.json);
+  EDL `scripts/p57/out/event571_edl.json`; render source mirrored to
+  `components/p58-render/`; preset `presets/v57_techdemo_baseline.json`
+  (+creative_pass_v571). Telegram LIVE delivery + SEPARATE final report; push NO-CI.

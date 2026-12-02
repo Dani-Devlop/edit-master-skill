@@ -134,3 +134,18 @@ evidence-crop tooling only; Remotion failure → log + fix + retry once, then BL
   style: propose top-3 fits numbered in plain language; owner picks or AUTO with logged reason.
 - Worked example: EDIT#5 variant B stat overlays (36 / 15 / 2 o'clock) built from the
   data/finance row (S8 data-city adaptation), transcript-only labels.
+
+### v57.1 CREATIVE PASS note (PHASE 58 — tech-demo now includes C2/C3/C4 by default)
+
+- **GENRE INDEX NOTE**: every future tech/screen-demo edit (and any static talking-head)
+  ships with the CREATIVITY PROTOCOL C1-C7 layer by default: C2 zoom grammar
+  (chin-anchored per-section drift + accent-word snap punches + zoom-out resets, TOTAL
+  scale clamped 1.20), C3 transcript-fragment card drops (measured face/zoom clearance),
+  C4 section transitions (mask-wipe via the phone screen at demo enter/exit; whip/
+  blur-dip at other boundaries; plain cuts inside sections), C1 density assert
+  (>= 12 events/min from the baked events manifest), C5 ideas_log.json, PL9 measured
+  end-card auto-fit. Audio untouched -> NO cuts / NO speed ramps (lip-sync lock).
+- **v57.1 measured**: 33 events / 91.0s = 21.8 events/min; SIFT scale probes 8/8 on the
+  zoom map; assert 19/19 PASS; mog 6/6; critic mechanics 9 / FIT 9; loudness identical
+  to v57 (-14.3 / -1.6 post-AAC, audio stream-copied). Guard [v57|v57.1]. Evidence:
+  `download/v57.1_evidence/`. Render source mirrored to `components/p58-render/`.

@@ -321,3 +321,20 @@ keyframes each, no internal labels. Captons: "Test Edit Skill — preset <genre>
   R1-R2 text-level), mog 6/6 v57 grammar, critic mechanics 9 / FIT 9, guard [v56|v57].
   Variant B NOT built (no real numbers/specs - logged). Evidence:
   `download/v57_evidence/`. Render source mirrored to `components/p57-render/`.
+
+## v57.1 — tech/screen-demo creative pass (PHASE 58, C1-C7 registered)
+
+- **v57.1** (91.0s, 720x1280@24, audio untouched) = the v57 tech master + the CREATIVITY
+  PROTOCOL: chin-anchored zoom grammar across the whole take (drift 1.06-1.09 per section,
+  10 accent-word snap punches clamped at 1.20 total, zoom-out resets + alternating
+  micro-pan), 4 transcript-fragment note cards springing in beside the shoulder ("STOPPED
+  RECOMMENDING", "VIEWS MUCH LOWER", "EVERY SINGLE DAY", "FEELING OF CONNECTION"), phone-
+  screen mask-wipes at the demo enter/exit + whip/blur-dip section boundaries, and the PL9
+  end-card fix (histmap auto-fit: the "we barely hang out" line that clipped at fixed 30px
+  now fits measured at 26px, bbox inside the frame on every end frame). D1 screen module,
+  D2 gesture lines, captions, music map and the mix are byte-identical grammar from v57
+  (audio stream-copied; loudness re-measured identical). Creativity metrics: 33 events /
+  91.0s = 21.8/min (quota 12); 7 beats x 6 gag candidates Murch-scored in ideas_log.json;
+  transitions used: mask-wipe x2, whip x2, blur-dip x2. SIFT+RANSAC scale probes 8/8
+  (haar face-width ratio retired as noisy). Assert 19/19, mog 6/6, critic mechanics 9 /
+  FIT 9, guard [v57|v57.1]. Evidence: `download/v57.1_evidence/`.

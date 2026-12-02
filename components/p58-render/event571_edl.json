@@ -1,0 +1,2727 @@
+{
+ "fps": 24.0,
+ "src_fps": 23.976023976023978,
+ "src_frames": 2061,
+ "main": {
+  "from": 48,
+  "dur": 2063
+ },
+ "total": 2184,
+ "caption_band": {
+  "top": 663,
+  "bot": 1088,
+  "top_pct": 51.8,
+  "bot_pct": 85.0,
+  "basis": "chin p95 0.498 (+0.02 margin) on detected face frames; bottom clamp 0.85H (multi-platform); dynamic keep-outs: screen bottom 833 (demo cues), below-hand (gesture cues) - F5 dynamic wins",
+  "chin_p95": 0.498
+ },
+ "plate_style": {
+  "bg": "rgba(10,10,12,0.55)",
+  "radius": 18,
+  "pad_x": 26,
+  "pad_y": 14,
+  "rule": "v53 permanent dark rounded plates (D4)"
+ },
+ "accent": {
+  "color": "#E8833A",
+  "use": "karaoke active word + gesture lines + tape border (single ORANGE accent, D2; grade-adjusted from phone rim #8C5D4C to plate-legible)"
+ },
+ "hook": {
+  "cold_open_frames": 48,
+  "src_first": 116,
+  "title": "INSTAGRAM",
+  "sub": "THE NEW HOME OF DAILY VLOGGING.",
+  "sub_words": 6,
+  "decision": "phone-reveal visual (sharpest asset) + thesis plate (transcript fragments); audio = music HIT + room tone (replaying the 3.4s thesis line would break the <=2s cap); <=2s cap respected",
+  "plate_top": 833
+ },
+ "cold_open_dur": 48,
+ "screen": {
+  "insert_video": "media/insert57.mp4",
+  "insert_size": [
+   960,
+   440
+  ],
+  "cold_open": {
+   "from": 0,
+   "dur": 48,
+   "src_first": 116
+  },
+  "body": {
+   "from": 164,
+   "dur": 188
+  },
+  "matrix3d": [
+   0.56917221,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.73563734,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0,
+   0.0,
+   86.5819397,
+   470.52761841,
+   0.0,
+   1.0
+  ],
+  "quad_inset": [
+   [
+    86.58,
+    470.53
+   ],
+   [
+    632.42,
+    470.53
+   ],
+   [
+    632.42,
+    793.47
+   ],
+   [
+    86.58,
+    793.47
+   ]
+  ],
+  "tape": {
+   "from": 213,
+   "to": 253,
+   "text": "MAY 19, 2026",
+   "sub": "ON SCREEN",
+   "pos": [
+    210,
+    782
+   ],
+   "anchor": [
+    430,
+    660
+   ],
+   "note": "compact tape (48px) sits clear above the demo-plate top 833"
+  },
+  "note": "static quad (phone template-static; strip conf 0.28 rejected), inset 3px, 1px inner border + subtle orange glow; LANCZOS 960x440 + unsharp 2.4"
+ },
+ "gestures": {
+  "W1": {
+   "from": 499,
+   "to": 574,
+   "label": "VIEWS",
+   "label_word": "views 18.8-19.3",
+   "series": {
+    "499": 0.4881,
+    "500": 0.481,
+    "501": 0.4731,
+    "502": 0.4653,
+    "503": 0.4531,
+    "504": 0.4398,
+    "505": 0.4312,
+    "506": 0.4226,
+    "507": 0.4188,
+    "508": 0.4147,
+    "509": 0.4114,
+    "510": 0.4109,
+    "511": 0.4079,
+    "512": 0.404,
+    "513": 0.4019,
+    "514": 0.3996,
+    "515": 0.3972,
+    "516": 0.3962,
+    "517": 0.3933,
+    "518": 0.3924,
+    "519": 0.3907,
+    "520": 0.3885,
+    "521": 0.3874,
+    "522": 0.3855,
+    "523": 0.3831,
+    "524": 0.3802,
+    "525": 0.3779,
+    "526": 0.3734,
+    "527": 0.3698,
+    "528": 0.3666,
+    "529": 0.3613,
+    "530": 0.3568,
+    "531": 0.3568,
+    "532": 0.3568,
+    "533": 0.3568,
+    "534": 0.358,
+    "535": 0.3598,
+    "536": 0.3613,
+    "537": 0.3637,
+    "538": 0.3664,
+    "539": 0.3703,
+    "540": 0.3736,
+    "541": 0.3778,
+    "542": 0.3817,
+    "543": 0.386,
+    "544": 0.3907,
+    "545": 0.3984,
+    "546": 0.4043,
+    "547": 0.411,
+    "548": 0.4209,
+    "549": 0.4221,
+    "550": 0.4265,
+    "551": 0.4339,
+    "552": 0.4339,
+    "553": 0.4339,
+    "554": 0.4339,
+    "555": 0.4315,
+    "556": 0.4284,
+    "557": 0.4237,
+    "558": 0.4206,
+    "559": 0.4178,
+    "560": 0.4178,
+    "561": 0.4178,
+    "562": 0.4178,
+    "563": 0.4216,
+    "564": 0.4323,
+    "565": 0.442,
+    "566": 0.4452,
+    "567": 0.4485,
+    "568": 0.4488,
+    "569": 0.4493,
+    "570": 0.4497,
+    "571": 0.452,
+    "572": 0.4563,
+    "573": 0.4605,
+    "574": 0.4675
+   },
+   "note": "hand-height line follows the descending hand ('views are starting to drop'); keys = NEW comp frames, values from fh[c-48]"
+  },
+  "W2": {
+   "from": 854,
+   "to": 926,
+   "left": {
+    "854": 0.6245,
+    "855": 0.6244,
+    "856": 0.6241,
+    "857": 0.6239,
+    "858": 0.6237,
+    "859": 0.6235,
+    "860": 0.6231,
+    "861": 0.6229,
+    "862": 0.6227,
+    "863": 0.6227,
+    "864": 0.6226,
+    "865": 0.6218,
+    "866": 0.6217,
+    "867": 0.6217,
+    "868": 0.6214,
+    "869": 0.6214,
+    "870": 0.6202,
+    "871": 0.6202,
+    "872": 0.6202,
+    "873": 0.6202,
+    "874": 0.6202,
+    "875": 0.6197,
+    "876": 0.6197,
+    "877": 0.6192,
+    "878": 0.6192,
+    "879": 0.6197,
+    "880": 0.6203,
+    "881": 0.6207,
+    "882": 0.6207,
+    "883": 0.6207,
+    "884": 0.6207,
+    "885": 0.6202,
+    "886": 0.6192,
+    "887": 0.6171,
+    "888": 0.6116,
+    "889": 0.6034,
+    "890": 0.5943,
+    "891": 0.5857,
+    "892": 0.5785,
+    "893": 0.5772,
+    "894": 0.576,
+    "895": 0.5733,
+    "896": 0.5699,
+    "897": 0.5654,
+    "898": 0.5616,
+    "899": 0.558,
+    "900": 0.5541,
+    "901": 0.5495,
+    "902": 0.5448,
+    "903": 0.5427,
+    "904": 0.5404,
+    "905": 0.5352,
+    "906": 0.5295,
+    "907": 0.5232,
+    "908": 0.5205,
+    "909": 0.5199,
+    "910": 0.5192,
+    "911": 0.5146,
+    "912": 0.5108,
+    "913": 0.5105,
+    "914": 0.5099,
+    "915": 0.5097,
+    "916": 0.5097,
+    "917": 0.5103,
+    "918": 0.5097,
+    "919": 0.5097,
+    "920": 0.5103,
+    "921": 0.5103,
+    "922": 0.5107,
+    "923": 0.5117,
+    "924": 0.5124,
+    "925": 0.513,
+    "926": 0.5138
+   },
+   "right": {
+    "854": 0.4456,
+    "855": 0.444,
+    "856": 0.4437,
+    "857": 0.444,
+    "858": 0.4461,
+    "859": 0.4438,
+    "860": 0.4434,
+    "861": 0.4434,
+    "862": 0.4431,
+    "863": 0.4431,
+    "864": 0.4414,
+    "865": 0.4414,
+    "866": 0.4414,
+    "867": 0.4431,
+    "868": 0.4435,
+    "869": 0.4435,
+    "870": 0.4437,
+    "871": 0.4442,
+    "872": 0.4453,
+    "873": 0.4457,
+    "874": 0.4461,
+    "875": 0.4461,
+    "876": 0.4457,
+    "877": 0.4461,
+    "878": 0.4463,
+    "879": 0.4463,
+    "880": 0.4463,
+    "881": 0.4467,
+    "882": 0.4478,
+    "883": 0.4481,
+    "884": 0.4486,
+    "885": 0.4489,
+    "886": 0.4489,
+    "887": 0.4489,
+    "888": 0.4489,
+    "889": 0.4485,
+    "890": 0.4485,
+    "891": 0.4485,
+    "892": 0.4485,
+    "893": 0.4488,
+    "894": 0.4491,
+    "895": 0.4495,
+    "896": 0.4495,
+    "897": 0.4497,
+    "898": 0.4497,
+    "899": 0.4495,
+    "900": 0.4493,
+    "901": 0.4492,
+    "902": 0.4488,
+    "903": 0.4488,
+    "904": 0.4488,
+    "905": 0.4489,
+    "906": 0.4489,
+    "907": 0.4493,
+    "908": 0.4493,
+    "909": 0.4493,
+    "910": 0.4495,
+    "911": 0.4497,
+    "912": 0.4497,
+    "913": 0.4502,
+    "914": 0.4508,
+    "915": 0.4508,
+    "916": 0.4508,
+    "917": 0.4509,
+    "918": 0.4509,
+    "919": 0.4513,
+    "920": 0.4519,
+    "921": 0.452,
+    "922": 0.4522,
+    "923": 0.4529,
+    "924": 0.4535,
+    "925": 0.454,
+    "926": 0.4556
+   },
+   "labels": [
+    "WILL STOP",
+    "START GOING"
+   ],
+   "pop_onsets": [
+    860,
+    896
+   ],
+   "note": "two animated height lines at measured hand heights (transcript labels verbatim fragments)"
+  },
+  "counting": "none detected (single open-palm emphasis at c540; no sequential finger counting) -> no listicle pops (logged)"
+ },
+ "captions": [
+  {
+   "text": "Instagram might be the new home of",
+   "t0": 0.0,
+   "t1": 2.56,
+   "f_from": 48,
+   "f_to": 109,
+   "plate_top": 663,
+   "words": [
+    {
+     "w": "Instagram",
+     "f_from": 48,
+     "f_to": 61
+    },
+    {
+     "w": "might",
+     "f_from": 61,
+     "f_to": 74
+    },
+    {
+     "w": "be",
+     "f_from": 74,
+     "f_to": 81
+    },
+    {
+     "w": "the",
+     "f_from": 81,
+     "f_to": 84
+    },
+    {
+     "w": "new",
+     "f_from": 84,
+     "f_to": 92
+    },
+    {
+     "w": "home",
+     "f_from": 92,
+     "f_to": 102
+    },
+    {
+     "w": "of",
+     "f_from": 102,
+     "f_to": 109
+    }
+   ]
+  },
+  {
+   "text": "daily vlogging.",
+   "t0": 2.56,
+   "t1": 3.42,
+   "f_from": 109,
+   "f_to": 130,
+   "plate_top": 663,
+   "words": [
+    {
+     "w": "daily",
+     "f_from": 109,
+     "f_to": 116
+    },
+    {
+     "w": "vlogging.",
+     "f_from": 116,
+     "f_to": 130
+    }
+   ]
+  },
+  {
+   "text": "I don't know if you guys have",
+   "t0": 3.82,
+   "t1": 4.78,
+   "f_from": 140,
+   "f_to": 163,
+   "plate_top": 663,
+   "words": [
+    {
+     "w": "I",
+     "f_from": 140,
+     "f_to": 144
+    },
+    {
+     "w": "don't",
+     "f_from": 144,
+     "f_to": 150
+    },
+    {
+     "w": "know",
+     "f_from": 150,
+     "f_to": 152
+    },
+    {
+     "w": "if",
+     "f_from": 152,
+     "f_to": 154
+    },
+    {
+     "w": "you",
+     "f_from": 154,
+     "f_to": 156
+    },
+    {
+     "w": "guys",
+     "f_from": 156,
+     "f_to": 158
+    },
+    {
+     "w": "have",
+     "f_from": 158,
+     "f_to": 163
+    }
+   ]
+  },
+  {
+   "text": "seen,",
+   "t0": 4.78,
+   "t1": 5.02,
+   "f_from": 163,
+   "f_to": 180,
+   "plate_top": 833,
+   "words": [
+    {
+     "w": "seen,",
+     "f_from": 163,
+     "f_to": 168
+    }
+   ]
+  },
+  {
+   "text": "but Casey Neistat is kind of back",
+   "t0": 5.18,
+   "t1": 6.74,
+   "f_from": 172,
+   "f_to": 210,
+   "plate_top": 833,
+   "words": [
+    {
+     "w": "but",
+     "f_from": 172,
+     "f_to": 174
+    },
+    {
+     "w": "Casey",
+     "f_from": 174,
+     "f_to": 179
+    },
+    {
+     "w": "Neistat",
+     "f_from": 179,
+     "f_to": 190
+    },
+    {
+     "w": "is",
+     "f_from": 190,
+     "f_to": 194
+    },
+    {
+     "w": "kind",
+     "f_from": 194,
+     "f_to": 200
+    },
+    {
+     "w": "of",
+     "f_from": 200,
+     "f_to": 203
+    },
+    {
+     "w": "back",
+     "f_from": 203,
+     "f_to": 210
+    }
+   ]
+  },
+  {
+   "text": "doing a sort of daily vlog,",
+   "t0": 6.74,
+   "t1": 8.76,
+   "f_from": 210,
+   "f_to": 258,
+   "plate_top": 833,
+   "words": [
+    {
+     "w": "doing",
+     "f_from": 210,
+     "f_to": 216
+    },
+    {
+     "w": "a",
+     "f_from": 216,
+     "f_to": 222
+    },
+    {
+     "w": "sort",
+     "f_from": 222,
+     "f_to": 228
+    },
+    {
+     "w": "of",
+     "f_from": 228,
+     "f_to": 232
+    },
+    {
+     "w": "daily",
+     "f_from": 232,
+     "f_to": 244
+    },
+    {
+     "w": "vlog,",
+     "f_from": 244,
+     "f_to": 258
+    }
+   ]
+  },
+  {
+   "text": "and I absolutely love it.",
+   "t0": 9.14,
+   "t1": 10.52,
+   "f_from": 267,
+   "f_to": 300,
+   "plate_top": 833,
+   "words": [
+    {
+     "w": "and",
+     "f_from": 267,
+     "f_to": 273
+    },
+    {
+     "w": "I",
+     "f_from": 273,
+     "f_to": 278
+    },
+    {
+     "w": "absolutely",
+     "f_from": 278,
+     "f_to": 290
+    },
+    {
+     "w": "love",
+     "f_from": 290,
+     "f_to": 299
+    },
+    {
+     "w": "it.",
+     "f_from": 299,
+     "f_to": 300
+    }
+   ]
+  },
+  {
+   "text": "I watch every single video.",
+   "t0": 10.58,
+   "t1": 12.0,
+   "f_from": 302,
+   "f_to": 336,
+   "plate_top": 833,
+   "words": [
+    {
+     "w": "I",
+     "f_from": 302,
+     "f_to": 303
+    },
+    {
+     "w": "watch",
+     "f_from": 303,
+     "f_to": 309
+    },
+    {
+     "w": "every",
+     "f_from": 309,
+     "f_to": 318
+    },
+    {
+     "w": "single",
+     "f_from": 318,
+     "f_to": 326
+    },
+    {
+     "w": "video.",
+     "f_from": 326,
+     "f_to": 336
+    }
+   ]
+  },
+  {
+   "text": "And funny enough,",
+   "t0": 12.2,
+   "t1": 12.72,
+   "f_from": 341,
+   "f_to": 358,
+   "plate_top": 833,
+   "words": [
+    {
+     "w": "And",
+     "f_from": 341,
+     "f_to": 342
+    },
+    {
+     "w": "funny",
+     "f_from": 342,
+     "f_to": 348
+    },
+    {
+     "w": "enough,",
+     "f_from": 348,
+     "f_to": 353
+    }
+   ]
+  },
+  {
+   "text": "YouTube already stopped recommending his videos to",
+   "t0": 12.9,
+   "t1": 15.94,
+   "f_from": 358,
+   "f_to": 431,
+   "plate_top": 663,
+   "words": [
+    {
+     "w": "YouTube",
+     "f_from": 358,
+     "f_to": 361
+    },
+    {
+     "w": "already",
+     "f_from": 361,
+     "f_to": 377
+    },
+    {
+     "w": "stopped",
+     "f_from": 377,
+     "f_to": 390
+    },
+    {
+     "w": "recommending",
+     "f_from": 390,
+     "f_to": 407
+    },
+    {
+     "w": "his",
+     "f_from": 407,
+     "f_to": 415
+    },
+    {
+     "w": "videos",
+     "f_from": 415,
+     "f_to": 425
+    },
+    {
+     "w": "to",
+     "f_from": 425,
+     "f_to": 431
+    }
+   ]
+  },
+  {
+   "text": "me.",
+   "t0": 15.94,
+   "t1": 16.12,
+   "f_from": 431,
+   "f_to": 448,
+   "plate_top": 663,
+   "words": [
+    {
+     "w": "me.",
+     "f_from": 431,
+     "f_to": 435
+    }
+   ]
+  },
+  {
+   "text": "I have to go manually and search",
+   "t0": 16.32,
+   "t1": 17.76,
+   "f_from": 440,
+   "f_to": 474,
+   "plate_top": 663,
+   "words": [
+    {
+     "w": "I",
+     "f_from": 440,
+     "f_to": 442
+    },
+    {
+     "w": "have",
+     "f_from": 442,
+     "f_to": 444
+    },
+    {
+     "w": "to",
+     "f_from": 444,
+     "f_to": 446
+    },
+    {
+     "w": "go",
+     "f_from": 446,
+     "f_to": 448
+    },
+    {
+     "w": "manually",
+     "f_from": 448,
+     "f_to": 460
+    },
+    {
+     "w": "and",
+     "f_from": 460,
+     "f_to": 466
+    },
+    {
+     "w": "search",
+     "f_from": 466,
+     "f_to": 474
+    }
+   ]
+  },
+  {
+   "text": "for his videos,",
+   "t0": 17.76,
+   "t1": 18.58,
+   "f_from": 474,
+   "f_to": 494,
+   "plate_top": 663,
+   "words": [
+    {
+     "w": "for",
+     "f_from": 474,
+     "f_to": 480
+    },
+    {
+     "w": "his",
+     "f_from": 480,
+     "f_to": 484
+    },
+    {
+     "w": "videos,",
+     "f_from": 484,
+     "f_to": 494
+    }
+   ]
+  },
+  {
+   "text": "and you can already see the views",
+   "t0": 18.8,
+   "t1": 20.34,
+   "f_from": 499,
+   "f_to": 536,
+   "plate_top": 663,
+   "words": [
+    {
+     "w": "and",
+     "f_from": 499,
+     "f_to": 502
+    },
+    {
+     "w": "you",
+     "f_from": 502,
+     "f_to": 504
+    },
+    {
+     "w": "can",
+     "f_from": 504,
+     "f_to": 506
+    },
+    {
+     "w": "already",
+     "f_from": 506,
+     "f_to": 512
+    },
+    {
+     "w": "see",
+     "f_from": 512,
+     "f_to": 520
+    },
+    {
+     "w": "the",
+     "f_from": 520,
+     "f_to": 526
+    },
+    {
+     "w": "views",
+     "f_from": 526,
+     "f_to": 536
+    }
+   ]
+  },
+  {
+   "text": "are starting to drop,",
+   "t0": 20.34,
+   "t1": 21.82,
+   "f_from": 536,
+   "f_to": 572,
+   "plate_top": 663,
+   "words": [
+    {
+     "w": "are",
+     "f_from": 536,
+     "f_to": 543
+    },
+    {
+     "w": "starting",
+     "f_from": 543,
+     "f_to": 553
+    },
+    {
+     "w": "to",
+     "f_from": 553,
+     "f_to": 558
+    },
+    {
+     "w": "drop,",
+     "f_from": 558,
+     "f_to": 572
+    }
+   ]
+  },
+  {
+   "text": "or at least they're much lower than",
+   "t0": 21.9,
+   "t1": 23.72,
+   "f_from": 574,
+   "f_to": 617,
+   "plate_top": 663,
+   "words": [
+    {
+     "w": "or",
+     "f_from": 574,
+     "f_to": 578
+    },
+    {
+     "w": "at",
+     "f_from": 578,
+     "f_to": 585
+    },
+    {
+     "w": "least",
+     "f_from": 585,
+     "f_to": 588
+    },
+    {
+     "w": "they're",
+     "f_from": 588,
+     "f_to": 593
+    },
+    {
+     "w": "much",
+     "f_from": 593,
+     "f_to": 599
+    },
+    {
+     "w": "lower",
+     "f_from": 599,
+     "f_to": 610
+    },
+    {
+     "w": "than",
+     "f_from": 610,
+     "f_to": 617
+    }
+   ]
+  },
+  {
+   "text": "his views have been before,",
+   "t0": 23.72,
+   "t1": 25.0,
+   "f_from": 617,
+   "f_to": 648,
+   "plate_top": 663,
+   "words": [
+    {
+     "w": "his",
+     "f_from": 617,
+     "f_to": 621
+    },
+    {
+     "w": "views",
+     "f_from": 621,
+     "f_to": 627
+    },
+    {
+     "w": "have",
+     "f_from": 627,
+     "f_to": 632
+    },
+    {
+     "w": "been",
+     "f_from": 632,
+     "f_to": 638
+    },
+    {
+     "w": "before,",
+     "f_from": 638,
+     "f_to": 648
+    }
+   ]
+  },
+  {
+   "text": "and that is because YouTube does not",
+   "t0": 25.18,
+   "t1": 27.58,
+   "f_from": 652,
+   "f_to": 710,
+   "plate_top": 663,
+   "words": [
+    {
+     "w": "and",
+     "f_from": 652,
+     "f_to": 660
+    },
+    {
+     "w": "that",
+     "f_from": 660,
+     "f_to": 663
+    },
+    {
+     "w": "is",
+     "f_from": 663,
+     "f_to": 666
+    },
+    {
+     "w": "because",
+     "f_from": 666,
+     "f_to": 675
+    },
+    {
+     "w": "YouTube",
+     "f_from": 675,
+     "f_to": 692
+    },
+    {
+     "w": "does",
+     "f_from": 692,
+     "f_to": 703
+    },
+    {
+     "w": "not",
+     "f_from": 703,
+     "f_to": 710
+    }
+   ]
+  },
+  {
+   "text": "let you do daily videos anymore.",
+   "t0": 27.58,
+   "t1": 29.74,
+   "f_from": 710,
+   "f_to": 762,
+   "plate_top": 663,
+   "words": [
+    {
+     "w": "let",
+     "f_from": 710,
+     "f_to": 717
+    },
+    {
+     "w": "you",
+     "f_from": 717,
+     "f_to": 722
+    },
+    {
+     "w": "do",
+     "f_from": 722,
+     "f_to": 728
+    },
+    {
+     "w": "daily",
+     "f_from": 728,
+     "f_to": 738
+    },
+    {
+     "w": "videos",
+     "f_from": 738,
+     "f_to": 753
+    },
+    {
+     "w": "anymore.",
+     "f_from": 753,
+     "f_to": 762
+    }
+   ]
+  },
+  {
+   "text": "If you post one video,",
+   "t0": 30.08,
+   "t1": 31.16,
+   "f_from": 770,
+   "f_to": 796,
+   "plate_top": 663,
+   "words": [
+    {
+     "w": "If",
+     "f_from": 770,
+     "f_to": 772
+    },
+    {
+     "w": "you",
+     "f_from": 772,
+     "f_to": 776
+    },
+    {
+     "w": "post",
+     "f_from": 776,
+     "f_to": 782
+    },
+    {
+     "w": "one",
+     "f_from": 782,
+     "f_to": 788
+    },
+    {
+     "w": "video,",
+     "f_from": 788,
+     "f_to": 796
+    }
+   ]
+  },
+  {
+   "text": "it'll start getting views,",
+   "t0": 31.34,
+   "t1": 32.34,
+   "f_from": 800,
+   "f_to": 824,
+   "plate_top": 663,
+   "words": [
+    {
+     "w": "it'll",
+     "f_from": 800,
+     "f_to": 804
+    },
+    {
+     "w": "start",
+     "f_from": 804,
+     "f_to": 809
+    },
+    {
+     "w": "getting",
+     "f_from": 809,
+     "f_to": 816
+    },
+    {
+     "w": "views,",
+     "f_from": 816,
+     "f_to": 824
+    }
+   ]
+  },
+  {
+   "text": "and then you post another one.",
+   "t0": 32.52,
+   "t1": 33.58,
+   "f_from": 828,
+   "f_to": 854,
+   "plate_top": 823,
+   "words": [
+    {
+     "w": "and",
+     "f_from": 828,
+     "f_to": 830
+    },
+    {
+     "w": "then",
+     "f_from": 830,
+     "f_to": 832
+    },
+    {
+     "w": "you",
+     "f_from": 832,
+     "f_to": 835
+    },
+    {
+     "w": "post",
+     "f_from": 835,
+     "f_to": 840
+    },
+    {
+     "w": "another",
+     "f_from": 840,
+     "f_to": 847
+    },
+    {
+     "w": "one.",
+     "f_from": 847,
+     "f_to": 854
+    }
+   ]
+  },
+  {
+   "text": "This one will stop,",
+   "t0": 33.76,
+   "t1": 34.8,
+   "f_from": 858,
+   "f_to": 883,
+   "plate_top": 822,
+   "words": [
+    {
+     "w": "This",
+     "f_from": 858,
+     "f_to": 863
+    },
+    {
+     "w": "one",
+     "f_from": 863,
+     "f_to": 868
+    },
+    {
+     "w": "will",
+     "f_from": 868,
+     "f_to": 872
+    },
+    {
+     "w": "stop,",
+     "f_from": 872,
+     "f_to": 883
+    }
+   ]
+  },
+  {
+   "text": "and then this one will start going.",
+   "t0": 35.0,
+   "t1": 36.52,
+   "f_from": 888,
+   "f_to": 924,
+   "plate_top": 806,
+   "words": [
+    {
+     "w": "and",
+     "f_from": 888,
+     "f_to": 893
+    },
+    {
+     "w": "then",
+     "f_from": 893,
+     "f_to": 896
+    },
+    {
+     "w": "this",
+     "f_from": 896,
+     "f_to": 902
+    },
+    {
+     "w": "one",
+     "f_from": 902,
+     "f_to": 907
+    },
+    {
+     "w": "will",
+     "f_from": 907,
+     "f_to": 910
+    },
+    {
+     "w": "start",
+     "f_from": 910,
+     "f_to": 917
+    },
+    {
+     "w": "going.",
+     "f_from": 917,
+     "f_to": 924
+    }
+   ]
+  },
+  {
+   "text": "And I've noticed that if you post",
+   "t0": 36.78,
+   "t1": 37.82,
+   "f_from": 931,
+   "f_to": 956,
+   "plate_top": 663,
+   "words": [
+    {
+     "w": "And",
+     "f_from": 931,
+     "f_to": 933
+    },
+    {
+     "w": "I've",
+     "f_from": 933,
+     "f_to": 937
+    },
+    {
+     "w": "noticed",
+     "f_from": 937,
+     "f_to": 941
+    },
+    {
+     "w": "that",
+     "f_from": 941,
+     "f_to": 947
+    },
+    {
+     "w": "if",
+     "f_from": 947,
+     "f_to": 949
+    },
+    {
+     "w": "you",
+     "f_from": 949,
+     "f_to": 951
+    },
+    {
+     "w": "post",
+     "f_from": 951,
+     "f_to": 956
+    }
+   ]
+  },
+  {
+   "text": "too many videos right now,",
+   "t0": 37.82,
+   "t1": 38.94,
+   "f_from": 956,
+   "f_to": 983,
+   "plate_top": 663,
+   "words": [
+    {
+     "w": "too",
+     "f_from": 956,
+     "f_to": 960
+    },
+    {
+     "w": "many",
+     "f_from": 960,
+     "f_to": 964
+    },
+    {
+     "w": "videos",
+     "f_from": 964,
+     "f_to": 972
+    },
+    {
+     "w": "right",
+     "f_from": 972,
+     "f_to": 977
+    },
+    {
+     "w": "now,",
+     "f_from": 977,
+     "f_to": 983
+    }
+   ]
+  },
+  {
+   "text": "every video just gets less views.",
+   "t0": 39.08,
+   "t1": 40.92,
+   "f_from": 986,
+   "f_to": 1030,
+   "plate_top": 663,
+   "words": [
+    {
+     "w": "every",
+     "f_from": 986,
+     "f_to": 991
+    },
+    {
+     "w": "video",
+     "f_from": 991,
+     "f_to": 1000
+    },
+    {
+     "w": "just",
+     "f_from": 1000,
+     "f_to": 1006
+    },
+    {
+     "w": "gets",
+     "f_from": 1006,
+     "f_to": 1012
+    },
+    {
+     "w": "less",
+     "f_from": 1012,
+     "f_to": 1020
+    },
+    {
+     "w": "views.",
+     "f_from": 1020,
+     "f_to": 1030
+    }
+   ]
+  },
+  {
+   "text": "But on Instagram,",
+   "t0": 41.16,
+   "t1": 42.02,
+   "f_from": 1036,
+   "f_to": 1056,
+   "plate_top": 663,
+   "words": [
+    {
+     "w": "But",
+     "f_from": 1036,
+     "f_to": 1040
+    },
+    {
+     "w": "on",
+     "f_from": 1040,
+     "f_to": 1044
+    },
+    {
+     "w": "Instagram,",
+     "f_from": 1044,
+     "f_to": 1056
+    }
+   ]
+  },
+  {
+   "text": "you can post every single day.",
+   "t0": 42.44,
+   "t1": 44.62,
+   "f_from": 1067,
+   "f_to": 1119,
+   "plate_top": 663,
+   "words": [
+    {
+     "w": "you",
+     "f_from": 1067,
+     "f_to": 1072
+    },
+    {
+     "w": "can",
+     "f_from": 1072,
+     "f_to": 1077
+    },
+    {
+     "w": "post",
+     "f_from": 1077,
+     "f_to": 1085
+    },
+    {
+     "w": "every",
+     "f_from": 1085,
+     "f_to": 1099
+    },
+    {
+     "w": "single",
+     "f_from": 1099,
+     "f_to": 1110
+    },
+    {
+     "w": "day.",
+     "f_from": 1110,
+     "f_to": 1119
+    }
+   ]
+  },
+  {
+   "text": "Heck,",
+   "t0": 44.8,
+   "t1": 44.92,
+   "f_from": 1123,
+   "f_to": 1140,
+   "plate_top": 663,
+   "words": [
+    {
+     "w": "Heck,",
+     "f_from": 1123,
+     "f_to": 1126
+    }
+   ]
+  },
+  {
+   "text": "you can post multiple times a day,",
+   "t0": 45.04,
+   "t1": 47.12,
+   "f_from": 1129,
+   "f_to": 1179,
+   "plate_top": 663,
+   "words": [
+    {
+     "w": "you",
+     "f_from": 1129,
+     "f_to": 1131
+    },
+    {
+     "w": "can",
+     "f_from": 1131,
+     "f_to": 1135
+    },
+    {
+     "w": "post",
+     "f_from": 1135,
+     "f_to": 1142
+    },
+    {
+     "w": "multiple",
+     "f_from": 1142,
+     "f_to": 1156
+    },
+    {
+     "w": "times",
+     "f_from": 1156,
+     "f_to": 1170
+    },
+    {
+     "w": "a",
+     "f_from": 1170,
+     "f_to": 1175
+    },
+    {
+     "w": "day,",
+     "f_from": 1175,
+     "f_to": 1179
+    }
+   ]
+  },
+  {
+   "text": "and every video seems to have its",
+   "t0": 47.22,
+   "t1": 49.24,
+   "f_from": 1181,
+   "f_to": 1230,
+   "plate_top": 663,
+   "words": [
+    {
+     "w": "and",
+     "f_from": 1181,
+     "f_to": 1186
+    },
+    {
+     "w": "every",
+     "f_from": 1186,
+     "f_to": 1196
+    },
+    {
+     "w": "video",
+     "f_from": 1196,
+     "f_to": 1206
+    },
+    {
+     "w": "seems",
+     "f_from": 1206,
+     "f_to": 1213
+    },
+    {
+     "w": "to",
+     "f_from": 1213,
+     "f_to": 1219
+    },
+    {
+     "w": "have",
+     "f_from": 1219,
+     "f_to": 1225
+    },
+    {
+     "w": "its",
+     "f_from": 1225,
+     "f_to": 1230
+    }
+   ]
+  },
+  {
+   "text": "own lifetime.",
+   "t0": 49.24,
+   "t1": 50.26,
+   "f_from": 1230,
+   "f_to": 1254,
+   "plate_top": 663,
+   "words": [
+    {
+     "w": "own",
+     "f_from": 1230,
+     "f_to": 1240
+    },
+    {
+     "w": "lifetime.",
+     "f_from": 1240,
+     "f_to": 1254
+    }
+   ]
+  },
+  {
+   "text": "So maybe now,",
+   "t0": 50.66,
+   "t1": 51.62,
+   "f_from": 1264,
+   "f_to": 1287,
+   "plate_top": 663,
+   "words": [
+    {
+     "w": "So",
+     "f_from": 1264,
+     "f_to": 1268
+    },
+    {
+     "w": "maybe",
+     "f_from": 1268,
+     "f_to": 1273
+    },
+    {
+     "w": "now,",
+     "f_from": 1273,
+     "f_to": 1287
+    }
+   ]
+  },
+  {
+   "text": "Instagram becomes the place of daily vlogging,",
+   "t0": 51.84,
+   "t1": 55.34,
+   "f_from": 1292,
+   "f_to": 1376,
+   "plate_top": 663,
+   "words": [
+    {
+     "w": "Instagram",
+     "f_from": 1292,
+     "f_to": 1307
+    },
+    {
+     "w": "becomes",
+     "f_from": 1307,
+     "f_to": 1321
+    },
+    {
+     "w": "the",
+     "f_from": 1321,
+     "f_to": 1339
+    },
+    {
+     "w": "place",
+     "f_from": 1339,
+     "f_to": 1350
+    },
+    {
+     "w": "of",
+     "f_from": 1350,
+     "f_to": 1358
+    },
+    {
+     "w": "daily",
+     "f_from": 1358,
+     "f_to": 1365
+    },
+    {
+     "w": "vlogging,",
+     "f_from": 1365,
+     "f_to": 1376
+    }
+   ]
+  },
+  {
+   "text": "where you get these little smaller chunks",
+   "t0": 55.36,
+   "t1": 58.18,
+   "f_from": 1377,
+   "f_to": 1444,
+   "plate_top": 663,
+   "words": [
+    {
+     "w": "where",
+     "f_from": 1377,
+     "f_to": 1385
+    },
+    {
+     "w": "you",
+     "f_from": 1385,
+     "f_to": 1391
+    },
+    {
+     "w": "get",
+     "f_from": 1391,
+     "f_to": 1396
+    },
+    {
+     "w": "these",
+     "f_from": 1396,
+     "f_to": 1402
+    },
+    {
+     "w": "little",
+     "f_from": 1402,
+     "f_to": 1414
+    },
+    {
+     "w": "smaller",
+     "f_from": 1414,
+     "f_to": 1433
+    },
+    {
+     "w": "chunks",
+     "f_from": 1433,
+     "f_to": 1444
+    }
+   ]
+  },
+  {
+   "text": "throughout the day from your favorite creators,",
+   "t0": 58.18,
+   "t1": 61.56,
+   "f_from": 1444,
+   "f_to": 1525,
+   "plate_top": 663,
+   "words": [
+    {
+     "w": "throughout",
+     "f_from": 1444,
+     "f_to": 1460
+    },
+    {
+     "w": "the",
+     "f_from": 1460,
+     "f_to": 1468
+    },
+    {
+     "w": "day",
+     "f_from": 1468,
+     "f_to": 1477
+    },
+    {
+     "w": "from",
+     "f_from": 1477,
+     "f_to": 1488
+    },
+    {
+     "w": "your",
+     "f_from": 1488,
+     "f_to": 1494
+    },
+    {
+     "w": "favorite",
+     "f_from": 1494,
+     "f_to": 1508
+    },
+    {
+     "w": "creators,",
+     "f_from": 1508,
+     "f_to": 1525
+    }
+   ]
+  },
+  {
+   "text": "just like we got in that daily",
+   "t0": 61.76,
+   "t1": 63.36,
+   "f_from": 1530,
+   "f_to": 1569,
+   "plate_top": 663,
+   "words": [
+    {
+     "w": "just",
+     "f_from": 1530,
+     "f_to": 1535
+    },
+    {
+     "w": "like",
+     "f_from": 1535,
+     "f_to": 1539
+    },
+    {
+     "w": "we",
+     "f_from": 1539,
+     "f_to": 1543
+    },
+    {
+     "w": "got",
+     "f_from": 1543,
+     "f_to": 1549
+    },
+    {
+     "w": "in",
+     "f_from": 1549,
+     "f_to": 1555
+    },
+    {
+     "w": "that",
+     "f_from": 1555,
+     "f_to": 1559
+    },
+    {
+     "w": "daily",
+     "f_from": 1559,
+     "f_to": 1569
+    }
+   ]
+  },
+  {
+   "text": "vlogger era of YouTube.",
+   "t0": 63.36,
+   "t1": 65.1,
+   "f_from": 1569,
+   "f_to": 1610,
+   "plate_top": 663,
+   "words": [
+    {
+     "w": "vlogger",
+     "f_from": 1569,
+     "f_to": 1585
+    },
+    {
+     "w": "era",
+     "f_from": 1585,
+     "f_to": 1595
+    },
+    {
+     "w": "of",
+     "f_from": 1595,
+     "f_to": 1601
+    },
+    {
+     "w": "YouTube.",
+     "f_from": 1601,
+     "f_to": 1610
+    }
+   ]
+  },
+  {
+   "text": "And it's unfortunate.",
+   "t0": 65.64,
+   "t1": 66.64,
+   "f_from": 1623,
+   "f_to": 1647,
+   "plate_top": 663,
+   "words": [
+    {
+     "w": "And",
+     "f_from": 1623,
+     "f_to": 1631
+    },
+    {
+     "w": "it's",
+     "f_from": 1631,
+     "f_to": 1634
+    },
+    {
+     "w": "unfortunate.",
+     "f_from": 1634,
+     "f_to": 1647
+    }
+   ]
+  },
+  {
+   "text": "It really hurts me.",
+   "t0": 66.98,
+   "t1": 68.8,
+   "f_from": 1656,
+   "f_to": 1699,
+   "plate_top": 663,
+   "words": [
+    {
+     "w": "It",
+     "f_from": 1656,
+     "f_to": 1662
+    },
+    {
+     "w": "really",
+     "f_from": 1662,
+     "f_to": 1677
+    },
+    {
+     "w": "hurts",
+     "f_from": 1677,
+     "f_to": 1692
+    },
+    {
+     "w": "me.",
+     "f_from": 1692,
+     "f_to": 1699
+    }
+   ]
+  },
+  {
+   "text": "I don't like seeing YouTube mess with",
+   "t0": 68.94,
+   "t1": 71.66,
+   "f_from": 1703,
+   "f_to": 1768,
+   "plate_top": 663,
+   "words": [
+    {
+     "w": "I",
+     "f_from": 1703,
+     "f_to": 1704
+    },
+    {
+     "w": "don't",
+     "f_from": 1704,
+     "f_to": 1708
+    },
+    {
+     "w": "like",
+     "f_from": 1708,
+     "f_to": 1716
+    },
+    {
+     "w": "seeing",
+     "f_from": 1716,
+     "f_to": 1727
+    },
+    {
+     "w": "YouTube",
+     "f_from": 1727,
+     "f_to": 1748
+    },
+    {
+     "w": "mess",
+     "f_from": 1748,
+     "f_to": 1762
+    },
+    {
+     "w": "with",
+     "f_from": 1762,
+     "f_to": 1768
+    }
+   ]
+  },
+  {
+   "text": "a thing that makes YouTube so magical.",
+   "t0": 71.66,
+   "t1": 74.18,
+   "f_from": 1768,
+   "f_to": 1828,
+   "plate_top": 663,
+   "words": [
+    {
+     "w": "a",
+     "f_from": 1768,
+     "f_to": 1772
+    },
+    {
+     "w": "thing",
+     "f_from": 1772,
+     "f_to": 1778
+    },
+    {
+     "w": "that",
+     "f_from": 1778,
+     "f_to": 1784
+    },
+    {
+     "w": "makes",
+     "f_from": 1784,
+     "f_to": 1793
+    },
+    {
+     "w": "YouTube",
+     "f_from": 1793,
+     "f_to": 1801
+    },
+    {
+     "w": "so",
+     "f_from": 1801,
+     "f_to": 1812
+    },
+    {
+     "w": "magical.",
+     "f_from": 1812,
+     "f_to": 1828
+    }
+   ]
+  },
+  {
+   "text": "That feeling of connection between you and",
+   "t0": 74.72,
+   "t1": 77.72,
+   "f_from": 1841,
+   "f_to": 1913,
+   "plate_top": 663,
+   "words": [
+    {
+     "w": "That",
+     "f_from": 1841,
+     "f_to": 1847
+    },
+    {
+     "w": "feeling",
+     "f_from": 1847,
+     "f_to": 1860
+    },
+    {
+     "w": "of",
+     "f_from": 1860,
+     "f_to": 1868
+    },
+    {
+     "w": "connection",
+     "f_from": 1868,
+     "f_to": 1882
+    },
+    {
+     "w": "between",
+     "f_from": 1882,
+     "f_to": 1893
+    },
+    {
+     "w": "you",
+     "f_from": 1893,
+     "f_to": 1905
+    },
+    {
+     "w": "and",
+     "f_from": 1905,
+     "f_to": 1913
+    }
+   ]
+  },
+  {
+   "text": "the person that you're watching.",
+   "t0": 77.72,
+   "t1": 79.22,
+   "f_from": 1913,
+   "f_to": 1949,
+   "plate_top": 663,
+   "words": [
+    {
+     "w": "the",
+     "f_from": 1913,
+     "f_to": 1917
+    },
+    {
+     "w": "person",
+     "f_from": 1917,
+     "f_to": 1926
+    },
+    {
+     "w": "that",
+     "f_from": 1926,
+     "f_to": 1932
+    },
+    {
+     "w": "you're",
+     "f_from": 1932,
+     "f_to": 1937
+    },
+    {
+     "w": "watching.",
+     "f_from": 1937,
+     "f_to": 1949
+    }
+   ]
+  },
+  {
+   "text": "That feeling of we are friends.",
+   "t0": 79.46,
+   "t1": 82.28,
+   "f_from": 1955,
+   "f_to": 2023,
+   "plate_top": 663,
+   "words": [
+    {
+     "w": "That",
+     "f_from": 1955,
+     "f_to": 1960
+    },
+    {
+     "w": "feeling",
+     "f_from": 1960,
+     "f_to": 1975
+    },
+    {
+     "w": "of",
+     "f_from": 1975,
+     "f_to": 1987
+    },
+    {
+     "w": "we",
+     "f_from": 1987,
+     "f_to": 1998
+    },
+    {
+     "w": "are",
+     "f_from": 1998,
+     "f_to": 2008
+    },
+    {
+     "w": "friends.",
+     "f_from": 2008,
+     "f_to": 2023
+    }
+   ]
+  },
+  {
+   "text": "But how can you be friends if",
+   "t0": 82.82,
+   "t1": 84.52,
+   "f_from": 2036,
+   "f_to": 2076,
+   "plate_top": 663,
+   "words": [
+    {
+     "w": "But",
+     "f_from": 2036,
+     "f_to": 2042
+    },
+    {
+     "w": "how",
+     "f_from": 2042,
+     "f_to": 2046
+    },
+    {
+     "w": "can",
+     "f_from": 2046,
+     "f_to": 2050
+    },
+    {
+     "w": "you",
+     "f_from": 2050,
+     "f_to": 2052
+    },
+    {
+     "w": "be",
+     "f_from": 2052,
+     "f_to": 2055
+    },
+    {
+     "w": "friends",
+     "f_from": 2055,
+     "f_to": 2065
+    },
+    {
+     "w": "if",
+     "f_from": 2065,
+     "f_to": 2076
+    }
+   ]
+  },
+  {
+   "text": "we barely hang out?",
+   "t0": 84.52,
+   "t1": 85.72,
+   "f_from": 2076,
+   "f_to": 2105,
+   "plate_top": 663,
+   "words": [
+    {
+     "w": "we",
+     "f_from": 2076,
+     "f_to": 2080
+    },
+    {
+     "w": "barely",
+     "f_from": 2080,
+     "f_to": 2090
+    },
+    {
+     "w": "hang",
+     "f_from": 2090,
+     "f_to": 2099
+    },
+    {
+     "w": "out?",
+     "f_from": 2099,
+     "f_to": 2105
+    }
+   ]
+  }
+ ],
+ "end_card": {
+  "from": 2112,
+  "dur": 72,
+  "line": "But how can you be friends if we barely hang out?",
+  "handle": null,
+  "note": "transcript-only closer (D7); no owner handle provided"
+ },
+ "fade_to_black": {
+  "start": 2090,
+  "end": 2108
+ },
+ "music": {
+  "track": "Wallpaper - Kevin MacLeod (incompetech.com), CC BY 4.0",
+  "file": "cand2_wallpaper.mp3",
+  "license": "CC-BY 4.0 (R1 source)",
+  "tier": "R1",
+  "usage_intent": "multi (PREF-UI Q1=4 default)",
+  "tone": "edu/tech -> subtle bed allowed (D6)",
+  "base_db": -26.0,
+  "duck_db": -32.0,
+  "duck_window": "speech (word-ts envelope, 160ms ramps)",
+  "emotion_drop_db": -33.0,
+  "emotion_from_comp": 1622,
+  "hits": [
+   {
+    "comp": 2,
+    "kind": "soft-hit",
+    "note": "cold-open plate entrance"
+   },
+   {
+    "comp": 164,
+    "kind": "hit",
+    "note": "phone-reveal in body (screen-demo)"
+   },
+   {
+    "comp": 2112,
+    "kind": "hit+swell",
+    "note": "end card"
+   }
+  ],
+  "fade_out_s": 1.2,
+  "end_from_comp": 2112,
+  "room_tone": "preserved (no gating; measured -26..-33 dBFS gaps)",
+  "note": "M8-P1/P2 segment map: hook HIT -> bed -26 ducked -32 under speech -> -33 from emotional turn -> end swell+HIT+fade"
+ },
+ "g1": {
+  "video": {
+   "frames": 2061,
+   "fps": 23.976,
+   "w": 720,
+   "h": 1280,
+   "duration_s": 85.96,
+   "flow_mean_px_f": 0.07,
+   "flow_p90_px_f": 0.07,
+   "bg_top_band_mean_px_f": 0.0,
+   "jitter_std_px_f": 0.69
+  },
+  "framing": {
+   "n_face_frames": 641,
+   "head_top_median": 0.361,
+   "chin_median": 0.485,
+   "chin_p95": 0.498,
+   "face_w_median": 0.222,
+   "note": "haar cascade on full-res; cap+glasses subject; known haar mask-face bias -> visual review crops shipped if plates overlap"
+  },
+  "diarization": {
+   "n_speech_segments_analyzed": 34,
+   "f0_median_range_hz": [
+    118.6,
+    272.5
+   ],
+   "f0_median_spread_hz": 27.6,
+   "verdict": "MULTI? check"
+  },
+  "diarization_verdict": "SINGLE SPEAKER (one subject on camera, single static take; f0 spread 27.6Hz = expressive prosody, not a second speaker)",
+  "ambient": {
+   "gap_rms_dbfs": "-26..-33 (true gaps); -3.9dB raw metric polluted by breaths/handling",
+   "rumble_frac": 0.07
+  },
+  "tone": "educational/tech commentary (algorithm mechanics, platform comparison); emotional final 20s",
+  "G2_fit": {
+   "v57-tech-screendemo": {
+    "fit": 9.2,
+    "reason": "static tripod 0.07px/f + edu/tech tone + hero prop with screen-demo window 4.8-12.6s + gesture moments -> exact F21 grammar"
+   },
+   "v37-clean": {
+    "fit": 7.5,
+    "reason": "clean plates work, but no screen/gesture modules"
+   },
+   "F19-raw": {
+    "fit": 6.0,
+    "reason": "footage-first works; walk grammar has nothing to hold (static tripod)"
+   },
+   "v47-volt": {
+    "fit": 3.0,
+    "reason": "promo-gate fails (no promo lexicon)"
+   },
+   "v56-event": {
+    "fit": 2.0,
+    "reason": "multi-cam grammar, single take here"
+   },
+   "v39/v36/v43": {
+    "fit": 1.5,
+    "reason": "no music-driven/product/pixel material"
+   }
+  },
+  "G3": "owner pre-selected option 7 (tech/screen-demo) in the phase order; PREF-UI sent (msg 1007) with default 7; AUTO fallback = same",
+  "variant_B": "NOT built: transcript contains no numbers/specs (only referential 'one video / another one'); R6-V1 auto rule requires extractable stats - logged"
+ },
+ "pref_ui": {
+  "msg": 1007,
+  "answers": "AUTO defaults applied (no reply possible mid-run; owner eyeball FINAL can override): Q1=4 (inherit multi/strictest), Q2=7 tech/screen-demo (phase order + best fit 9.2), Q3=2 subtle bed, Q4=1 as-heard",
+  "r1_flag_msg": 1008
+ },
+ "label": "PHASE 58 v57.1 - creative pass on v57 tech master (C1-C7): zoom grammar + card drops + section transitions + PL9 end-card auto-fit; D1/D2/captions/audio untouched",
+ "creative": {
+  "anchor": [
+   366.0,
+   637.4
+  ],
+  "chin": 637.4,
+  "sections": [
+   {
+    "id": "HOOK",
+    "from": 0,
+    "to": 48,
+    "drift": 1.05,
+    "pan": 0
+   },
+   {
+    "id": "S1",
+    "from": 48,
+    "to": 164,
+    "drift": 1.06,
+    "pan": -1
+   },
+   {
+    "id": "DEMO",
+    "from": 164,
+    "to": 351,
+    "drift": 1.0,
+    "pan": 0
+   },
+   {
+    "id": "S2",
+    "from": 351,
+    "to": 770,
+    "drift": 1.08,
+    "pan": 1
+   },
+   {
+    "id": "S3",
+    "from": 770,
+    "to": 931,
+    "drift": 1.06,
+    "pan": -1
+   },
+   {
+    "id": "S4",
+    "from": 931,
+    "to": 1264,
+    "drift": 1.07,
+    "pan": 1
+   },
+   {
+    "id": "S5",
+    "from": 1264,
+    "to": 1623,
+    "drift": 1.07,
+    "pan": -1
+   },
+   {
+    "id": "S6",
+    "from": 1623,
+    "to": 2110,
+    "drift": 1.09,
+    "pan": 1
+   }
+  ],
+  "drift_ramp_f": 120,
+  "pan_amp": 8.0,
+  "max_total_scale": 1.2,
+  "punches": [
+   {
+    "word": "love",
+    "at": 290,
+    "word_to": 299,
+    "peak": 0.14,
+    "in_f": 6,
+    "decay_f": 30
+   },
+   {
+    "word": "stopped",
+    "at": 377,
+    "word_to": 390,
+    "peak": 0.16,
+    "in_f": 6,
+    "decay_f": 30
+   },
+   {
+    "word": "lower",
+    "at": 599,
+    "word_to": 610,
+    "peak": 0.12,
+    "in_f": 6,
+    "decay_f": 30
+   },
+   {
+    "word": "less",
+    "at": 1012,
+    "word_to": 1020,
+    "peak": 0.14,
+    "in_f": 6,
+    "decay_f": 30
+   },
+   {
+    "word": "every",
+    "at": 1085,
+    "word_to": 1099,
+    "peak": 0.14,
+    "in_f": 6,
+    "decay_f": 30
+   },
+   {
+    "word": "multiple",
+    "at": 1142,
+    "word_to": 1156,
+    "peak": 0.16,
+    "in_f": 6,
+    "decay_f": 30
+   },
+   {
+    "word": "magical",
+    "at": 1812,
+    "word_to": 1828,
+    "peak": 0.16,
+    "in_f": 6,
+    "decay_f": 30
+   },
+   {
+    "word": "connection",
+    "at": 1868,
+    "word_to": 1882,
+    "peak": 0.12,
+    "in_f": 6,
+    "decay_f": 30
+   },
+   {
+    "word": "friends",
+    "at": 2008,
+    "word_to": 2023,
+    "peak": 0.16,
+    "in_f": 6,
+    "decay_f": 30
+   },
+   {
+    "word": "barely",
+    "at": 2080,
+    "word_to": 2090,
+    "peak": 0.18,
+    "in_f": 6,
+    "decay_f": 30
+   }
+  ],
+  "cards": [
+   {
+    "id": "CARD1",
+    "text": "STOPPED RECOMMENDING",
+    "from": 418,
+    "to": 494,
+    "fit": {
+     "lines": [
+      "STOPPED",
+      "RECOMMENDING"
+     ],
+     "size": 22,
+     "w": 185,
+     "h": 61
+    },
+    "side": "R",
+    "bbox": [
+     475,
+     478,
+     696,
+     569
+    ],
+    "tilt": -2.5,
+    "probe": {
+     "bright": false,
+     "face": null
+    },
+    "clash_note": "",
+    "zoom_note": "",
+    "s_max": 1.08
+   },
+   {
+    "id": "CARD2",
+    "text": "VIEWS MUCH LOWER",
+    "from": 580,
+    "to": 650,
+    "fit": {
+     "lines": [
+      "VIEWS MUCH",
+      "LOWER"
+     ],
+     "size": 26,
+     "w": 171,
+     "h": 71
+    },
+    "side": "R",
+    "bbox": [
+     489,
+     478,
+     696,
+     579
+    ],
+    "tilt": -2.5,
+    "probe": {
+     "bright": false,
+     "face": [
+      302,
+      462,
+      160,
+      160
+     ]
+    },
+    "clash_note": "",
+    "zoom_note": "",
+    "s_max": 1.2
+   },
+   {
+    "id": "CARD3",
+    "text": "EVERY SINGLE DAY",
+    "from": 1067,
+    "to": 1178,
+    "fit": {
+     "lines": [
+      "EVERY",
+      "SINGLE DAY"
+     ],
+     "size": 26,
+     "w": 152,
+     "h": 71
+    },
+    "side": "R",
+    "bbox": [
+     508,
+     478,
+     696,
+     579
+    ],
+    "tilt": -2.5,
+    "probe": {
+     "bright": false,
+     "face": [
+      270,
+      450,
+      170,
+      170
+     ]
+    },
+    "clash_note": "",
+    "zoom_note": "",
+    "s_max": 1.2
+   },
+   {
+    "id": "CARD4",
+    "text": "FEELING OF CONNECTION",
+    "from": 1845,
+    "to": 1950,
+    "fit": {
+     "lines": [
+      "FEELING OF",
+      "CONNECTION"
+     ],
+     "size": 26,
+     "w": 176,
+     "h": 71
+    },
+    "side": "R",
+    "bbox": [
+     484,
+     478,
+     696,
+     579
+    ],
+    "tilt": -2.5,
+    "probe": {
+     "bright": false,
+     "face": null
+    },
+    "clash_note": "",
+    "zoom_note": "",
+    "s_max": 1.2
+   }
+  ],
+  "transitions": [
+   {
+    "type": "mask_wipe",
+    "from": 164,
+    "dur": 8,
+    "dir": 1,
+    "note": "phone screen crosses frame at demo enter"
+   },
+   {
+    "type": "mask_wipe",
+    "from": 351,
+    "dur": 8,
+    "dir": -1,
+    "note": "phone screen crosses frame at demo exit"
+   },
+   {
+    "type": "blur_dip",
+    "from": 770,
+    "dur": 7,
+    "note": "S2->S3"
+   },
+   {
+    "type": "whip",
+    "from": 931,
+    "dur": 6,
+    "dir": -1,
+    "note": "S3->S4, scale-compensated"
+   },
+   {
+    "type": "blur_dip",
+    "from": 1264,
+    "dur": 7,
+    "note": "S4->S5"
+   },
+   {
+    "type": "whip",
+    "from": 1623,
+    "dur": 6,
+    "dir": 1,
+    "note": "S5->S6 emotional turn, scale-compensated"
+   }
+  ],
+  "end_fit": {
+   "mode": "single",
+   "size": 26,
+   "lines": [
+    "But how can you be friends if we barely hang out?"
+   ],
+   "tw": 634.2,
+   "limit": 664
+  },
+  "events": [
+   {
+    "f": 0,
+    "type": "hook_plate",
+    "note": "cold open plate (kept)"
+   },
+   {
+    "f": 48,
+    "type": "zoom_reset",
+    "note": "S1"
+   },
+   {
+    "f": 164,
+    "type": "zoom_reset",
+    "note": "DEMO"
+   },
+   {
+    "f": 164,
+    "type": "transition_mask_wipe",
+    "note": "phone screen crosses frame at demo enter"
+   },
+   {
+    "f": 164,
+    "type": "screen_insert",
+    "note": "D1 body window (kept)"
+   },
+   {
+    "f": 213,
+    "type": "callout_tape",
+    "note": "MAY 19, 2026 tape (kept)"
+   },
+   {
+    "f": 290,
+    "type": "snap_punch",
+    "note": "love"
+   },
+   {
+    "f": 351,
+    "type": "zoom_reset",
+    "note": "S2"
+   },
+   {
+    "f": 351,
+    "type": "transition_mask_wipe",
+    "note": "phone screen crosses frame at demo exit"
+   },
+   {
+    "f": 377,
+    "type": "snap_punch",
+    "note": "stopped"
+   },
+   {
+    "f": 418,
+    "type": "card_drop",
+    "note": "STOPPED RECOMMENDING"
+   },
+   {
+    "f": 499,
+    "type": "gesture_graphic",
+    "note": "W1 VIEWS (kept)"
+   },
+   {
+    "f": 580,
+    "type": "card_drop",
+    "note": "VIEWS MUCH LOWER"
+   },
+   {
+    "f": 599,
+    "type": "snap_punch",
+    "note": "lower"
+   },
+   {
+    "f": 770,
+    "type": "zoom_reset",
+    "note": "S3"
+   },
+   {
+    "f": 770,
+    "type": "transition_blur_dip",
+    "note": "S2->S3"
+   },
+   {
+    "f": 854,
+    "type": "gesture_graphic",
+    "note": "W2 WILL STOP/START GOING (kept)"
+   },
+   {
+    "f": 931,
+    "type": "zoom_reset",
+    "note": "S4"
+   },
+   {
+    "f": 931,
+    "type": "transition_whip",
+    "note": "S3->S4, scale-compensated"
+   },
+   {
+    "f": 1012,
+    "type": "snap_punch",
+    "note": "less"
+   },
+   {
+    "f": 1067,
+    "type": "card_drop",
+    "note": "EVERY SINGLE DAY"
+   },
+   {
+    "f": 1085,
+    "type": "snap_punch",
+    "note": "every"
+   },
+   {
+    "f": 1142,
+    "type": "snap_punch",
+    "note": "multiple"
+   },
+   {
+    "f": 1264,
+    "type": "zoom_reset",
+    "note": "S5"
+   },
+   {
+    "f": 1264,
+    "type": "transition_blur_dip",
+    "note": "S4->S5"
+   },
+   {
+    "f": 1623,
+    "type": "zoom_reset",
+    "note": "S6"
+   },
+   {
+    "f": 1623,
+    "type": "transition_whip",
+    "note": "S5->S6 emotional turn, scale-compensated"
+   },
+   {
+    "f": 1812,
+    "type": "snap_punch",
+    "note": "magical"
+   },
+   {
+    "f": 1845,
+    "type": "card_drop",
+    "note": "FEELING OF CONNECTION"
+   },
+   {
+    "f": 1868,
+    "type": "snap_punch",
+    "note": "connection"
+   },
+   {
+    "f": 2008,
+    "type": "snap_punch",
+    "note": "friends"
+   },
+   {
+    "f": 2080,
+    "type": "snap_punch",
+    "note": "barely"
+   },
+   {
+    "f": 2112,
+    "type": "end_card",
+    "note": "P5 auto-fit end card"
+   }
+  ],
+  "events_per_min": 21.76,
+  "events_quota": 12,
+  "lip_sync_lock": "audio is the untouched v57 mix -> NO cuts/speed ramps; all events are transforms/overlays (logged)",
+  "kept_untouched": [
+   "D1 insert windows+matrix3d+quad",
+   "tape",
+   "D2 W1/W2 gesture lines",
+   "captions",
+   "hook plate",
+   "music map",
+   "mix57_final.wav"
+  ]
+ }
+}

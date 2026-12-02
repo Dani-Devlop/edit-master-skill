@@ -1,0 +1,20 @@
+{
+  "name": "p58-techdemo-creative",
+  "version": "1.0.0",
+  "private": true,
+  "description": "PHASE 58 v57.1 creative pass on the v57 tech/screen-demo master (C1-C7 protocol: zoom grammar, card drops, section transitions, PL9 end-card auto-fit; D1/D2/captions/audio verbatim from v57)",
+  "scripts": {
+    "render": "remotion render"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.547",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.547"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.32",
+    "@types/react-dom": "^18.3.7",
+    "typescript": "5.5"
+  }
+}

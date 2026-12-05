@@ -107,3 +107,14 @@
 - **Fade-out before loop reveal** — the loop-reveal overlay must be a SIBLING of the
   faded outro root, never nested inside it (opacity multiplication kills the reveal and
   the last frame goes black: seam MAD 106 vs limit 2).
+
+
+## PROVEN_RECIPE pre-process step (permanent from PHASE 60)
+
+Before any edit: (1) T0 recon = ffprobe + quick ASR (z-ai asr, <=30s chunks) +
+D0 grade scan + shot inventory flags (FORMAT BANK F-B3) -> ONE ask-user call
+within 10 min; (2) full whisper word-ts ASR; (3) grade rescue on source clips;
+(4) EDL with C1-C7 + Murch ideas_log; (5) Remotion render chunks -> concat;
+(6) audio chain + two-pass -14 LUFS; (7) mux post-AAC loudness check; (8) asserts
++ mog 6/6 + critic + FIT; (9) NIT-PICK sheet + outputs/ archive; (10) separate
+final report + ROTATE reminder.

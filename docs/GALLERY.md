@@ -338,3 +338,27 @@ keyframes each, no internal labels. Captons: "Test Edit Skill — preset <genre>
   transitions used: mask-wipe x2, whip x2, blur-dip x2. SIFT+RANSAC scale probes 8/8
   (haar face-width ratio retired as noisy). Assert 19/19, mog 6/6, critic mechanics 9 /
   FIT 9, guard [v57|v57.1]. Evidence: `download/v57.1_evidence/`.
+
+
+## PHASE 60 — v60 YT-podcast edit (2026-12-05)
+
+- **v60** (64.03s = 1919f, 720x1280@29.97, two-speaker studio podcast, PodMic set):
+  66f cold open on the strongest spoken line ("there's no skill involved, it's luck")
+  + topic plate SKIING OR SNOWBOARDING? (transcript-derived), whip into the 58.8s
+  body: per-shot chin-anchored drift zoom 1.0->1.07, 4 accent-word snap punches
+  (daunting / scary / best / luck), 5 verbatim note cards (NOT MY SPEED / A BIT SCARY /
+  JUST LUCK / BEST IN THE WORLD / WE RECOMMEND IT), 3 chapter cards (TEEN SKI TRIES /
+  SKILL VS LUCK / SO MUCH FUN) with whip + blur-dip + luma-wipe transitions, 0.85x
+  video-only ramp on the 19.0s laugh burst (lip-sync lock), karaoke captions exactly
+  as spoken on dark rounded plates, zoom-through into a black closing line + loop
+  flash. GRADE-RESCUE first live run: D0 fired ONE trigger (warm WB cast R-B +0.30);
+  background-anchored WB per shot + gentle normalize + vibrance, skin-capped
+  (shift <=2, no new clipping, plate contrast 5.38:1); G1 skipped honestly (contrast
+  healthy). Music 'Carefree' Kevin MacLeod CC-BY 4.0 as intro/outro bed only; laughs
+  and room tone untouched. **I=-14.5 LUFS TP=-1.7 post-AAC (measured)**. Assert 14/14,
+  mog 6/6 (corner flag resolved as studio table shadow, master-vs-source compared),
+  blind critic 8.88/10, creativity 24.4 events/min, ideas_log 6 beats x 6 Murch-scored
+  candidates. Evidence: `download/v60_yt_podcast/` (nitpick_sheet60.jpg +
+  grade_before_after.jpg + contact_sheet60.jpg + manifests/). Archived:
+  `outputs/v60_yt_podcast_master.mp4` (A1-A6 INDEX row, L0, sha
+  bd3e1a63...073704). Ask-user: 5/5 answered in one call, 0 defaulted.

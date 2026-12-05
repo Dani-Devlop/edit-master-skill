@@ -10,6 +10,11 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 Nothing yet. Changes land here before the next tag.
 
+### Added
+
+- Phase 60: `outputs/` archive (A1-A6 permanent) + v60 YT-podcast master migration (INDEX row with sha256, push NO-CI verified).
+- Phase 60: GRADE-RESCUE D0+G1-G10 permanent module, PROVEN_RECIPE pre-process step, ASK-USER TIMING T0-T6, FORMAT BANK 36 (`docs/FORMAT_BANK_36.md`), GENRE_INDEX per-genre look trims + L0 archive note, GALLERY/HISTORY Phase 60 entries.
+
 ## [1.0.0] - 2026-11-19
 
 First release: the complete skill, templates, worked examples, test

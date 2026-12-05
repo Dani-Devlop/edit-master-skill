@@ -149,3 +149,23 @@ evidence-crop tooling only; Remotion failure → log + fix + retry once, then BL
   zoom map; assert 19/19 PASS; mog 6/6; critic mechanics 9 / FIT 9; loudness identical
   to v57 (-14.3 / -1.6 post-AAC, audio stream-copied). Guard [v57|v57.1]. Evidence:
   `download/v57.1_evidence/`. Render source mirrored to `components/p58-render/`.
+
+
+### Per-genre look trims (registered from PHASE 60, GRADE-RESCUE G10)
+
+- **podcast / interview**: warm-neutral grade trim (R-B target +0.10), dark rounded
+  caption plates, single warm accent, bed intro/outro default.
+- **mv / performance / artist-reel**: format bank 36 (propose 3 fits per beat);
+  F-B4 flash cap (<3 flashes/sec); F-B5 beat sync (librosa onsets logged).
+- **tech / screen-demo**: existing tech look (option 7) unchanged.
+- **car**: dark-neon blacks 8-12 IRE. **raw-walk**: natural autumn.
+
+### outputs/ archive = source ladder L0 (registered from PHASE 60-R3, A1-A6)
+
+- Every shipped master lands in `outputs/` with an INDEX row {file, sha256, date,
+  genre preset, variant, loudness, TG msg id, source ref, owner verdict}; the row is
+  the L0 rung of the source ladder (local `download/` dirs are working copies, the
+  archive is what survives FIFO). Loudness/variant metadata travels in the row so any
+  past master can be re-served as a style reference without re-measuring. Cap 4 FIFO;
+  >95MB masters get a crf21 720p archive copy (A3). First row: v60_yt_podcast_master.mp4
+  (2026-12-05, v37-clean podcast, A, -14.5/-1.7, TG 1051, PENDING).

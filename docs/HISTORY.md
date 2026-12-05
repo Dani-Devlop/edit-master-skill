@@ -416,3 +416,27 @@ caught the fade-over-black), with a <Freeze> tail for past-source frames.
   EDL `scripts/p57/out/event571_edl.json`; render source mirrored to
   `components/p58-render/`; preset `presets/v57_techdemo_baseline.json`
   (+creative_pass_v571). Telegram LIVE delivery + SEPARATE final report; push NO-CI.
+
+
+## PHASE 60 (2026-12-05) — v60 YT-podcast two-speaker edit + GRADE-RESCUE + outputs/ archive
+- Lesson: ASK-USER TIMING works — recon FIRST (ffprobe + 2-chunk quick ASR + D0 scan +
+  shot inventory), then ONE ask-user block within 10 minutes: all 5 answers came back
+  explicit, 0 defaulted. A second ask is permanently banned; late replies become
+  v-next micro-fixes.
+- Lesson: grade the SOURCE CLIPS first, composite graphics after — background-anchored
+  exact WB gains feedback-tuned on single frames beat a global guessed gain (skin hue
+  shift <=2 achieved, target cast hit +/-0.03). Percentile normalize must SKIP honestly
+  when contrast is healthy — identity is a valid, logged outcome.
+- Lesson: mog flags can be real-world texture, not render bugs — the v60 corner flag was
+  a studio table shadow; compare master-vs-source crops before "fixing" anything.
+- Lesson: P7 stock inserts — when the sources are unreachable from the sandbox, ship 0
+  inserts and log the unspent budget; never fabricate assets.
+- Lesson: speech-led podcast audio — bed ONLY intro/outro, laughs and room tone kept
+  full; the 0.85x laugh ramp is video-only or lips desync (lip-sync lock class).
+- Lesson: outputs/ archive (A1-A6) — INDEX row needs sha256 + TG msg id + PENDING
+  verdict until the owner eyeball; cap 4 FIFO; >95MB triggers the 720p crf21 archive
+  copy. Push verify = remote HEAD match + NO-CI (zero workflow files) + badge audit
+  (0 Unverified) + secret scan clean.
+- Lesson: a dead GH token (401) must not stall the pipeline — stage registrations in
+  scripts/pXX/repo_registration/ and ship them with the next valid token (this run).
+- ROTATE tokens after session (standing rule).

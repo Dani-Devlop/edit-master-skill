@@ -1617,3 +1617,84 @@ rights rules). Registered on the v57.1 tech-demo creative pass (EDIT: v57.1 = v5
   (+/-5-6%) and haar misses cap+glasses speakers 6/8 times; measure zoom grammar with
   SIFT + RANSAC similarity scale between master and source at mapped frames (v57.1: 8/8
   probes matched the baked zoom map, drift/punch/reset all measured on content).
+
+
+## PHASE 60 baseline (2026-12-05) — OUTPUTS ARCHIVE A1-A6 + GRADE-RESCUE D0+G1-G10 + FORMAT BANK 36 (all permanent)
+
+### OUTPUTS ARCHIVE (A1-A6, permanent from PHASE 60-R3)
+- **A1 INDEX**: every shipped master is archived in `outputs/` with an INDEX.md row
+  {file, sha256, date, genre preset, variant, loudness, TG msg id, source ref, owner
+  verdict}; verdict starts PENDING until the owner eyeball decides. outputs/ archive =
+  source ladder L0 (oldest surviving tier; per-phase `download/` dirs are working
+  copies). Never fabricate an outputs/ entry — a row exists only for a real shipped
+  file with a real sha.
+- **A2 FIFO cap 4**: when outputs/ holds more than 4 videos, git rm the oldest per the
+  ladder and log the removal in the report.
+- **A3 size check**: master >95MB at archive time -> encode a crf21 720p archive copy
+  (<=90MB target) and log the re-encode honestly; at or below the threshold archive the
+  master as-is.
+- **A4 push verify**: after every outputs/ push — remote HEAD == local HEAD; NO CI run
+  triggered (repo carries zero workflow files; latest historical run stays 2026-11-29);
+  badge audit 0 Unverified; secret scan over all tracked files clean.
+- **A5 report**: Telegram report with outputs/ tree + INDEX row + sha256 + push status.
+- **A6 ROTATE reminder**: standing one-line reminder in the report (GitHub + Telegram
+  tokens).
+
+### ASK-USER TIMING (T0-T6, permanent from PHASE 60)
+- **T0** quick recon <=6min: ffprobe + 2-chunk quick ASR + D0 grade scan + F-B3 shot
+  inventory. **T1** ONE ask-user call <=10min into the session — every question in a
+  single block; a second ask is permanently banned. **T2** the first Telegram report
+  declares the 10-minute wait. **T3** during the wait only non-blocking prep. **T4**
+  window lapse -> proceed on defaults and log every defaulted field. **T5** after the
+  decision never re-ask. **T6** late replies become v-next micro-fixes.
+
+### GRADE-RESCUE / QUALITY PASS (D0 + G1-G10, permanent from PHASE 60-R4, live on v60)
+
+Auto-detect at T0 per shot; applies to ALL genres. Ref = owner IG reel
+torsten.roscoe before/after (screenshot fallback logged honestly).
+
+- **D0 DETECT** at T0 per shot: contrast RMS, mean chroma/saturation, black-point
+  lift (milky shadows), highlight clipping %, noise sigma, sharpness (Laplacian
+  var), WB cast (bright-background R-B). Trigger thresholds: rms<32, bp>24,
+  clip>1%, sharp<80, noise>12, |R-B|>0.14. Log metrics + trigger in
+  grade_manifest.json. Owner override via Remarks: force / keep raw.
+- **G1** per-shot black/white normalize (0.5/99.5 percentiles) — SKIP when D0
+  contrast healthy (identity, logged) — no new clipping.
+- **G2** gentle S-curve contrast (midtone slope <=1.15; eq contrast 1.05 default).
+- **G3** vibrance: boost desaturated more, cap saturated — no neon (0.05-0.16 dose).
+- **G4** WB correction per shot: bright-background-anchored exact channel gains
+  toward genre target cast; feedback-tune on single frames until |err|<=0.03.
+- **G5** SKIN PROTECT: gain clamp +-0.18; vibrance feedback retry (0.10 -> 0.05)
+  if skin hue shift > 5 (OpenCV hue steps).
+- **G6** light denoise ONLY if noise high; else keep character (grain <=0.06 option).
+- **G7** subtle sharpen ONLY if soft; never ringing.
+- **G8** highlight soft-clip rolloff (sky/lamps).
+- **G9** SHOT MATCH: multi-cam/multi-shot -> match per-shot bg stats to hero shot
+  or genre look target (critical for 2-cam podcast).
+- **G10** GENRE LOOK TRIM: podcast warm-neutral (target R-B ~ +0.10); volt
+  bright-clean; car dark-neon blacks 8-12 IRE; raw-walk natural autumn. Trim only,
+  no LUT.
+
+ORDER: grade SOURCE CLIPS FIRST, then composite graphics on graded footage
+(plates/accents keep locked hex). EVIDENCE: before|after split sheet (same frames)
++ metrics table; in-video wipe only if owner asks. ASSERT: skin hue shift <=5;
+clipping not increased; sharpness not decreased (>=0.92x); plate contrast >=4.5:1;
+accent hex locked. grade_manifest.json ships with music_manifest.
+Worked example (v60): D0 fired ONE trigger (warm WB cast R-B +0.30, all other
+metrics healthy); G4 background-anchored gains feedback-tuned to cast +0.10,
+skin hue shift <=2, no new clipping, plate contrast 5.38:1; G1 skipped honestly.
+
+### PROVEN_RECIPE pre-process step (permanent from PHASE 60)
+
+Before any edit: (1) T0 recon = ffprobe + quick ASR (z-ai asr, <=30s chunks) +
+D0 grade scan + shot inventory flags (FORMAT BANK F-B3) -> ONE ask-user call
+within 10 min; (2) full whisper word-ts ASR; (3) grade rescue on source clips;
+(4) EDL with C1-C7 + Murch ideas_log; (5) Remotion render chunks -> concat;
+(6) audio chain + two-pass -14 LUFS; (7) mux post-AAC loudness check; (8) asserts
++ mog 6/6 + critic + FIT; (9) NIT-PICK sheet + outputs/ archive; (10) separate
+final report + ROTATE reminder.
+
+### FORMAT BANK 36 (permanent from PHASE 60-R4)
+
+See docs/FORMAT_BANK_36.md (F-B1..F-B6). Joins the C5 pool for MV/performance/
+artist-reel genres; safety cap + beat-sync logging mandatory.

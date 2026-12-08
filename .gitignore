@@ -1,43 +1,6 @@
-# Secrets and environment - NEVER commit these
-.env
-.env.*
-*.env
-!.env.example
 
-# Keys and credentials
-*.pem
-*.key
-secrets/
-credentials*
-
-# OS noise
-.DS_Store
-Thumbs.db
-
-# Editor noise
-.idea/
-.vscode/
-*.swp
-
-# Logs and caches
-*.log
-__pycache__/
-.cache/
-out/
-render/
-
-# Raw test footage stays local (100+ MB); only sources.txt + test-results/ are committed
-raw_videos/
-
-# Phase TEMP/render hygiene - work outputs live in /tmp/ems-work/<run>/
-/ems-tmp/
-*.bak
-
-# PHASE 43 render project: local-only heavy assets (fonts/sfx/media/node_modules stay local)
-components/p43-render/node_modules/
-components/p43-render/public/media/
-components/p43-render/public/fonts/
-components/p43-render/public/sfx/
-components/p43-render/public/avatar.png
-components/p43-render/public/noise.png
-components/p43-render/out/
+# PHASE 64 (owner directive): rendered videos/.blend/rejected artifacts stay LOCAL ONLY - never in GitHub
+outputs/
+export/
+rejected/
+*.blend1

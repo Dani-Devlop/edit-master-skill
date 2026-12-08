@@ -42,3 +42,16 @@ nothing integrated into p37-render or p39 render path (M3 additive-only).
   grid, 2.5D push/pull/pan camera, whip-blur transitions, film SFX placement).
 - New additive render path `components/p41-car-render/` (car/product genre);
   p37-render + p39-render untouched (M3).
+
+
+# Phase 63 B3 — Blender MCP layer adoption (additive, engine lock intact)
+
+| repo | grade | license | adopted | denied/dropped |
+|------|-------|---------|---------|----------------|
+| ahujasid/blender-mcp (pip blender-mcp 2.0.0, "renamed to mcp-for-blender") | A- | MIT (LICENSE + LICENSE-MIT verified) | addon.py socket server (localhost:8765) + src/ MCP stdio server; driven ONLY via execute_code/get_scene_info over the local socket | PolyHaven asset-fetch helpers NEVER invoked (network surface logged in ADOPTION-NOTE); Docker/installers skipped |
+| arjun988/blender-skills | A | MIT (verified LICENSE) | 94-skill reference pack banked wholesale (docs/decision trees; blender-director routing + camera-cinematography/rendering specs used for F23.1 move construction) | none (zero executable network code) |
+
+Grade method: our own C7 adoption rubric (zhuyansen/agentskillshub requested by the
+directive is UNREACHABLE from this sandbox — repo not found without auth; logged REF-ONLY
+per PL7 honesty). Blender 4.3.2 = blender.org tarball (B1 fallback path; apt candidate
+existed but sandbox has no root). License-log: both repos MIT verified.

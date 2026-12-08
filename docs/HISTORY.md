@@ -440,3 +440,25 @@ caught the fade-over-black), with a <Freeze> tail for past-source frames.
 - Lesson: a dead GH token (401) must not stall the pipeline — stage registrations in
   scripts/pXX/repo_registration/ and ship them with the next valid token (this run).
 - ROTATE tokens after session (standing rule).
+
+
+## PHASE 63 (2026-12-08) — F23 Blender MCP optional 3D layer + v60-hybrid rebuild
+- Lesson: the mcp-for-blender addon REFUSES `blender -b` (its guard is right: timers do not
+  keep background Blender alive in 4.3) — run Blender under Xvfb and drive the addon socket
+  (JSON, execute_code) from our own client. pip blender-mcp 2.0.0 = the renamed
+  mcp-for-blender package; the GitHub repo is ahujasid/blender-mcp.
+- Lesson: rembg's default bria-rmbg-2.0 (1.02GB) OOMs a 4GB sandbox — u2netp session works
+  for person mattes (46-61% coverage) at a fraction of the RAM.
+- Lesson: honest F23 fidelity — a single-frame source cannot support a 180-360° orbit
+  (plane edges); ship a ±28° arc with real parallax and LOG the deviation. Dolly-zoom
+  vertigo works honestly on layered planes: lock subject size (focal compensation) and the
+  background compresses for real.
+- Lesson: Blender windows must live in NON-SPEECH windows (laugh burst, post-speech tail);
+  a frozen-frame camera move over a talking mouth is a lip-sync violation (v60's ramp slot
+  was exactly the right place for the vertigo).
+- Lesson: N3 grade extension on an already-graded base needs a G8 highlight shoulder or the
+  clip assert fails (S-curve pushes highlights over 250). ffmpeg curves+vibrance passes the
+  same asserts ~10x faster than per-frame numpy.
+- Lesson: chapter/transition events must be RE-ANCHORED when transition frames move (N4) —
+  a uniform +27 shift silently desyncs event anchors from the re-timed chapters.
+- ROTATE tokens after session (standing rule).

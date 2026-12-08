@@ -362,3 +362,21 @@ keyframes each, no internal labels. Captons: "Test Edit Skill — preset <genre>
   grade_before_after.jpg + contact_sheet60.jpg + manifests/). Archived:
   `outputs/v60_yt_podcast_master.mp4` (A1-A6 INDEX row, L0, sha
   bd3e1a63...073704). Ask-user: 5/5 answered in one call, 0 defaulted.
+
+
+## PHASE 63 — v60-hybrid (Remotion 90% + Blender 10%, F23 registered) (2026-12-08)
+
+- **v60-hybrid** (64.93s = 1946f, 720x1280@29.97) = the v60 podcast master rebuilt with the
+  Phase 62 nit-fixes (N1 3 cards, N2 hook setup, N3 grade extension eq 1.09 + vibrance 0.12
+  with G8 shoulder, N4 sentence-anchored transitions, N5 variety verified) + the F23 Blender
+  layer: dolly-zoom VERTIGO on the laugh burst (comp 662-689, replaces the 0.85x ramp,
+  video-only) and a 56° orbit arc on the post-speech tail (comp 1789-1847) — both REAL
+  Blender 4.3.2 Cycles cameras over a layered reconstruction (bg plate + rembg cutout),
+  rendered through the mcp-for-blender socket bridge (Xvfb headless, Cycles CPU,
+  24 samples, 14.23/14.18s per frame). bullet_time honestly rejected
+  (no >=1.2s speech-free window). **I=-14.5 LUFS TP=-1.6 post-AAC (measured)**.
+  Assert 14/14, mog 6/6, critic 8.95 (FIT 9.0,
+  blender_fidelity 8.5), 21.3 events/min. Evidence:
+  download/v63_hybrid_evidence/ (contact sheet, nit-pick sheet, blender scene crops + depth
+  debug sheets, assert/mog/critic/fit jsons, grade extension manifest, render times).
+  Archived: outputs/v63_hybrid_master.mp4 (A1-A8, verdict "hybrid Remotion+Blender").

@@ -169,3 +169,15 @@ evidence-crop tooling only; Remotion failure → log + fix + retry once, then BL
   past master can be re-served as a style reference without re-measuring. Cap 4 FIFO;
   >95MB masters get a crf21 720p archive copy (A3). First row: v60_yt_podcast_master.mp4
   (2026-12-05, v37-clean podcast, A, -14.5/-1.7, TG 1051, PENDING).
+
+
+### hybrid-3D (registered from PHASE 63 — F23 optional 3D layer)
+
+- **hybrid-3D** = any registered genre + explicit owner request "F23" / "3D cinematic".
+  Remotion stays PRIMARY (90%); Blender 4.3.2 Cycles renders F23.1 moves (orbit/bullet-time/
+  dolly-zoom/crane) for 2-3s clips, ffmpeg-concat'd at boundaries. Preset
+  presets/v63_hybrid_baseline.json; docs/F23_BLENDER_CINEMATIC.md. Guards: engine split
+  logged in the outputs/ INDEX verdict (A8); Blender windows only in non-speech spans;
+  fidelity tier per scene (never claim 3D for 2.5D); fallback Remotion 2.5D (Tier-3).
+  Worked example: v60-hybrid (podcast-clean + F23) — critic 8.95, assert 14/14,
+  loudness -14.5/-1.6.

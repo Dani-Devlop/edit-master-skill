@@ -1,0 +1,92 @@
+{
+ "preset": "v63_hybrid_baseline",
+ "phase": "63",
+ "date": "2026-12-08",
+ "genre": "hybrid-3D (podcast + F23 optional 3D layer)",
+ "engine": {
+  "primary": "Remotion 4.0.547 local (all scenes default, chunked render + concat)",
+  "optional_3d": "Blender 4.3.2 Cycles CPU via mcp-for-blender socket (localhost:8765, Xvfb headless)",
+  "fallback": "Blender unavailable -> Remotion 2.5D parallax (Tier-3 fidelity, logged)",
+  "share": "Remotion ~90% / Blender ~10% (85 of 1946 frames)"
+ },
+ "video": {
+  "res": "720x1280",
+  "fps": 29.97,
+  "frames": 1946,
+  "dur_s": 64.93
+ },
+ "nit_fixes": {
+  "n1_cards": "5 -> 3 (NOT MY SPEED / JUST LUCK / BEST IN THE WORLD)",
+  "n2_hook": "setup line +27f ('...you hope for the best.') so the quote keeps its referent",
+  "n3_grade": {
+   "base": "v60 chosen grade v2",
+   "g2_eq": 1.09,
+   "g3_vibrance": 0.12,
+   "g8": "tanh shoulder knee 0.90",
+   "asserts": {
+    "skin_hue_shift_max": 0.0,
+    "skin_cap": 5.0,
+    "no_new_clipping": true,
+    "sharpness_ok": true
+   }
+  },
+  "n4_cuts": "chapter transitions re-timed to sentence starts (src 400/995/1292, P1)",
+  "n5_variety": "whip + blur-dip + luma-wipe verified distinct; F23 moves add two new classes"
+ },
+ "f23": {
+  "s2_dolly": {
+   "comp": [
+    662,
+    689
+   ],
+   "move": "dolly_zoom vertigo",
+   "replaces": "C6 laugh ramp (video-only, audio untouched)",
+   "render": {
+    "move": "dolly_zoom_vertigo",
+    "frames": 27,
+    "wall_s": 384.2,
+    "s_per_frame": 14.23,
+    "pngs": 27,
+    "samples": 24,
+    "ok": true,
+    "mp4": "/home/z/my-project/scripts/p60/r60/public/media/blender_s2_dolly.mp4"
+   }
+  },
+  "s1_orbit": {
+   "comp": [
+    1789,
+    1847
+   ],
+   "move": "orbit arc 56deg (180 spec rejected honestly)",
+   "render": {
+    "move": "orbit_arc_56deg",
+    "frames": 58,
+    "wall_s": 822.3,
+    "s_per_frame": 14.18,
+    "pngs": 58,
+    "samples": 24,
+    "ok": true,
+    "mp4": "/home/z/my-project/scripts/p60/r60/public/media/blender_s1_orbit.mp4"
+   }
+  },
+  "bullet_time": "rejected: no >=1.2s speech-free window (lip-sync lock)",
+  "fidelity_tier": "3D camera + layered reconstruction (NOT volumetric)"
+ },
+ "audio": {
+  "loudness": {
+   "i": -14.5,
+   "tp": -1.6,
+   "target": "-14+-0.5 LUFS, TP<=-1.5 post-AAC"
+  },
+  "bed": "Carefree (Kevin MacLeod, CC BY 4.0) hook/outro only; laughs/room tone untouched"
+ },
+ "acceptance": {
+  "critic": 8.95,
+  "fit_axis": 9.0,
+  "blender_fidelity": 8.5,
+  "assert_all_pass": true,
+  "n_asserts": 14,
+  "mog": "6/6"
+ },
+ "guard": "[v60 | v60-hybrid] no regress"
+}

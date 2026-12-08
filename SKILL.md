@@ -1698,3 +1698,36 @@ final report + ROTATE reminder.
 
 See docs/FORMAT_BANK_36.md (F-B1..F-B6). Joins the C5 pool for MV/performance/
 artist-reel genres; safety cap + beat-sync logging mandatory.
+
+
+## PHASE 63 baseline (2026-12-08) — F23 BLENDER-CINEMATIC optional 3D layer + v60-hybrid (all permanent)
+
+- **ENGINE LOCK UPDATE (F23)**: Remotion 4.0.5 local stays PRIMARY (all scenes default).
+  Blender 4.3.2 (Cycles) = OPTIONAL 3D layer for real-camera moves only (orbit / bullet-time /
+  dolly-zoom / crane), activated by explicit owner request ("F23" / "3D cinematic"). Blender
+  failure or absence -> Remotion 2.5D parallax fallback (Tier-3 fidelity, logged). Never
+  claim 3D for 2.5D scenes: log the fidelity tier per scene.
+- **F23.0-F23.5** (full preset): docs/F23_BLENDER_CINEMATIC.md. Headless recipe: the
+  mcp-for-blender addon refuses `blender -b` (its own guard) -> run Blender under Xvfb
+  (`Xvfb :99` + `DISPLAY=:99 blender`), drive the addon socket (localhost:8765, JSON) with
+  execute_code. Placement rule: Blender windows ONLY in non-speech windows (lip-sync lock).
+- **v63-hybrid measured** (v60 + Phase 62 nit-fixes + F23): 1946f = 64.93s. N1 cards 5->3;
+  N2 hook setup +27f; N3 grade extension eq 1.09 + vibrance
+  0.12 (G8 shoulder; skin shift 0.0, no new clipping, sharp OK);
+  N4 transitions re-timed to sentence starts (400/995/1292); N5 variety verified. F23: S2
+  dolly-zoom vertigo comp 662-689 (replaces the laugh ramp, video-only), S1 orbit arc comp
+  1789-1847 (post-speech tail), bullet_time rejected (<=0.6s gaps). Cycles CPU
+  14.23s + 14.18s/frame @ 24 samples. Assert 14/14,
+  mog 6/6, critic 8.95 (FIT 9.0, blender_fidelity 8.5),
+  loudness -14.5/-1.6 post-AAC. Guard [v60|v60-hybrid]. Preset
+  presets/v63_hybrid_baseline.json.
+- **OUTPUTS A7/A8 (registered from the PHASE 63 directive STEP-3 items; A1-A6 remain from
+  PHASE 60-R3)**: A7 = post-push cleanup (working renders >100MB outside outputs/ are
+  deleted after archive + push; deletion logged). A8 = engine-provenance ledger: hybrid
+  masters carry the engine split in the INDEX verdict field, and every Blender scene ships
+  render-time/sample/fidelity-tier evidence in the phase evidence dir.
+- **P63 SANDBOX LESSONS**: rembg default model (bria-rmbg-2.0, 1.02GB) OOMs a 4GB sandbox
+  -> use `new_session("u2netp")`. Blender tarball (369MB) needs no root; bundled python
+  needs `ensurepip + requests` for the addon. `bpy.app.timers` do NOT keep blender -b alive
+  in 4.3 (the addon's xvfb guidance is the fix). repo clone + node_modules must be rebuilt
+  after sandbox recycle (PL4 checkpoints survived: EDL, manifests, masters).

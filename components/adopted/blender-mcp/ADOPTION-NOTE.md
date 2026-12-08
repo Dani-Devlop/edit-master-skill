@@ -10,3 +10,5 @@
 - Engine lock: Blender = OPTIONAL 3D layer (F23) — Remotion 4.0.547 stays PRIMARY.
 - Verified live (PHASE 63 B2): get_scene_info + execute_code -> Cycles CPU test render,
   320x568 PNG non-blank; then two F23 scenes rendered through the same bridge.
+- tests/ NOT banked (upstream test fixtures contain dummy PEM blocks that trip secret
+  scans; rejection logic is upstream's concern — our bank is the socket server + server).

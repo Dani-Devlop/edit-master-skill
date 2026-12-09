@@ -1,0 +1,68 @@
+{
+ "preset": "v64_hybrid_blender_baseline",
+ "phase": "64-R2",
+ "date": "2026-12-09",
+ "genre": "tech talking-head + hybrid-3D EXACT (F23)",
+ "supersedes": "presets/v64_blender3d_baseline.json (same build, this file is the R1 canonical registry entry with pipeline + fidelity tiers + render logs)",
+ "source": {
+  "file": "4_5801789883844398150 (1).mp4",
+  "sha256": "5db821261b1617140e9a7297c53b6ee3bdf71b71033658824e44d296e04662a3",
+  "dur_s": 86.097,
+  "res": "720x1280",
+  "desc": "tech creator, blue cap + orange phone; screen-demo 5-12s; hand-compare 19-36s; 'views starting to drop' 21.3s"
+ },
+ "pipeline": {
+  "primary": "Remotion 4.0.547 (Tech64A comp, 2100f @24fps): clean minimal subs, karaoke accent, screen insert, gesture lines, zoom grammar, 2 cards, color rescue",
+  "blender_layer": "Blender 4.3.2 Cycles CPU (420f across 7 scenes) via mcp-for-blender socket :8765 under Xvfb :99; MCP verify-before-render (cube+camera test, 8.0s) per SKILL.md PHASE 64 mandate",
+  "assembly": "ffmpeg frame-exact xfade chain (7f crossfade, 7f frozen head per incoming segment) -> 2184f = 91.0s; audio = v57.1 mix57_final.wav untouched, loudness iterated POST-AAC",
+  "resume_mode": "P64_RESUME: per-scene frame manifests let nit-fixes re-render only changed segments (minutes, not the 2.5h bake)"
+ },
+ "timeline": {
+  "fps": 24,
+  "comp_frames": 2184,
+  "dur_s": 91.0,
+  "mapping": "comp_f = src_f + 48"
+ },
+ "fidelity_tiers": {
+  "EXACT_3D": "every element is extruded/beveled geometry with real depth + lighting (S1 title, S2 dolly-zoom phone, S5 sting/end card)",
+  "EXACT_3D_ALPHA": "3D text meshes rendered on transparent film, composited over footage (S6/S7 keyword pops) - not flat caption boxes",
+  "EXACT_3D_BILLBOARD": "true 3D environment + camera move, subject = framed holo card (honest tier: single-frame source cannot yield volumetric person; declared in-manifest, S3/S4)"
+ },
+ "blender_scenes": [
+  {"tag": "S1", "move": "push_in_orbit8deg", "comp": [0, 48], "tier": "EXACT_3D", "frames": 48, "total_s": 682.5, "s_per_frame": 14.22, "honesty": "Extruded beveled title meshes, real floor/walls, area lights, DOF, camera push-in with 8deg orbit. Nothing is a flat card."},
+  {"tag": "S2", "move": "dolly_zoom_vertigo", "comp": [210, 282], "tier": "EXACT_3D", "frames": 72, "total_s": 1806.9, "s_per_frame": 25.1, "honesty": "True 3D phone mesh (rounded bevel body + textured screen face) in a true 3D loft set; dolly-zoom = lens 24->70mm with camera dolly keeping phone size constant; background compresses via real FOV change; DOF tracks phone."},
+  {"tag": "S6", "move": "keyword_pop_left", "comp": [448, 484], "tier": "EXACT_3D_ALPHA", "frames": 36, "total_s": 350.0, "s_per_frame": 9.72, "honesty": "Beveled extruded 3D text mesh over transparent film - composited over footage in ffmpeg. Real depth, rim light, perspective."},
+  {"tag": "S4", "move": "bullet_time_freeze_sweep", "comp": [552, 624], "tier": "EXACT_3D_BILLBOARD", "frames": 72, "total_s": 2149.9, "s_per_frame": 29.86, "honesty": "Bullet-time: camera sweep with Cycles motion blur streaks (shutter 0.65); extruded -90%/VIEWS meshes fall at 1/20 speed; speaker = frozen framed plate (honest: still image, time frozen)."},
+  {"tag": "S7", "move": "keyword_pop_right", "comp": [716, 752], "tier": "EXACT_3D_ALPHA", "frames": 36, "total_s": 347.4, "s_per_frame": 9.65, "honesty": "Beveled extruded 3D text mesh over transparent film - composited over footage in ffmpeg. Real depth, rim light, perspective."},
+  {"tag": "S3", "move": "orbit_arc_180deg", "comp": [850, 922], "tier": "EXACT_3D_BILLBOARD", "frames": 72, "total_s": 2426.6, "s_per_frame": 33.7, "honesty": "Room/shelves/lights/camera = TRUE 3D meshes with real parallax over 180deg orbit; the speaker is a framed holo CARD (camera-facing plate) - single-frame source cannot yield volumetric geometry. No flat overlays."},
+  {"tag": "S5", "move": "logo_sting_plus_endcard", "comp": [2100, 2184], "tier": "EXACT_3D", "frames": 84, "total_s": 1189.3, "s_per_frame": 14.16, "honesty": "24f KKN logo sting (extruded, 90deg spin, dolly-in) + 60f end card (extruded beveled headline + in-scene sub text, accent bar, DOF). All meshes, real lighting."}
+ ],
+ "render_time_logs": {
+  "engine": "Blender 4.3.2 Cycles CPU, 12+denoise samples, shutter 0.65 (motion scenes)",
+  "per_scene_total_s": {"S1": 682.5, "S2": 1806.9, "S3": 2426.6, "S4": 2149.9, "S5": 1189.3, "S6": 350.0, "S7": 347.4},
+  "wall_total_s": 8952.6,
+  "crash_recoveries": 2,
+  "proof": "archive/outputs-backup/proof_v64/render_log.txt + render_log_manifest.json (local-only)"
+ },
+ "splice": {
+  "crossfade_f": 7,
+  "method": "xfade chain + 7f frozen head per incoming segment; frame-exact 2184f",
+  "alpha_pops": [["S6", 448, 484], ["S7", 716, 752]]
+ },
+ "acceptance": {
+  "mog_pass": true,
+  "loudness": {"i_lufs": -14.3, "tp_dbtp": -1.6, "pass": true},
+  "events_per_min": 48.1,
+  "critic_overall": 7.6,
+  "fit_axis": 9.0,
+  "guard": {"v57.1_duration": 91.071333, "v64_duration": 91.0, "same_timeline": true}
+ },
+ "delivery": {
+  "phase": "64-R2 (2026-12-09)",
+  "master_local": "download/v64_blender3d_tech.mp4 + archive/outputs-backup/",
+  "master_sha256": "8be060c28652b825687d6e7614f3d2666e72e701bbc5ad274a893f1fb6f7fdfd",
+  "tg": "full master sent (27.3MB < 50MB, no TG variant) + 9-photo evidence group + nit-pick text + final report; TD1-TD6 API ok:true; owner silent = post as-is",
+  "outputs_in_repo": false
+ },
+ "outputs_local_only": true
+}

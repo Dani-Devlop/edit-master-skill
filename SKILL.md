@@ -1715,6 +1715,30 @@ artist-reel genres; safety cap + beat-sync logging mandatory.
 - **RENDER STAYS LOCAL**: outputs/, export/, rejected/, *.blend1 are gitignored; masters
   ship via Telegram + local archive only.
 
+## PHASE 65 mandates (2026-12-09) — v64 quarantine + OpenHiggsfield free-only gates (all permanent)
+- **TD7 <10MB PREVIEW (permanent)**: every shipped master is ALSO sent as a preview under 10MB
+  (ffmpeg -crf 30-32, scale 480x854, AAC 96k) so the owner can re-upload to Qwen without upload
+  limits. Send order: master -> <10MB preview -> evidence group -> SEPARATE final report.
+- **BANNED-DEFECT LIST (assert against every future frame, permanent)**:
+  B1 no text/mesh cropped by frame edge (auto-fit + margin >=4%); B2 no 3D pop overlapping the
+  caption line or the face (separate bands, occlusion assert); B3 no floating prop-mesh over the
+  speaker; B4 no void-colored backdrop behind cards (cards sit on graded footage or genre canvas);
+  B5 no full-frame broken overlays/transitions; B6 NO letterbox/pillarbox — fill 720x1280;
+  B7 end card never duplicates the last caption verbatim; B8 one text element per zone per frame.
+- **BASELINE LOCK**: tech-lineage rebuilds start from the OWNER-APPROVED v57.1 master
+  (91.0s, -14.3/-1.6), never from v63/v64. v64 quarantined rejected/v64/ (broken Blender
+  integration, 2.5h CPU bake, BANNED defects). v63 stays quarantined.
+- **BLENDER CPU DIY = FROZEN**: no further Blender DIY renders pending OpenHiggsfield gates
+  and explicit owner approval. Evidence kept in rejected/v64/ for post-mortem only.
+- **NO PAID SERVICES EVER**: official Higgsfield app/API (pay-as-you-go, no free API tier) is
+  BANNED; any OpenHiggsfield model behind a paid key = SKIP + log; commercial use BLOCKED while
+  the repo has no license (issue #2 open). Evaluation: docs/OPENHIGGSFIELD_EVAL.md (verdict FAIL,
+  0 free models). OH-FAIL fallback ladder: F22 2.5D parallax camera moves (proven v57.1 grammar)
+  -> NO Blender, NO paid API.
+- **ENGINE LOCK**: Remotion 4.0.547 local PRIMARY for timeline/captions/graphics/audio. External
+  generators, if ever adopted, act as clip-supply ONLY (they never own the timeline, captions,
+  or text; clips pass BANNED asserts before splice).
+
 ## PHASE 63 baseline (2026-12-08) — F23 BLENDER-CINEMATIC optional 3D layer + v60-hybrid (all permanent)
 
 - **ENGINE LOCK UPDATE (F23)**: Remotion 4.0.5 local stays PRIMARY (all scenes default).

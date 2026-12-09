@@ -1,3 +1,15 @@
+## PHASE 66 — v66 REAL MASTER (2026-12-09)
+- **v66** tech/screen-demo REAL master (owner raw sha 5db82126…, MODE B rebuild from the
+  v57.1 recipe verbatim) + F22 2.5D hero moves: M1 counter-zoom dolly comp 200-290 (bg
+  compresses, subject+phone locked, D1 insert+tape pixel-glued), M3 crash-zoom comp 536-586
+  (snap on word "drop," 558; W1 line follows hand), M2 orbit-parallax comp 848-924 (12-20deg-
+  EQUIVALENT differential + 1.2deg orbit, W2 lines follow). Tier EXACT-2.5D; OpenHiggsfield
+  REJECTED-logged; Blender FROZEN; zero paid API.
+- **91.0s master, loudness -14.3/-1.6 post-AAC (mix57 bit-exact carrier), asserts 15/15
+  (BANNED B1-B8 + C1/C2 + mog G0-G5), events/min 23.74 incl. F22, C2 fg clamp 1.188 <= 1.20,
+  B6 zero letterbox hits.** Guard [v57.1|v66]. Evidence: `download/v66_evidence/`
+  (3 move before/after crops + B1-B8 assert sheet + contact sheet + grade sheet).
+
 ## PHASE 51 — v51 FIX PASS (2026-12-01)
 - **v51-A** v47-volt-facecard on the outdoor walk, V50-F1..F4 applied: F1 card window
   re-cropped from the measured face envelope (380x338, crop 0.8/222/0.529, window

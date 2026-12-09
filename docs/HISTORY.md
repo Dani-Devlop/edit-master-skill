@@ -464,3 +464,5 @@ caught the fade-over-black), with a <Freeze> tail for past-source frames.
 - ROTATE tokens after session (standing rule).
 
 - 2026-12-08 PHASE 64: v64-hybrid TRUE Blender 3D (owner tech video, sha 5db82126…) — 7 Blender scenes (8953s wall), frame-exact xfade splice, v63 rejected+quarantined, outputs/ removed from repo (renders local-only). See docs/v63_postmortem.md + presets/v64_blender3d_baseline.json.
+
+- 2026-12-09 PHASE 66: v66 REAL master = v57.1 recipe + F22 2.5D hero moves (3 windows, EXACT-2.5D, curves asserted per frame); OpenHiggsfield REJECTED-logged + Blender FROZEN re-stated; MODE B rebuild from owner raw (sha 5db82126…); audio = mix57 bit-exact (-14.3/-1.6); TD1-TD7 delivered API-verified. See presets/v66_techdemo_f22_baseline.json + components/p66-render/.

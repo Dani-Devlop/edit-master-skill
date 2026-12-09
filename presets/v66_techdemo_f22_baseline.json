@@ -1,0 +1,63 @@
+{
+ "preset": "v66_techdemo_f22_baseline",
+ "phase": "66",
+ "date": "2026-12-09",
+ "genre": "tech-talking-head / screen-demo (F21 base + F22 2.5D cinematic layer)",
+ "supersedes_for_tech_genre": "v57.1 (recipe/baseline preserved; v66 = v57.1 + F22 hero moves). OpenHiggsfield REJECTED (docs/OPENHIGGSFIELD_EVAL.md, re-evaluate only if license lands AND a free/no-key local path appears); Blender CPU DIY FROZEN (v63/v64 quarantined in rejected/).",
+ "source": {
+  "file": "owner upload (Telegram-re-delivered raw)",
+  "sha256": "5db821261b1617140e9a7297c53b6ee3bdf71b71033658824e44d296e04662a3",
+  "dur_s": 86.097,
+  "res": "720x1280",
+  "fps_src": 23.976,
+  "desc": "tech creator, blue cap + orange phone; screen-demo 5-12s; hand-compare 19-36s; 'views starting to drop' 21.3s"
+ },
+ "mode": "B (raw rebuild from proven recipe; MODE A = F22 on an edited master)",
+ "engine": {
+  "primary": "Remotion 4.0.547 local (project scripts/p66/r66, package-lock pinned; comp Event66A, 2184f @24fps)",
+  "media_prep": "cv2 + rembg isnet-general-use + PIL (F22 layers + evidence only)",
+  "ffmpeg": "7.1.5 mux/measure only (concat stream-copy, audio stream-copy, ebur128 post-AAC)"
+ },
+ "timeline": {
+  "fps": 24,
+  "comp_frames": 2184,
+  "dur_s": 91.0,
+  "mapping": "comp_f = src_f + 48",
+  "structure": "48f cold open + 2063f body + 72f end card; EDL = components/p58-render/event571_edl.json VERBATIM (baseline lock)"
+ },
+ "media_rebuild": {
+  "tech57_source.mp4": "stream-copy of the raw video (23.976fps, 2061f, no audio)",
+  "insert57.mp4": "D1 module: crop 546x323 @ (86.58,470.53) -> scale 960x440 LANCZOS + unsharp 5:5:2.4; src frames 116..313; alignment proof = on-screen date stamp 'MAY 19, 2026' at v57 tape anchor [430,660]"
+ },
+ "audio": {
+  "chain": "mix57_final.wav stream (bit-exact carrier: quarantined v64 master audio, decoded-PCM sha 9ea53bf80cebf2be4b8c9845 = v66 = v64)",
+  "loudness_measured_post_aac": {"i_lufs": -14.3, "tp_dbtp": -1.6, "spec": "-14 +/-0.5, TP <= -1.5", "pass": true}
+ },
+ "f22_hero_moves": {
+  "max_per_video": 3,
+  "dur_each_s": "2-4",
+  "tier": "EXACT-2.5D (depth-split 2-plane; never claimed as 3D)",
+  "split": "fg = rembg isnet-general-use matte + flood-fill interior-hole closure (any size; fg RGB = original pixels) ; bg = TELEA inpaint of person region + blur 8 (defocus plate)",
+  "assets": "900x1600 (1.25x headroom); per-frame transform curves precomputed + asserted (scripts/p66/build_f22_assets.py)",
+  "windows": [
+   {"tag": "m1", "move": "counter-zoom dolly", "comp": [200, 290], "s": 3.75, "curves": "bg 1.00->1.10 + push tx 8px; SUBJECT LOCKED (fg identity -> D1 insert + tape pixel-glued)", "beat": "screen-demo reveal continuation; tape pop 213; DEMO drift=1.0"},
+   {"tag": "m3", "move": "crash-zoom snap", "comp": [536, 586], "s": 2.08, "curves": "fg peak 1.10 (base 1.02 + 0.08), bg 1.18; 6f rise, eased decay, settle-to-identity", "beat": "word 'drop,' comp 558-572 -> snap onset local 22; W1 gesture line follows fg"},
+   {"tag": "m2", "move": "orbit-parallax 12-20deg-EQUIVALENT", "comp": [848, 924], "s": 3.17, "curves": "fg/bg differential translate +/-24px @720w + 1.2deg canvas orbit, 8f settle", "beat": "W2 hand-compare gesture (pop onsets 860/896)"}
+  ],
+  "murch": "3 beats logged in the manifest (screen-reveal continuation / accent-word snap / two-hand compare); max 3 moves, 2-4s each respected",
+  "c2_clamp": "worst fg total zoom incl. grammar drift = 1.188 <= 1.20; bg-only compression may exceed (no face/caption content)",
+  "face_band_keepout": "chin 637.4 max shift 9.3px, band top 663 -> clear on all 216 window frames"
+ },
+ "rules_kept": "v53 plates, karaoke accent, note cards <= 3 (4 transcript cards per v57.1 EDL), D0 grade untouched, PL9 auto-fit end card, C1 events 33 baked (21.76/min, +3 F22 = 23.74/min >= 12), BANNED B1-B8 all PASS (assert sheet in evidence), mog 6/6 (G0-G5)",
+ "guard": "[v57.1 | v66]",
+ "acceptance": "asserts decoded from the delivered master (scripts/p66/assert_v66.py, 15/15); evidence crops per move; contact + grade sheets; loudness measured post-AAC; owner eyeball FINAL",
+ "components": "components/p66-render (Event66.tsx + Root66.tsx + f22_manifest.json; media/assets stay LOCAL-ONLY, outputs/ not in git)",
+ "master": {
+  "local": "download/v66_techdemo_f22.mp4",
+  "sha256": "412a6170ad490c900f99e6bd8fc6630f46e0960acc146086caa53d2cdae094be",
+  "dur_s": 91.0,
+  "size_mb": 27.3
+ },
+ "delivery": "TD1 master (caption 'Test Edit Skill') -> TD2 <10MB preview (480x854 crf31 AAC96k) -> TD3 evidence group (6 photos) -> TD4 separate final report; all API-verified 200 ok:true",
+ "outputs_local_only": true
+}

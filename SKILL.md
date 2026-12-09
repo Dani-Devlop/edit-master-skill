@@ -1739,6 +1739,26 @@ artist-reel genres; safety cap + beat-sync logging mandatory.
   generators, if ever adopted, act as clip-supply ONLY (they never own the timeline, captions,
   or text; clips pass BANNED asserts before splice).
 
+## PHASE 66 mandates (2026-12-09) — F22 2.5D = default cinematic layer for tech/MV (all permanent)
+- **F22 HERO MOVES (inside Remotion, ENGINE LOCK)**: max 3 per video, 2-4s each, Murch-scored
+  beats, fidelity tier EXACT-2.5D (depth-split 2-plane; NEVER claimed as 3D): counter-zoom
+  dolly (bg compresses, subject locked -> overlays stay glued), crash-zoom snap (<=6f rise =
+  C2 punch vocabulary, lands on the accent word), orbit-parallax (fg/bg differential
+  translate + <=1.2deg canvas orbit, settle by last frame). Matte = rembg isnet-general-use
+  + flood-fill interior-hole closure (fg RGB = original pixels -> fills are pixel-true);
+  bg = TELEA inpaint + blur 8. Curves precomputed + asserted per frame (coverage=B6-safe,
+  seamless ends, C2 face-scale clamp 1.20 on the fg path incl. grammar drift).
+- **GENRE DEFAULT**: tech/screen-demo (and MV-family on owner request) ships with the F22
+  layer by default; all other v57.1 recipe rules verbatim (plates/karaoke/cards/grade/
+  zoom-grammar/audio chain). Windows avoid: existing punches, transitions, card fly-ins.
+- **Blender/OH paths closed for tech genre**: OpenHiggsfield REJECTED-logged
+  (docs/OPENHIGGSFIELD_EVAL.md: license unresolved + zero free models; revisit only if BOTH
+  a LICENSE lands AND a free/no-key local path appears); Blender CPU DIY stays FROZEN
+  (v63/v64 quarantined). No paid services, ever.
+- **v66 registered**: presets/v66_techdemo_f22_baseline.json; master 91.0s, -14.3/-1.6
+  post-AAC (mix57 bit-exact carrier), asserts 15/15 (B1-B8 + C1/C2 + mog G0-G5), events/min
+  23.74 incl. F22, guard [v57.1|v66]. Components: components/p66-render (media local-only).
+
 ## PHASE 63 baseline (2026-12-08) — F23 BLENDER-CINEMATIC optional 3D layer + v60-hybrid (all permanent)
 
 - **ENGINE LOCK UPDATE (F23)**: Remotion 4.0.5 local stays PRIMARY (all scenes default).

@@ -380,3 +380,18 @@ keyframes each, no internal labels. Captons: "Test Edit Skill — preset <genre>
   download/v63_hybrid_evidence/ (contact sheet, nit-pick sheet, blender scene crops + depth
   debug sheets, assert/mog/critic/fit jsons, grade extension manifest, render times).
   Archived: outputs/v63_hybrid_master.mp4 (A1-A8, verdict "hybrid Remotion+Blender").
+
+
+## PHASE 64 — v64-hybrid TRUE Blender 3D on the OWNER'S TECH VIDEO (2026-12-08)
+
+- **v64_blender3d_tech** (91.0s = 2184f, 720x1280@24) = owner's tech video (sha256 5db82126…,
+  blue cap + orange phone, the v57/v57.1 source) rebuilt with TRUE 3D Blender scenes: extruded
+  3D title (0-2s), dolly-zoom vertigo on a real 3D phone mesh (10.6-13.6s), bullet-time freeze
+  with extruded VIEWS/-90% + motion blur (23-26s), 180° orbit in a true 3D loft room (35.4-38.4s),
+  KKN logo sting + 3D end card (87.5-91s), 2 alpha 3D keyword pops — all beveled meshes in scene
+  space; person = framed holo card (honest tier). Captions = clean minimal subs (v63 orange-box
+  style banned); cards 4→2; audio = v57.1 chain untouched; loudness -14.3 LUFS /
+  TP -1.6 post-AAC. Blender wall 8953s via mcp-for-blender (T2 test
+  render 8.0s). mog 6/6, critic 7.6 (FIT 9.0),
+  events/min 48.1. v63 post-mortem: docs/v63_postmortem.md.
+  Master LOCAL ONLY (outputs/ deleted from GitHub in 173a706).

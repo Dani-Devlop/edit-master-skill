@@ -462,3 +462,5 @@ caught the fade-over-black), with a <Freeze> tail for past-source frames.
 - Lesson: chapter/transition events must be RE-ANCHORED when transition frames move (N4) —
   a uniform +27 shift silently desyncs event anchors from the re-timed chapters.
 - ROTATE tokens after session (standing rule).
+
+- 2026-12-08 PHASE 64: v64-hybrid TRUE Blender 3D (owner tech video, sha 5db82126…) — 7 Blender scenes (8953s wall), frame-exact xfade splice, v63 rejected+quarantined, outputs/ removed from repo (renders local-only). See docs/v63_postmortem.md + presets/v64_blender3d_baseline.json.

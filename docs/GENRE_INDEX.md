@@ -181,3 +181,10 @@ evidence-crop tooling only; Remotion failure → log + fix + retry once, then BL
   fidelity tier per scene (never claim 3D for 2.5D); fallback Remotion 2.5D (Tier-3).
   Worked example: v60-hybrid (podcast-clean + F23) — critic 8.95, assert 14/14,
   loudness -14.5/-1.6.
+
+
+### hybrid-3D EXACT (registered from PHASE 64 — v64 TRUE 3D tier)
+- **hybrid-3D EXACT** = hybrid-3D where every F23 element is real extruded/beveled geometry
+  (title/end-card/lower-thirds/sting) + true-3D environment orbit/dolly-zoom/bullet-time;
+  subject plates honestly logged. Source ladder: L0 owner video -> F23 EXACT 3D layer.
+- v64 evidence: blender wall 8953s, mog 6/6, critic 7.6, FIT 9.0.

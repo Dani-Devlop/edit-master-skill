@@ -1700,6 +1700,21 @@ See docs/FORMAT_BANK_36.md (F-B1..F-B6). Joins the C5 pool for MV/performance/
 artist-reel genres; safety cap + beat-sync logging mandatory.
 
 
+## PHASE 64 mandates (2026-12-08) — F23 v64 (all permanent)
+- **BLENDER MCP VERIFY-BEFORE-RENDER**: start mcp-for-blender under Xvfb, connect on :8765,
+  and render a REAL cube+camera test scene (Cycles, still) before any scene render. If the
+  bridge fails: BLOCKER + honest Telegram report. Never fabricate a Blender connection.
+- **NO 2D FALLBACK, EVER** (owner): when F23 is on, fake-3D via ffmpeg/PIL is forbidden;
+  every claimable element must be real extruded/beveled geometry or a logged 2.5D plate.
+- **PRIMITIVE OPS TRAP**: blender primitive_*_add(location=, rotation=) bakes transforms
+  into MESH VERTICES; setting object transforms afterwards double-applies them. Create at
+  origin, then set location/rotation/scale via data API. (v64 bug: subjects floated/flat.)
+- **Z-pass needs a primer render** before CompositorNodeRLayers exposes the "Z" socket.
+- **FRAME-EXACT SPLICE**: incoming segment gets a 7-frame frozen head; xfade chain then
+  keeps every caption/audio beat at its nominal frame (sum - N*overlap = comp length).
+- **RENDER STAYS LOCAL**: outputs/, export/, rejected/, *.blend1 are gitignored; masters
+  ship via Telegram + local archive only.
+
 ## PHASE 63 baseline (2026-12-08) — F23 BLENDER-CINEMATIC optional 3D layer + v60-hybrid (all permanent)
 
 - **ENGINE LOCK UPDATE (F23)**: Remotion 4.0.5 local stays PRIMARY (all scenes default).

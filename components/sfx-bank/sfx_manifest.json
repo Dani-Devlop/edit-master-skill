@@ -1,0 +1,54 @@
+[
+  {
+    "name": "sfx_whoosh.wav",
+    "term": "whoosh",
+    "source": "synthesized locally (numpy; self-made, CC0-equivalent, no third-party rights)",
+    "source_url": null,
+    "license": "CC0-equivalent (self-made)",
+    "license_url": null,
+    "artist": "local synth",
+    "duration": 0.55,
+    "bpm-tag": null,
+    "usage-context": "transition (whip/blur-dip/mask-wipe) -> 0.3s before, -12dB under",
+    "origin": "synthesized"
+  },
+  {
+    "name": "sfx_pop.wav",
+    "term": "pop",
+    "source": "synthesized locally (numpy; self-made, CC0-equivalent, no third-party rights)",
+    "source_url": null,
+    "license": "CC0-equivalent (self-made)",
+    "license_url": null,
+    "artist": "local synth",
+    "duration": 0.09,
+    "bpm-tag": null,
+    "usage-context": "card pop-in 80ms, -8dB",
+    "origin": "synthesized"
+  },
+  {
+    "name": "sfx_impact.wav",
+    "term": "impact",
+    "source": "synthesized locally (numpy; self-made, CC0-equivalent, no third-party rights)",
+    "source_url": null,
+    "license": "CC0-equivalent (self-made)",
+    "license_url": null,
+    "artist": "local synth",
+    "duration": 0.7,
+    "bpm-tag": null,
+    "usage-context": "slam/emphasis + F22 crash-zoom snap, -6dB",
+    "origin": "synthesized"
+  },
+  {
+    "name": "sfx_riser.wav",
+    "term": "riser",
+    "source": "synthesized locally (numpy; self-made, CC0-equivalent, no third-party rights)",
+    "source_url": null,
+    "license": "CC0-equivalent (self-made)",
+    "license_url": null,
+    "artist": "local synth",
+    "duration": 0.5,
+    "bpm-tag": null,
+    "usage-context": "0.5s before slam/emphasis, -6dB",
+    "origin": "synthesized"
+  }
+]

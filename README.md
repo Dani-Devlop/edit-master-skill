@@ -25,6 +25,35 @@ karaoke captions → camera language → grade → 3D accents → cue-sheet soun
 design → platform masters + cover. The edit itself is the entertainment:
 playful, interactive, motion-rich — enjoyable even when the topic isn't.
 
+## 🖼 Visual Gallery
+
+Live style menu (each strip = 3 real frames from an actual delivered master;
+regenerate any missing thumb on request — renders stay local by owner policy):
+
+| Style | Command | Look |
+|---|---|---|
+| tech-demo (PRO suite) | `/tech` | ![tech-demo](docs/STYLE_GALLERY/thumbs/tech-demo_v68.jpg) |
+| podcast-clean / talking-head | `/podcast` | ![podcast](docs/STYLE_GALLERY/thumbs/podcast-clean_v37.jpg) |
+| infographic / listicle | `/explainer` | ![infographic](docs/STYLE_GALLERY/thumbs/infographic_v26c.jpg) |
+| replica-classic graphics | `/infographic` | ![replica](docs/STYLE_GALLERY/thumbs/replica-classic_v36.jpg) |
+| F22 2.5D cinematic layer | (add-on) | ![f22](docs/STYLE_GALLERY/thumbs/f22-cinematic_v65.jpg) |
+
+Full menu incl. volt-brand `/volt`, event-interview `/event`, raw-walk `/walk`,
+car-cinematic `/car`, mv-pixel `/mv`, stickman family `/stickman*`:
+**docs/STYLE_GALLERY/index.md** (Ask-User ships it as a numbered sheet).
+
+### Showcase
+
+![showcase grid](docs/SHOWCASE/showcase_grid.jpg)
+
+| | |
+|---|---|
+| ![before/after grade](docs/SHOWCASE/before_after_grade.jpg) | ![f22 demo](docs/SHOWCASE/f22_moves_demo.gif) |
+| ![note cards demo](docs/SHOWCASE/note_cards_demo.gif) | ![mind map](docs/SHOWCASE/stills/v68_mindmap.jpg) |
+
+Full-frame stills: [`docs/SHOWCASE/stills/`](docs/SHOWCASE/stills) — v68 F22
+crash-zoom, v68 typewriter end card, v66 counter-zoom dolly, v37 talking-head.
+
 ## 🚀 Features
 
 - **Graphics-first scene engine** — 19 scene types (full-screen text, line+
@@ -45,6 +74,30 @@ playful, interactive, motion-rich — enjoyable even when the topic isn't.
   proposal; asks only when truly blocked
 - **Multi-platform masters** — Reels / Shorts / TikTok / Telegram / LinkedIn
   (+1:1, 4:5), per-platform safe-zones & loudness
+- **PRO EDIT SUITE (Phase 68, permanent)** — license-logged SFX bank with
+  auto-placement (whoosh/pop/impact/riser, ducking, density 1-3); GUARDED
+  kinetic typography (max 3 Murch-scored words, scale ≤1.15, rotate ≤3°);
+  per-genre VFX layer (film grain ≤0.06, chromatic aberration on fast moves
+  ≤2px, grain/flare/vignette genre-gated); story-structure auto-rhythm
+  (hook/problem/solution/cta); F22 2.5D hero moves (crash-zoom, counter-zoom
+  dolly, orbit-parallax, tier EXACT-2.5D); mind-map graphics for explainer
+  triggers; typewriter end cards; DUAL OUTPUT (HQ master crf18 + <10MB
+  preview crf31) per delivery
+
+## 🎚 Genre index
+
+| Genre | Baseline preset | Latest master |
+|---|---|---|
+| tech / screen-demo | `presets/v68_techdemo_prosuite_baseline.json` | v68 (F22 + PRO suite, 91.0s, I −14.0 / TP −1.6) |
+| tech / screen-demo (F22 only) | `presets/v66_techdemo_f22_baseline.json` | v66 (asserts 15/15) |
+| event-interview | `presets/v56_event_interview_baseline.json` | v56 |
+| talking-head / podcast-clean | `presets/v55_talkinghead_baseline.json` | v55 / v37 |
+| raw-walk | `presets/v52_rawwalk_baseline.json` | v52 |
+| car dark-neon | `presets/v43_car_darkneon_baseline.json` | v43 (critic 8.7) |
+| volt face-card | `presets/v47_volt_facecard_baseline.json` | v47/v51 |
+| mv pixel | `presets/v39_refstyle_baseline.json` | v39/v51-B |
+
+Full table: **docs/GENRE_INDEX.md**.
 
 ## ⚡ Quick start
 

@@ -1,0 +1,237 @@
+{
+  "preset": "v68_techdemo_prosuite_baseline",
+  "phase": "68",
+  "date": "2026-12-10",
+  "genre": "tech-talking-head / screen-demo (F21 base + F22 layer + PRO EDIT SUITE layers)",
+  "supersedes_for_tech_genre": "v66 (v66 preserved as F22-only baseline; v68 = v66 + SFX/kinetic/VFX/story/mindmap/typewriter). OpenHiggsfield REJECTED + Blender FROZEN unchanged.",
+  "source": {
+    "file": "owner upload (Telegram-re-delivered raw)",
+    "sha256": "5db821261b1617140e9a7297c53b6ee3bdf71b71033658824e44d296e04662a3",
+    "dur_s": 86.097,
+    "res": "720x1280",
+    "fps_src": 23.976,
+    "desc": "tech creator, blue cap + orange phone; screen-demo 5-12s; hand-compare 19-36s; 'views starting to drop' 21.3s"
+  },
+  "mode": "B (raw 5db82126 rebuild through the proven v57.1 recipe, then P68 layers on top)",
+  "engine": {
+    "primary": "Remotion 4.0.547 local (project scripts/p66/r66, package-lock pinned; comp Event66A, 2184f @24fps)",
+    "media_prep": "cv2 + rembg isnet-general-use + PIL (F22 layers + evidence only)",
+    "ffmpeg": "7.1.5 mux/measure only (concat stream-copy, audio stream-copy, ebur128 post-AAC)",
+    "p68_note": "FilmCraft/MotionCraft MCP not exposed in sandbox -> kinetic/VFX implemented as Remotion layers per engine-lock fallback rule; ffmpeg audio-only; cv2/PIL asset prep + evidence only"
+  },
+  "timeline": {
+    "fps": 24,
+    "comp_frames": 2184,
+    "dur_s": 91.0,
+    "mapping": "comp_f = src_f + 48",
+    "structure": "48f cold open + 2063f body + 72f end card; EDL = components/p58-render/event571_edl.json VERBATIM (baseline lock)"
+  },
+  "audio": {
+    "base": "mix57_final.wav carrier (PCM-identical path via v66 master) + SFX layer (S1.3)",
+    "sfx_density": 2,
+    "ambient": "REMOVED (owner lock)",
+    "sfx_on_transitions": "YES (owner lock)",
+    "sfx_on_cards": "AUTO",
+    "sfx_on_emphasis": "AUTO",
+    "placements": [
+      {
+        "comp_frame": 156,
+        "t_s": 6.5,
+        "file": "sfx_whoosh.wav",
+        "gain_db": -12,
+        "note": "mask_wipe@164",
+        "dur_s": 0.55
+      },
+      {
+        "comp_frame": 343,
+        "t_s": 14.292,
+        "file": "sfx_whoosh.wav",
+        "gain_db": -12,
+        "note": "mask_wipe@351",
+        "dur_s": 0.55
+      },
+      {
+        "comp_frame": 762,
+        "t_s": 31.75,
+        "file": "sfx_whoosh.wav",
+        "gain_db": -12,
+        "note": "blur_dip@770",
+        "dur_s": 0.55
+      },
+      {
+        "comp_frame": 923,
+        "t_s": 38.458,
+        "file": "sfx_whoosh.wav",
+        "gain_db": -12,
+        "note": "whip@931",
+        "dur_s": 0.55
+      },
+      {
+        "comp_frame": 1256,
+        "t_s": 52.333,
+        "file": "sfx_whoosh.wav",
+        "gain_db": -12,
+        "note": "blur_dip@1264",
+        "dur_s": 0.55
+      },
+      {
+        "comp_frame": 1615,
+        "t_s": 67.292,
+        "file": "sfx_whoosh.wav",
+        "gain_db": -12,
+        "note": "whip@1623",
+        "dur_s": 0.55
+      },
+      {
+        "comp_frame": 418,
+        "t_s": 17.417,
+        "file": "sfx_pop.wav",
+        "gain_db": -8,
+        "note": "card STOPPED@418",
+        "dur_s": 0.09
+      },
+      {
+        "comp_frame": 580,
+        "t_s": 24.167,
+        "file": "sfx_pop.wav",
+        "gain_db": -8,
+        "note": "card VIEWS MUCH@580",
+        "dur_s": 0.09
+      },
+      {
+        "comp_frame": 1067,
+        "t_s": 44.458,
+        "file": "sfx_pop.wav",
+        "gain_db": -8,
+        "note": "card EVERY@1067",
+        "dur_s": 0.09
+      },
+      {
+        "comp_frame": 1845,
+        "t_s": 76.875,
+        "file": "sfx_pop.wav",
+        "gain_db": -8,
+        "note": "card FEELING OF@1845",
+        "dur_s": 0.09
+      },
+      {
+        "comp_frame": 524,
+        "t_s": 21.833,
+        "file": "sfx_riser.wav",
+        "gain_db": -6,
+        "note": "riser 0.5s before M3 crash@536",
+        "dur_s": 0.5
+      },
+      {
+        "comp_frame": 536,
+        "t_s": 22.333,
+        "file": "sfx_impact.wav",
+        "gain_db": -6,
+        "note": "impact on M3 crash-zoom snap",
+        "dur_s": 0.7
+      }
+    ],
+    "loudnorm": "two-pass I=-14 TP=-1.7 pre-mux; measured POST-AAC on master: I=-14.0 TP=-1.6",
+    "bank": "components/sfx-bank (manifest sfx_manifest.json: synth fallback origin logged; Commons 403 rate-limit, freesound needs OAuth key, BBC search API schema-undocumented -> S1.1 synth fallback, CC0-equivalent self-made)"
+  },
+  "kinetic": {
+    "rule": "K1-K5: max 3 words, tech-demo ENABLED (K4); K2 effects; K3 caps",
+    "words": [
+      {
+        "word": "stopped",
+        "comp": 377,
+        "window": "377-390",
+        "effect": "scale 1.0->1.15 ease 0.2s",
+        "reason": "Murch peak punch 0.16 @377 (betrayal beat)"
+      },
+      {
+        "word": "drop,",
+        "comp": 558,
+        "window": "558-572",
+        "effect": "scale 1.15 + rotate -2.5deg",
+        "reason": "crash-sync word (F22 M3 snap 536-546 lands with it)"
+      },
+      {
+        "word": "magical.",
+        "comp": 1812,
+        "window": "1812-1828",
+        "effect": "spring bounce 1.0->1.08->1.0 (0.3s)",
+        "reason": "positive Murch peak punch 0.16 @1812"
+      }
+    ],
+    "evidence": "download/v68_evidence/v68_kinetic_before_after.jpg"
+  },
+  "vfx": {
+    "genre_preset": "tech-demo (V6)",
+    "grain": {
+      "on": true,
+      "opacity": 0.05,
+      "cap_r6": 0.06,
+      "tiles": "public/fx/grain_{0,1,2}.png (numpy asset prep)"
+    },
+    "aberration": {
+      "on": true,
+      "offset_px_max": 1.5,
+      "opacity_max": 0.38,
+      "windows": "F22 entries 8f + M3 crash 10f + whip 6f (fast motion only, V4)"
+    },
+    "flare": {
+      "on": false,
+      "reason": "studio scenes (V2)"
+    },
+    "leaks": {
+      "on": false,
+      "reason": "tech-demo (V3)"
+    },
+    "vignette": {
+      "on": false,
+      "reason": "tech-demo needs clarity (V5)"
+    },
+    "evidence": "download/v68_evidence/v68_vfx_ab.jpg (A/B vs v66)"
+  },
+  "story_rhythm": {
+    "mode": "ST3 owner=auto",
+    "sections": {
+      "hook": "0-351",
+      "problem": "351-770",
+      "solution": "770-1623",
+      "cta": "1623-2110"
+    },
+    "structure_file": "download/v68_evidence/story_structure.json",
+    "music_levels": "per mix57 recipe (base -26 duck -32, emotion -33 @1622, hits 2/164/2112)"
+  },
+  "mindmap": {
+    "trigger": "CONFIRMED (M9.1: causal chain in solution section; loose connective pass re-evaluated on transcript)",
+    "window": "1284-1468",
+    "center": "POSTING PACE",
+    "branches": 3,
+    "face_gap_min_px": 22,
+    "evidence": "v68_mindmap_strip.jpg + mindmap_manifest.json"
+  },
+  "typewriter": {
+    "scope": "END CARD ONLY (quote-closer; T10.1)",
+    "rate": "0.0604 s/char (deviation from 0.08 logged: fixed 72f card)",
+    "cursor": "12f blink, clears by card end",
+    "final_char": "spring pop 1.12",
+    "manifest": "download/v68_evidence (states in assert_v68.json T10)"
+  },
+  "optional_features": "none requested (O1-O5 skipped, logged)",
+  "platform": {
+    "P2": "owner default PERSONAL (locked) -> no platform variants rendered",
+    "P5_rotation_animation": "not triggered (no 16:9 target; source 9:16)",
+    "P6_dual_output": "v68_master.mp4 (crf18-equiv master 28.1MB) + v68_preview.mp4 (480x854 crf31 4.1MB <10MB)"
+  },
+  "rules_kept": "v53 plates, karaoke accent, note cards <= 3 (4 transcript cards per v57.1 EDL), D0 grade untouched, PL9 auto-fit end card, C1 events 33 baked (21.76/min, +3 F22 = 23.74/min >= 12), BANNED B1-B8 all PASS (assert sheet in evidence), mog 6/6 (G0-G5) ; P68 guards: B1 end-fit unchanged (tw 634.2<=664), B8 kinetic spans transform EXISTING caption words, mind-map single right-rail element in card-free window, grain<=0.06",
+  "guard": "[v66 | v68]",
+  "acceptance": "asserts decoded from delivered master (scripts/p68/assert_v68.py, 21/21: B1-B8 + C1/C2 + mog + K/T10/V1/V4/S1/M9/O); loudness measured post-AAC; evidence group; owner eyeball FINAL",
+  "components": "components/p68-render (Event68.tsx; Event66.tsx untouched) + components/sfx-bank; media/assets stay LOCAL-ONLY",
+  "master": {
+    "file": "download/v68_master.mp4",
+    "sha256": "0b77b8d4c3cacab1a661ed70dbf1a2e7920d9d775a8ec030757677a2bdcb6f51",
+    "duration_s": 91.008,
+    "res": "720x1280@24",
+    "size_mb": 28.1
+  },
+  "delivery": "TD1 master (caption 'Test Edit Skill') -> TD2 <10MB preview (480x854 crf31 AAC96k) -> TD3 evidence group (6 photos) -> TD4 separate final report; all API-verified 200 ok:true",
+  "outputs_local_only": true
+}

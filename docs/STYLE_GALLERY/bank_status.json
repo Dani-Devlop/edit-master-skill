@@ -1,0 +1,18 @@
+{
+  "thumbs_made": [
+    "tech-demo",
+    "podcast-clean",
+    "infographic",
+    "replica-classic",
+    "f22-cinematic"
+  ],
+  "pending_styles": [
+    "volt-brand (v47 master not cached in sandbox)",
+    "event-interview (v56)",
+    "raw-walk (v53)",
+    "car-cinematic (v43)",
+    "mv-pixel (v39)",
+    "stickman-classic/art/handwrite (repos not cloned; G4 deferred)"
+  ],
+  "note": "repo policy: renders stay local-only (commit 173a706); thumbs regenerate from masters on request"
+}

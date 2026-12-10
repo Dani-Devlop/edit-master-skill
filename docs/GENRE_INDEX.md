@@ -202,3 +202,21 @@ evidence-crop tooling only; Remotion failure → log + fix + retry once, then BL
 - v66 measured: 91.0s master, loudness -14.3/-1.6 post-AAC (mix57 bit-exact), asserts
   15/15 (B1-B8 + C1/C2 + mog G0-G5), events/min 23.74 incl. F22. Guard [v57.1|v66].
   Render source mirrored to `components/p66-render/`.
+
+### v68 PRO EDIT SUITE note (PHASE 68 — tech/screen-demo default floor raised again)
+- **tech/screen-demo now ships the PRO suite ON TOP of the v66 F22 layer** (v68 baseline):
+  license-logged SFX bank (components/sfx-bank, density 1-3 owner-controlled, placements
+  per S1.3; ambient REMOVED per owner lock), GUARDED kinetic typography (K1-K5: max 3
+  Murch-scored words; scale<=1.15, rotate<=3deg, bounce spring; genre-locked), per-genre
+  VFX (V1-V6: grain<=0.06 tech ON; chromatic aberration <=1.5px on fast-motion windows
+  only; flare/leaks/vignette genre-gated OFF for tech), story auto-rhythm (ST1-ST4:
+  hook/problem/solution/cta + per-section music levels), mind-map graphics (M9: trigger
+  = causal/hierarchical cluster; fired on v68 solution chain -> 4-node right-rail map,
+  face-safe 22px), typewriter end card (T10), dual output P6 (HQ master + <10MB preview).
+- Platform variants: owner default PERSONAL (locked) -> master only; P5 rotation
+  animation only when a 16:9 target is selected.
+- v68 measured: 91.008s master, loudness -14.0/-1.6 post-AAC (SFX layer + two-pass
+  loudnorm), asserts 21/21 (B1-B8 + C1/C2 + mog + K/T10/V1/V4/S1/M9/O), events/min
+  23.74 incl F22. Guard [v66|v68]. Preset presets/v68_techdemo_prosuite_baseline.json.
+- **Slash hooks live**: /auto_edit /stickman /stickman-art /stickman-handwrite /volt
+  /podcast /event /walk /tech /car /mv /explainer /infographic (SKILL.md PHASE 68 H1-H3).

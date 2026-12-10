@@ -1790,3 +1790,86 @@ artist-reel genres; safety cap + beat-sync logging mandatory.
   needs `ensurepip + requests` for the addon. `bpy.app.timers` do NOT keep blender -b alive
   in 4.3 (the addon's xvfb guidance is the fix). repo clone + node_modules must be rebuilt
   after sandbox recycle (PL4 checkpoints survived: EDL, manifests, masters).
+
+## PHASE 68 baseline (2026-12-10) — PRO EDIT SUITE (SFX/kinetic/VFX/story/platform/gallery/hooks) + v68 — ALL PERMANENT
+
+- **ENGINE LOCK unchanged**: Remotion 4.0.547 local = the ONLY renderer; ffmpeg = audio
+  processing ONLY (loudnorm/mux/measure); cv2/PIL = asset prep + evidence ONLY. FilmCraft /
+  MotionCraft MCP were NOT exposed in the sandbox this phase -> per the fallback rule, the
+  kinetic/VFX layers were implemented as Remotion layers (logged honestly; no engine swap).
+  BANNED and never used: Blender (FROZEN), OpenHiggsfield (REJECTED), DaVinci/Premiere/FCP/
+  AE/editly/HyperFrames-as-engine, any paid API, direct ffmpeg video rendering.
+- **S1 SFX BANK (permanent)**: components/sfx-bank/ (sfx_whoosh/pop/impact/riser.wav +
+  sfx_manifest.json {name, source, license, duration, bpm-tag, usage-context}).
+  S1.1 download attempts are license-logged: freesound needs OAuth keys (unavailable),
+  BBC search API returns an unfiltered dump (media CDN works but no discovery),
+  Wikimedia Commons 403 rate-limited -> fallback = locally synthesized SFX (numpy,
+  CC0-equivalent, zero third-party rights). REAL packs get banked the same way the day
+  the sandbox can reach them. S1.3 auto-placement: transition -> whoosh 0.33s before
+  (-12dB); card pop-in -> pop 80ms (-8dB); slam/emphasis + F22 crash -> riser 0.5s before
+  + impact (-6dB); ambient NEVER added unless owner overrides the REMOVE lock.
+  S1.4 mix = base bed + SFX layer, two-pass loudnorm, re-measure POST-AAC
+  (must hold -14±0.5 / TP<=-1.5). S1.5 owner density 1=none 2=light(default) 3=heavy.
+- **K1-K5 KINETIC TYPOGRAPHY (GUARDED)**: ONLY on explicit emphasis words, max 3 per
+  video (Murch-scored punches or owner-marked). Allowed per word: scale 1.0->1.15 (0.2s
+  ease), rotate ±3deg, bounce spring 1.08 (0.3s), optional owner-approved glitch.
+  BANS: >3 words/scene, rotate>5deg, scale>1.2, glitch on serious/emotional content.
+  GENRE LOCK: tech-demo/volt-brand/event-interview ONLY; DISABLED raw-walk/podcast/mv.
+  Evidence: kinetic_manifest.json + before/after crops (v68: stopped@377 scale,
+  drop,@558 scale+rotate with F22 M3, magical.@1812 bounce).
+- **V1-V6 VFX CINEMATIC LAYER (per-genre preset)**: grain<=0.06 (R6) ON car/event/tech,
+  OFF volt/podcast; lens flare <=0.3 bright-outdoor only; light leaks mv/volt only;
+  chromatic aberration <=2px on fast motion (F22 windows + whips) all genres; vignette
+  <=0.3 car/event only, OFF tech (clarity). Preset lives in each baseline JSON (v68:
+  grain 0.05 ON, aberration 1.5px ON 5 windows, flare/leaks/vignette OFF).
+- **ST1-ST5 STORY STRUCTURE (auto-rhythm)**: transcript pacing/sentiment -> hook/problem/
+  solution/cta; cut rhythm per section (fast 0.8-1.2s / slow 2-3s / medium 1.5-2s), music
+  level per section; story_structure.json shipped. Owner Remarks: rhythm 1=auto(default)
+  2=uniform 3=manual. Chapter cards YES (owner lock).
+- **P1-P7 PLATFORM VARIANTS**: safe-zone maps IG/YT/TikTok/Twitter; variants only on
+  owner request (default PERSONAL = locked); P5 rotation animation (1.5s phone-rotate
+  intro) ONLY when a 16:9 target is requested and source is 9:16; P6 DUAL OUTPUT always:
+  (a) HQ master (crf18-equiv, full res) + (b) <10MB preview (crf31, 480x854, AAC 96k);
+  labels vN_master.mp4 / vN_preview.mp4.
+- **M9 MIND-MAP GRAPHICS (Q6 approved)**: trigger = >=3 related relational keywords
+  forming a hierarchy/cause-chain/comparison in ONE section (evaluated honestly; generic
+  connectives do NOT count); center node spring_pop + branch stagger 0.6s + bezier
+  stroke-dash; rounded rects, genre accent, <=5-7 nodes, PL9 auto-fit, face-safe (v68:
+  measured 22px min face gap); genre-lock explainer/tech/edu; DISABLED raw-walk/podcast/
+  mv/car. mindmap_manifest.json + strip evidence.
+- **T10 TYPEWRITER (Q7 approved w/ guard)**: quote cards / end cards / key revelations
+  ONLY (never regular captions). Char-by-char reveal; spaces co-reveal; cursor blink
+  12f cycle; spring_pop on final char; rate constrained to the card duration (0.08s/char
+  nominal — deviations logged, e.g. v68 end card 0.0604s/char inside the fixed 72f card).
+  Genre guard: OFF raw-walk/podcast/mv. typewriter states logged.
+- **O1-O5 OPTIONAL (owner Remarks-gated)**: logo intro/outro (spring_pop+glow), outro
+  CTA card, dynamic accent color per story section, countdown timer (sales/urgency).
+  If not mentioned in Remarks -> skipped + logged "optional features: none requested".
+- **H1-H3 SLASH HOOKS + NATURAL-LANGUAGE OVERRIDE (critical)**:
+  `/auto_edit` = DEFAULT: classify + STYLE-FIT gate + Ask-User WITH the gallery sheet
+  (docs/STYLE_GALLERY/index.md) attached — never guess silently. Force commands:
+  `/stickman` (krishnagoswami52 + Kokoro VO) · `/stickman-art` (kaomei 20+; Ask-User
+  picks sub-style) · `/stickman-handwrite` (whiteboard) · `/volt` `/podcast` `/event`
+  `/walk` `/tech` `/car` `/mv` `/explainer` `/infographic` (S1-S30).
+  H2: a keyword in the owner prompt beats /auto_edit EVEN WITHOUT a slash ("stickman"/
+  "استیک‌من" -> /stickman-art; "مثل ویدیو قبلی پادکست" -> /podcast; "3D سینمایی" /
+  "هیگزفیلد" -> /tech F22 — never Blender/OH). Agent MUST exit auto mode, log
+  "trigger: keyword '<word>' -> <command>", confirm in ONE line before building.
+- **RG1-RG4 README GALLERY**: README.md carries the Visual Gallery (style strips from
+  real masters), showcase grid, before/after grade, f22/note-card GIF demos, genre
+  index table; docs/STYLE_GALLERY/ = menu + bank_status.json; docs/SHOWCASE/ = assets.
+- **S1.6/V7/ST5/P7 OWNER ANSWERS LOCKED (recorded)**: music intro/ducking AUTO per
+  genre preset; outro FADE OUT ("آروم fade"); ambient REMOVE ("حذف شه"); SFX on
+  transitions YES; grade/skin/shadow AUTO per content; subject clarity ENHANCE; karaoke
+  captions YES; note cards YES+IMPROVE; typewriter YES; slam text YES; logo DEFAULT
+  OUTRO; chapter cards YES; ending/loop AUTO; platform PERSONAL; output DUAL; preview
+  <10MB YES. Rejected and do-not-revisit: custom SFX (Q3), motion background (Q8),
+  phone mask-wipe default-on for tech (Q22, stays optional).
+- **v68 registered**: presets/v68_techdemo_prosuite_baseline.json; master 91.008s
+  720x1280@24 28.1MB (sha 0b77b8d4…6f51) + v68_preview.mp4 4.1MB (<10MB, TD7);
+  loudness POST-AAC I=-14.0 / TP=-1.6 (SFX layer, two-pass loudnorm); asserts 21/21
+  decoded from master (scripts/p68/assert_v68.py: B1-B8 + C1/C2 + mog G0-G5 + K/T10/
+  V1/V4/S1/M9/O); events/min 23.74 incl F22; C2 fg clamp 1.188; B6 zero letterbox.
+  Guard [v66|v68]. Render source mirrored to components/p68-render/Event68.tsx
+  (Event66.tsx untouched). SFX bank components/sfx-bank/ (license-logged).
+  OpenHiggsfield REJECTED + Blender FROZEN re-stated. ROTATE reminder standing.

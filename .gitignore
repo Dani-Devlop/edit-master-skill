@@ -4,3 +4,4 @@ outputs/
 export/
 rejected/
 *.blend1
+scripts/p37/.auth.sh

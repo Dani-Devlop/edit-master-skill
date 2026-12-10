@@ -12,6 +12,7 @@ from the preserved render sources / presets).
 | # | Style | Slash | Thumbnail | One-liner | Best for |
 |---|-------|-------|-----------|-----------|----------|
 | 1 | tech-demo PRO suite | `/tech` | [thumbs/tech-demo_v68.jpg](thumbs/tech-demo_v68.jpg) | F22 camera moves + kinetic words + grain + mind-map + typewriter end card | tech reviews, screen demos, explainers |
+| 1 | tech-demo PRO suite v2 | `/tech` | [thumbs/tech-demo_v69.jpg](thumbs/tech-demo_v69.jpg) | v68 floor + velocity motion blur + smart ducking + beat-sync + text-anim library + FA/EN + SRT/VTT | tech reviews, screen demos, explainers |
 | 2 | podcast-clean / talking-head | `/podcast` | [thumbs/podcast-clean_v37.jpg](thumbs/podcast-clean_v37.jpg) | minimal talking-head cards, soft bed, clean type | interviews, podcasts, advice |
 | 3 | infographic / listicle | `/explainer` | [thumbs/infographic_v26c.jpg](thumbs/infographic_v26c.jpg) | kinetic list scenes, counters, big type | education, tips, rankings |
 | 4 | replica-classic graphics | `/infographic` | [thumbs/replica-classic_v36.jpg](thumbs/replica-classic_v36.jpg) | MCP-replica graphics scenes (painting/graph/polaroid family) | brand stories, generic explainers |

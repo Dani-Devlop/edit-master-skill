@@ -1873,3 +1873,48 @@ artist-reel genres; safety cap + beat-sync logging mandatory.
   Guard [v66|v68]. Render source mirrored to components/p68-render/Event68.tsx
   (Event66.tsx untouched). SFX bank components/sfx-bank/ (license-logged).
   OpenHiggsfield REJECTED + Blender FROZEN re-stated. ROTATE reminder standing.
+
+- **PHASE 69 PRO EDIT SUITE v2 (standing, on top of the v68 floor)**:
+  - **A1 BEAT-SYNC**: librosa beat grid on the music bed; SFX hits / kinetic pops snap to the
+    nearest beat ONLY within +/-80ms; sentence-start rule WINS over beat (Murch emotion>rhythm);
+    voice is NEVER stretched; locked cuts keep sync via SFX/hits. Every event logs
+    {event, beat_t, delta_ms} or an explicit no-snap reason (beat_snap_log.json).
+  - **A2 SMART DUCKING**: envelope-follower sidechain — music follows the voice envelope
+    (attack 80-120ms, release 300-400ms, speech depth -14..-18dB per genre map, rises toward
+    -8dB in gaps >0.8s, end-card swell, outro FADE per owner lock); SFX bus separate + ducked;
+    envelope plot = evidence.
+  - **A3 NR / A4 DE-REVERB**: afftdn/spectral gate tuned to the MEASURED noise floor
+    (consonant presence 2-5kHz kept); de-reverb applied ONLY if RT60 proxy detects echo
+    (dry/wet <=30%); both decisions logged.
+  - **A5 LOUDNESS**: -14 +/-0.5 LUFS, TP <= -1.5 measured POST-AAC on the delivered master;
+    AAC overshoot on SFX transients fixed with alimiter peak-shave (level=disabled — never
+    auto-level); ambient REMOVED re-verified (owner Q4).
+  - **MO1 TRUE MOTION BLUR**: directional blur proportional to layer VELOCITY (180-deg shutter
+    equiv, std = 0.45*speed, cap 6px, per-frame blur mask) on F22 moves + whips ONLY; static
+    text / plates / face-at-rest NEVER blurred (outside blur wrappers; Laplacian assert on
+    caption plates at full-motion frames). Blur mask JSON precomputed + asserted.
+  - **MO2 AUTO-REFRAME (registered reusable)**: 16:9<->9:16 smoothed face-track pan (eyes
+    upper third, jitter <=2px/f, P5 rotate-phone intro when orientation differs); module
+    scripts/autoreframe69.py; applied ONLY when the owner asks variants.
+  - **TX1 TEXT-ANIM LIBRARY (registered)**: components/p69-render/textanim.tsx (fade / slide /
+    bounce / elastic / typewriter); genre-guarded (K3 caps scale<=1.2 rotate<=5deg; K4 lock:
+    new anims only tech-demo/volt-brand/event-interview); max 2 NEW anims per video; default
+    karaoke UNCHANGED. LESSON: zoned-diff asserts are a dead-layer detector — v68's final-char
+    pop never fired (char-index vs non-space-ordinal base bug) and nobody noticed until v69's
+    zoned diffs; every new animated layer MUST ship a zoned-diff signal assert.
+  - **TX2 FA/EN SUPPORT (registered)**: Vazirmatn fonts + RTL layout + ZWNJ handling + PL9
+    Persian auto-fit + contrast >=4.5:1 probe (components/p69-render/rtl69.tsx + faProbe.tsx);
+    burned-FA master variant ONLY on an explicit owner yes; otherwise FA .srt delivered for test.
+  - **TX3 SRT/VTT EXPORT**: whisperX/EDL word-ts -> cues <=7 words / <=2.5s; v69_en.srt +
+    v69_en.vtt (+ translated v69_fa.srt); cue-sync assert <=100ms vs audio.
+  - **DL1 THUMBNAILS**: 3 candidates auto-picked (face Laplacian sharpness + eyes-open + thirds
+    composition + scene bonus) with hook-text overlay (PL9 auto-fit); 1080x1920 + 1280x720 each;
+    owner picks later (never auto-burn into the master).
+  - **DL2 PLATFORM PROFILES (registered)**: presets/encoding_profiles.json — PERSONAL default =
+    master crf18 + preview crf31 480x854 <10MB; IG crf19 <=30fps / YT-Shorts crf18 high-bitrate /
+    TikTok crf20; variants rendered ONLY on request.
+  - **v69 registered**: presets/v69_prosuite2_baseline.json; master 91.008s 720x1280@24 27MB +
+    preview 4.08MB; loudness POST-AAC I=-14.0 / TP=-1.5; asserts 37/37 decoded from master
+    (scripts/p69/s9_assert69.py); guard [v66|v68|v69] (outside declared windows = rasterizer
+    floor ~1.0; zoned signals whip 3.69 / elastic 5.34 / bounce 1.01). Render source mirrored
+    to components/p69-render/Event69.tsx. ROTATE reminder standing.

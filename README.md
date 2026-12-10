@@ -32,7 +32,7 @@ regenerate any missing thumb on request — renders stay local by owner policy):
 
 | Style | Command | Look |
 |---|---|---|
-| tech-demo (PRO suite) | `/tech` | ![tech-demo](docs/STYLE_GALLERY/thumbs/tech-demo_v68.jpg) |
+| tech-demo (PRO suite v2) | `/tech` | ![tech-demo](docs/STYLE_GALLERY/thumbs/tech-demo_v69.jpg) |
 | podcast-clean / talking-head | `/podcast` | ![podcast](docs/STYLE_GALLERY/thumbs/podcast-clean_v37.jpg) |
 | infographic / listicle | `/explainer` | ![infographic](docs/STYLE_GALLERY/thumbs/infographic_v26c.jpg) |
 | replica-classic graphics | `/infographic` | ![replica](docs/STYLE_GALLERY/thumbs/replica-classic_v36.jpg) |
@@ -74,7 +74,12 @@ crash-zoom, v68 typewriter end card, v66 counter-zoom dolly, v37 talking-head.
   proposal; asks only when truly blocked
 - **Multi-platform masters** — Reels / Shorts / TikTok / Telegram / LinkedIn
   (+1:1, 4:5), per-platform safe-zones & loudness
-- **PRO EDIT SUITE (Phase 68, permanent)** — license-logged SFX bank with
+- **PRO EDIT SUITE v2 (Phase 69)** — beat-sync (±80ms, sentence-start wins), smart
+  ducking (envelope sidechain 100/350ms, depth 16dB), spectral NR + RT60-gated
+  de-reverb, TRUE velocity motion blur (static text/face keep-out), text-anim
+  library (genre-guarded, max 2/video), FA/EN support (Vazirmatn RTL), SRT/VTT
+  export (≤7 words/≤2.5s cues), auto-picked thumbnails, platform encoding
+  profiles. Builds on the **PRO SUITE (Phase 68, permanent)** — license-logged SFX bank with
   auto-placement (whoosh/pop/impact/riser, ducking, density 1-3); GUARDED
   kinetic typography (max 3 Murch-scored words, scale ≤1.15, rotate ≤3°);
   per-genre VFX layer (film grain ≤0.06, chromatic aberration on fast moves
@@ -88,7 +93,7 @@ crash-zoom, v68 typewriter end card, v66 counter-zoom dolly, v37 talking-head.
 
 | Genre | Baseline preset | Latest master |
 |---|---|---|
-| tech / screen-demo | `presets/v68_techdemo_prosuite_baseline.json` | v68 (F22 + PRO suite, 91.0s, I −14.0 / TP −1.6) |
+| tech / screen-demo | `presets/v69_prosuite2_baseline.json` | v69 (F22 + PRO suite v2: beat-sync + smart ducking + velocity motion blur + text-anim + FA/EN + SRT/VTT, 91.0s, I −14.0 / TP −1.5) |
 | tech / screen-demo (F22 only) | `presets/v66_techdemo_f22_baseline.json` | v66 (asserts 15/15) |
 | event-interview | `presets/v56_event_interview_baseline.json` | v56 |
 | talking-head / podcast-clean | `presets/v55_talkinghead_baseline.json` | v55 / v37 |

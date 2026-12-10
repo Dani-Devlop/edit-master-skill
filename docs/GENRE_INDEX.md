@@ -115,7 +115,7 @@ evidence-crop tooling only; Remotion failure → log + fix + retry once, then BL
 
 | `event-interview` (F20 era, multi-cam stage) | **v56** | `presets/v56_event_interview_baseline.json` | dark stage grade untouched + single RED accent (tie-matched); v53 dark rounded karaoke plates in measured band y810-989 | R1 rights flag warn-once + manifest ack; R2 no names (spoken name only as transcript caption); hook = strongest single-shot quote replay 96f as ONE plate below face (cap-override logged); 25 DP-chunked cues <=7w karaoke RED; 2 dim-40% slams; 1.0->1.08 punch-ins on the 4 non-A-cam cutaways; venue-adaptive per-run gap gating to -22dB (raw -4.6dB venue); SOFT BED 'Life of Riley' -18dB ducked -23.5 (owner Q3=2) + HIT hook/end; end card ONE white line transcript-only | −14 ±0.5 LUFS, TP ≤ −1.5 TRUE peak post-AAC (v56 measured −14.0 / −2.3) | layout assert 11/11 (A) + 12/12 (B incl. F20 S8 stat overlays on transcript numbers 36/15/2); mog 6/6 event grammar; critic 9 / FIT 9; guard [v37\|v56]; evidence crops per claim incl. mandatory visual-review crops for haar false-locks; owner eyeball FINAL. **v56.1 owner micro-fixes (PHASE 57 STEP 0, audio untouched): hook plate 'THIS IS IKER.' + subline ≤6 words; +1px lighter border on plates over the 2 dark cutaways; watermark kept; chunk-3 byte-reuse f-diff 0.00** |
 
-| `tech-talking-head / screen-demo` (F21, EDIT#6) | **v66** (F21+F22 combo = tech-demo floor) | `presets/v66_techdemo_f22_baseline.json` (recipe = v57.1 `presets/v57_techdemo_baseline.json` verbatim) | source teal-orange grade kept (NO extra LUT) + single ORANGE accent #E8833A (phone-matched); v53 dark rounded karaoke plates; dynamic keep-outs win over the fixed band | R1 rights flag for third-party content INSIDE the phone screen (warn-once + ack); R2 never auto-name screen people; D1 screen module (corner-pin -> perspective unwrap -> LANCZOS 960x440 + unsharp -> ONE homography matrix3d insert inside bezel, 3px inset, 1px border + glow, date-stamp tape); D2 gesture-sync height lines at measured hand heights (mediapipe tasks API), transcript-fragment labels, spring_pop; D3 transcript-named props only (v57: zero, logged); D5 hook = phone-reveal 48f + ONE plate (<=2s hard); D6 subtle bed 'Wallpaper' CC-BY -26 ducked -32, HITs onset-aligned (cold open/demo reveal/end card), emotion drop, room tone preserved; D7 transcript-only end card 72f; fps 24 (23.976 source) | −14 ±0.5 LUFS, TP ≤ −1.5 TRUE peak post-AAC (v57 measured −14.3 / −1.6) | layout assert (band + dynamic keep-outs + insert-live HF check + border + tape + gesture-sync ±60px + karaoke orange + R1/R2 text-level); mog 6/6 v57 grammar; critic mechanics 9 / FIT 9; guard [v56\|v57]; variant B requires REAL numbers/specs (referential words don't qualify — logged); owner eyeball FINAL |
+| `tech-talking-head / screen-demo` (F21, EDIT#6) | **v69** (v66 F22 + PRO suite v1+v2 = tech-demo floor) | `presets/v69_prosuite2_baseline.json` (extends v68 `presets/v68_techdemo_prosuite_baseline.json`; recipe = v57.1 verbatim) (recipe = v57.1 `presets/v57_techdemo_baseline.json` verbatim) | source teal-orange grade kept (NO extra LUT) + single ORANGE accent #E8833A (phone-matched); v53 dark rounded karaoke plates; dynamic keep-outs win over the fixed band | R1 rights flag for third-party content INSIDE the phone screen (warn-once + ack); R2 never auto-name screen people; D1 screen module (corner-pin -> perspective unwrap -> LANCZOS 960x440 + unsharp -> ONE homography matrix3d insert inside bezel, 3px inset, 1px border + glow, date-stamp tape); D2 gesture-sync height lines at measured hand heights (mediapipe tasks API), transcript-fragment labels, spring_pop; D3 transcript-named props only (v57: zero, logged); D5 hook = phone-reveal 48f + ONE plate (<=2s hard); D6 subtle bed 'Wallpaper' CC-BY -26 ducked -32, HITs onset-aligned (cold open/demo reveal/end card), emotion drop, room tone preserved; D7 transcript-only end card 72f; fps 24 (23.976 source) | −14 ±0.5 LUFS, TP ≤ −1.5 TRUE peak post-AAC (v57 measured −14.3 / −1.6) | layout assert (band + dynamic keep-outs + insert-live HF check + border + tape + gesture-sync ±60px + karaoke orange + R1/R2 text-level); mog 6/6 v57 grammar; critic mechanics 9 / FIT 9; guard [v56\|v57]; variant B requires REAL numbers/specs (referential words don't qualify — logged); owner eyeball FINAL |
 
 ### F20 EXPAND (registered from PHASE 56 — full PDF style catalog, permanent)
 
@@ -220,3 +220,39 @@ evidence-crop tooling only; Remotion failure → log + fix + retry once, then BL
   23.74 incl F22. Guard [v66|v68]. Preset presets/v68_techdemo_prosuite_baseline.json.
 - **Slash hooks live**: /auto_edit /stickman /stickman-art /stickman-handwrite /volt
   /podcast /event /walk /tech /car /mv /explainer /infographic (SKILL.md PHASE 68 H1-H3).
+
+### v69 PRO EDIT SUITE v2 note (PHASE 69 — tech/screen-demo floor raised again)
+- **tech/screen-demo now ships PRO SUITE v2 on top of the v68 floor** (v69 baseline):
+  - **A1 beat-sync**: librosa beat grid; SFX/kinetic pops snap to nearest beat within ±80ms;
+    sentence-start rule WINS (Murch emotion>rhythm); locked cuts carry sync via SFX/hits;
+    voice NEVER stretched. Every event ships {event, beat_t, delta_ms} or a logged no-snap reason.
+  - **A2 smart ducking**: envelope-follower sidechain (attack 100ms / release 350ms / depth 16dB,
+    rises toward −8dB in gaps >0.8s, end-card swell −8dB, outro fade); SFX bus separate; envelope
+    plot shipped as evidence.
+  - **A3 NR**: afftdn tuned to the measured noise floor (presence 2–5kHz kept, delta 0.19dB);
+    **A4 de-reverb**: RT60-proxy gated — skipped when no echo (dry studio voice, logged).
+  - **A5 loudness**: I=−14±0.5 LUFS, TP≤−1.5 measured POST-AAC (alimiter peak-shave `level=disabled`
+    fixes AAC overshoot on SFX transients without touching I).
+  - **MO1 true motion blur**: directional blur proportional to layer VELOCITY (180°-shutter equiv,
+    std=0.45·speed cap 6px, angle from atan2) on F22 moves + whips ONLY; captions/cards/face-at-rest
+    NEVER blurred (outside the blur wrappers; static-text Laplacian assert at whip frames).
+  - **MO2 auto-reframe** (registered, reusable `scripts/autoreframe69.py`): 16:9↔9:16 smoothed
+    face-track pan, eyes upper-third, jitter ≤2px/f, P5 rotate-phone intro — applied ONLY on
+    owner request (PERSONAL platform lock).
+  - **TX1 text-anim library** (`components/p69-render/textanim.tsx`): fade/slide/bounce/elastic/
+    typewriter, genre-guarded (K3/K4), max 2 new anims/video, karaoke UNCHANGED. v69 uses elastic
+    (mind-map center node) + bounce (end-card final glyph). FINDING: v68's final-char pop was dead
+    code (char-index vs non-space-ordinal base) — fixed in v69, proven by zoned-diff asserts.
+  - **TX2 FA/EN**: Vazirmatn + RTL + ZWNJ + PL9 auto-fit + contrast ≥4.5:1 (probe still shipped);
+    burned-FA variant only on explicit owner yes; else FA .srt delivered for testing.
+  - **TX3 SRT/VTT export**: whisperX/EDL word-ts → cues ≤7 words / ≤2.5s; v69_en.srt + v69_en.vtt
+    + v69_fa.srt; cue-sync median 11.7ms vs ASR cross-check (limit 100ms).
+  - **DL1 thumbnails**: 3 auto-picked candidates (face Laplacian + eyes-open + thirds + scene
+    bonus) with hook-text overlay (PL9 auto-fit), 1080x1920 + 1280x720 each; owner picks later.
+  - **DL2 platform profiles** (`presets/encoding_profiles.json`): PERSONAL default = master crf18 +
+    preview crf31 480x854 <10MB; IG/YT-Shorts/TikTok variants rendered only on request.
+- v69 measured: 91.008s master 720x1280@24 (27MB), preview 4.08MB; loudness −14.0/−1.5 POST-AAC;
+  asserts 37/37 decoded from master (inherited G/C/B/M4/V/T10 + MO1 + TX1 + A1–A5 + TX2 + TX3);
+  guard [v66|v68|v69] — outside declared windows v69 = v68 at the ~1.0 rasterizer floor; zoned
+  signals whip 3.69 / elastic 5.34 / bounce 1.01. Preset `presets/v69_prosuite2_baseline.json`;
+  render source mirrored to `components/p69-render/Event69.tsx`.

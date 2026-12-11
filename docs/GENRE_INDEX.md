@@ -256,3 +256,11 @@ evidence-crop tooling only; Remotion failure → log + fix + retry once, then BL
   guard [v66|v68|v69] — outside declared windows v69 = v68 at the ~1.0 rasterizer floor; zoned
   signals whip 3.69 / elastic 5.34 / bounce 1.01. Preset `presets/v69_prosuite2_baseline.json`;
   render source mirrored to `components/p69-render/Event69.tsx`.
+
+### v70 OG poster note (PHASE 70 — tech/screen-demo ships with an OG poster head by default)
+- **GENRE INDEX NOTE**: tech/screen-demo masters now ship with N=1 OG-poster head frames
+  (owner knob 1..3) + poster export set (720x1280/1080x1920/1200x630). Poster built per
+  docs/THUMB_CTR_DESIGN.md; head-pad + probe rules in components/og-poster-frame/.
+  A5 loudness is re-measured POST-AAC on the PADDED master (pad shifts AAC encoder state).
+  Also carries the v70 verdict fix pattern: verdict nit on a single transition = composition-
+  level override + segment splice (re-render only the affected chunk; reuse the rest).

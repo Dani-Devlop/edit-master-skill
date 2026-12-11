@@ -1,3 +1,15 @@
+## PHASE 70 — v70 OG POSTER FIRST-FRAME (2026-12-11)
+- **v70** = v69 + verdict fixes + OG poster head: N2 phone mask-wipe@164 -> whip (owner R3,
+  segment splice — chunk 1 re-rendered, chunks 2/3 reused byte-identical; whip zoned signal
+  25.71, caption plates sharp through the whip); THUMB #1 (comp 1622 emotion close-up)
+  rebuilt as the OG poster at 720x1280 (face 30.5%, hook "STOPPED RECOMMENDING" Anton,
+  contrast 19.19:1, margins 4%, accent badge + underline) + 1080x1920 + 1200x630 exports;
+  N=1 poster frame prepended (owner ask DEFAULT) with a sample-exact 2000-sample audio pad;
+  OG4 frame0 MAD 1.368 / seam MAD 0.000; POST-AAC I=-14.0/TP=-1.5 after the pad-shift TP fix;
+  SRT/VTT re-timed +41.7ms; asserts 39/39; guard [v69|v70] max 1.192 outside the window.
+  Evidence: `download/v70_evidence/`. PhotoCraft/VectorCraft MCP probed NOT exposed ->
+  PIL fallback logged. See presets/v70_ogposter_baseline.json + components/p70-render/.
+
 ## PHASE 66 — v66 REAL MASTER (2026-12-09)
 - **v66** tech/screen-demo REAL master (owner raw sha 5db82126…, MODE B rebuild from the
   v57.1 recipe verbatim) + F22 2.5D hero moves: M1 counter-zoom dolly comp 200-290 (bg

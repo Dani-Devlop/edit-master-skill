@@ -1,0 +1,100 @@
+{
+ "phase": 70,
+ "version": "v70_ogposter",
+ "date": "2026-12-11",
+ "engine": {
+  "renderer": "Remotion 4.0.547 local (ONLY renderer; ENGINE LOCK)",
+  "composition": "Event69A 720x1280@24, 2184 content frames",
+  "segment_splice": "chunk 1 (frames 0-727) re-rendered with the N2 override; chunks 2/3 reused byte-identical (v69 renders)",
+  "ffmpeg_scope": "audio/mux/measure/packaging ONLY (poster head concat, silence pad, AAC, faststart, ebur128)",
+  "mcp": {
+   "filmcraft": "not exposed (v68 finding, unchanged)",
+   "motioncraft": "not exposed (v68 finding, unchanged)",
+   "photocraft": "PROBED not exposed -> PIL fallback (locked rule, logged in poster_manifest.json)",
+   "vectorcraft": "PROBED not exposed -> PIL fallback (locked rule, logged in poster_manifest.json)"
+  }
+ },
+ "verdict_fixes": {
+  "N2": {
+   "verdict": "owner R3: phone mask-wipe -> whip at ~6.83s (demo enter)",
+   "implementation": "composition-level override in Event69.tsx makeEvent69 (shared v57.1 EDL untouched): mask_wipe@164 dur 8 -> whip@164 dir 1 dur 6 + ABERR window 164-170",
+   "delivery": "segment splice, video-only; audio untouched (whoosh SFX at f156 serves both transition types)",
+   "proof": "whip zoned signal 25.71 vs v69; in-window guard mean 14.45 / max 25.71; caption plates sharp (Laplacian 56.8/87.7/491.5 at comps 166-168)"
+  },
+  "A5_reverify": {
+   "gap_room_tone_p25_dbfs": -54.89,
+   "target": "<= -30",
+   "pass": true,
+   "scope": "decoded audio of delivered v70 master (post head-pad, post-AAC)"
+  },
+  "thumb_choice": "THUMB #1 comp 1622 emotion close-up -> poster source (OG1)",
+  "burned_fa": "NO (fa.srt stays registered; v70_fa.srt re-timed delivered)"
+ },
+ "og_poster": {
+  "n_frames": 1,
+  "fps": 24,
+  "ask_user": "OG poster as first frame? 1=yes 1 frame (DEFAULT, ANSWERED) / 2=yes 3 frames / 3=no",
+  "audio_pad_samples": 2000,
+  "audio_pad_rule": "EXACTLY N/24s = 2000 samples @48kHz (48000 divisible by 24) -> A/V sync preserved",
+  "mux": "poster_head (-c copy concat, keyframe-aligned) + AAC 192k +faststart",
+  "tp_fix": "alimiter -1.55dB level=disabled (pad shifted AAC encoder state: TP -1.5 -> -1.4 pre-fix)",
+  "probes": {
+   "frame0_vs_poster_MAD": 1.368,
+   "frameN_vs_original_frame0_MAD": 0.0,
+   "video_frames_delta": 1,
+   "audio_samples_delta": 2000,
+   "duration_delta_s": 0.041667
+  },
+  "poster": {
+   "source": "thumb #1 comp 1622 emotion close-up (raw src frame, no burned overlays)",
+   "sizes": ["720x1280 png (head frame)", "720x1280 jpg", "1080x1920 jpg", "1200x630 jpg (og:image)"],
+   "TH2": {
+    "face_area_frac": 0.305,
+    "eyes_visible_open_below_plate": true,
+    "hook_words": 2,
+    "hook_text": "STOPPED RECOMMENDING",
+    "hook_font": "Anton Regular (OFL 1.1)",
+    "text_contrast": 19.19,
+    "margins_pct": 4.0,
+    "accent": "#E8833A",
+    "elements": 3
+   },
+   "ctr_doc": "docs/THUMB_CTR_DESIGN.md",
+   "platform_doc": "docs/OG_POSTER.md"
+  }
+ },
+ "audio": {
+  "stream": "v69 mix untouched + 2000-sample head pad (N2 = video-only change)",
+  "loudness_post_aac": {"integrated": -14.0, "true_peak": -1.5, "lra": 2.2},
+  "spec": "PL1: I=-14 +/-0.5 LUFS, TP <= -1.5 POST-AAC"
+ },
+ "captions": {
+  "srt_vtt": ["v70_en.srt", "v70_en.vtt", "v70_fa.srt"],
+  "offset_s": 0.041667,
+  "offset_reason": "OG poster head pad; cues + content shifted by the same delta -> cue-sync vs delivered file = 0 by construction",
+  "cue_sync_median_vs_asr_ms": 53.3,
+  "limit_ms": 100
+ },
+ "guard": {
+  "pair": "v69|v70",
+  "declared_window_comps": [164, 172],
+  "max_diff_outside": 1.192,
+  "mean_diff_in": 14.45,
+  "max_diff_in": 25.71,
+  "audio_identity": "not required (remix lineage v69; loudness window enforced)"
+ },
+ "asserts": {"pass": 39, "suite": "scripts/p70/assert70.py (mirrored components/p70-render/assert70.py)"},
+ "encoding": {
+  "default": "PERSONAL: master crf18 720x1280 + preview crf31 480x854 <10MB (7.33MB)",
+  "profiles_ref": "presets/encoding_profiles.json"
+ },
+ "registered": [
+  "components/og-poster-frame/ (SK1)",
+  "docs/THUMB_CTR_DESIGN.md (SK2)",
+  "components/mcp-photocraft/ + components/mcp-vectorcraft/ (SK3)",
+  "assets/fonts/Anton-Regular.ttf + assets/fonts/FONT_LICENSES.md (SK4)",
+  "docs/OG_POSTER.md (SK5)",
+  "components/p70-render/",
+  "SKILL.md PHASE 70 section"
+ ]
+}

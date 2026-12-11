@@ -479,3 +479,14 @@ caught the fade-over-black), with a <Freeze> tail for past-source frames.
   TX3 SRT/VTT (en+fa, cue-sync median 11.7ms), DL1 3 thumbnails 1080x1920+1280x720,
   DL2 encoding_profiles.json. Asserts 37/37; guard [v66|v68|v69]. See
   presets/v69_prosuite2_baseline.json + components/p69-render/.
+
+- 2026-12-11 PHASE 70: v70 = v69 verdict fixes (N2 mask-wipe@164 -> whip via composition
+  override + segment splice, video-only; A5 re-verified on delivered audio p25 -54.9dB;
+  THUMB=#1 -> poster source; BURNED-FA=NO) + OG POSTER FIRST-FRAME standing feature
+  (N=1 owner-ask DEFAULT, sample-exact 2000-sample audio pad, OG4 probes frame0 1.368 /
+  seam 0.000, TP re-fix after pad, loudness POST-AAC I=-14.0/TP=-1.5, SRT +41.7ms
+  re-time, OG5 assert adjustments). SK1-SK5 registered (og-poster-frame module,
+  THUMB_CTR_DESIGN doc, mcp-photocraft/mcp-vectorcraft wrappers + fallback, Anton font +
+  FONT_LICENSES, OG_POSTER platform doc). Asserts 39/39; guard [v69|v70]. PhotoCraft/
+  VectorCraft probed NOT exposed -> PIL fallback logged. See presets/v70_ogposter_baseline.json
+  + components/p70-render/ + components/og-poster-frame/.

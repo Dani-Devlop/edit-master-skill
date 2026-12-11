@@ -1918,3 +1918,44 @@ artist-reel genres; safety cap + beat-sync logging mandatory.
     (scripts/p69/s9_assert69.py); guard [v66|v68|v69] (outside declared windows = rasterizer
     floor ~1.0; zoned signals whip 3.69 / elastic 5.34 / bounce 1.01). Render source mirrored
     to components/p69-render/Event69.tsx. ROTATE reminder standing.
+
+- **PHASE 70 OG POSTER FIRST-FRAME + VERDICT FIXES (standing, on top of the v69 floor)**:
+  - **MCP LIST (updated)**: FilmCraft + MotionCraft (if exposed), + **PhotoCraft** (PRIMARY for
+    poster: face enhance/cutout/composite/contrast) + **VectorCraft** (SECONDARY: badges/arrows/
+    shapes/accent ornaments). Probe env/config/tools FIRST; if not exposed -> locked fallback
+    (PIL/Remotion) with the probe result logged in the manifest. Never swap the renderer,
+    never a paid API.
+  - **OG1 POSTER**: chosen thumb REBUILT at 720x1280 via TH rules; export set = 720x1280 png
+    (head frame) + 720x1280/1080x1920/1200x630 JPGs (og:image / twitter:image).
+  - **OG2 HEAD PAD**: prepend N poster frames (N=1 DEFAULT = 41.7ms @24fps, imperceptible;
+    owner knob 1..3 via the standing ask-user Q). Audio padded EXACTLY N/24s = 2000 samples
+    per frame @48kHz (sample-exact -> A/V sync preserved). Poster head joins content with
+    -c copy (keyframe-aligned, lossless).
+  - **OG3 MUX + LOUDNESS**: +faststart; loudness RE-MEASURED POST-AAC (I -14 +/-0.5 / TP <= -1.5
+    must hold). LESSON: the head pad shifts AAC encoder state (v70 TP -1.5 -> -1.4) -> apply the
+    alimiter peak-shave (level=disabled) iteration until the window holds.
+  - **OG4 PROBES**: frame0 == poster (MAD <= 2), frameN == original frame0 (clean seam),
+    video frames +N, audio samples +2000*N, stream duration delta == N/fps.
+  - **OG5 ASSERT ADJUSTMENTS**: loop-seam compares last-frame vs frameN (poster skipped);
+    empty-frame scans skip the poster (full graphic, asserted as such); B1 margins + B6
+    no-letterbox APPLY to the poster; C1 events +1 logged.
+  - **TH CTR RULES (docs/THUMB_CTR_DESIGN.md, measured on pixels)**: face >=30% frame area,
+    eyes visible/open AND below the text plate, hook <=3 words (honest, transcript/card-derived),
+    contrast >=4.5:1 (WCAG, measured inside the plate), margins >=4% (plate padding counts),
+    brand accent, <=3 visual elements, PL9 auto-fit. Fonts: EN display Anton (OFL), FA
+    Vazirmatn — every font license-logged in assets/fonts/FONT_LICENSES.md.
+  - **SK REGISTER (SK1-SK5)**: components/og-poster-frame/ (reusable prepend/pad/probe module),
+    docs/THUMB_CTR_DESIGN.md, components/mcp-photocraft/ + components/mcp-vectorcraft/
+    (wrappers + fallback), assets/fonts/ + FONT_LICENSES.md, docs/OG_POSTER.md (per-platform
+    poster behavior: TG/WhatsApp/X auto-pick first frame; YouTube needs a separately-uploaded
+    thumb; web needs og:image/twitter:image meta on the 1200x630 JPG).
+  - **v70 (verdict fixes + OG poster, proven run)**: N2 = phone mask-wipe@164 -> whip (owner R3,
+    composition-level override in Event69.tsx — shared EDL untouched; segment splice: chunk 1
+    re-rendered, chunks 2/3 reused; audio untouched). Master 91.042s 720x1280@24 28.3MB
+    (sha 7075c1f0…011d25b) = 2185 frames (poster head + content). OG4: frame0 MAD 1.368 /
+    seam MAD 0.000 / +1 frame / +2000 samples. POST-AAC I=-14.0 / TP=-1.5. Room tone p25
+    -54.9dB (ambient=REMOVE holds). SRT/VTT re-timed +41.7ms (cue-sync vs file = 0 by
+    construction; median vs ASR 53.3ms <= 100). Guard [v69|v70]: outside comps 164-171 max
+    diff 1.192 (rasterizer floor); whip zoned signal 25.71. Asserts 39/39. THUMB=#1 emotion
+    close-up (poster source); BURNED-FA = NO (verdict carry-over). See
+    presets/v70_ogposter_baseline.json + components/p70-render/.

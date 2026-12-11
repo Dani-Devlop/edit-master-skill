@@ -122,15 +122,24 @@ def shift_srt(src_path, dst_path, off, comma=True):
     out = []
     for block in open(src_path, encoding="utf-8-sig").read().strip().split("\n\n"):
         ls = block.strip().splitlines()
-        if len(ls) >= 3:
-            t0, t1 = ls[1].split(" --> ")
-            def sec(ts):
-                h, m, s = ts.split(":"); return int(h) * 3600 + int(m) * 60 + float(s.replace(",", "."))
-            a, b = sec(t0) + off, sec(t1) + off
-            def fmt(t):
-                h = int(t // 3600); m = int((t % 3600) // 60); s = t % 60
-                return f"{h:02d}:{m:02d}:{s:06.3f}".replace(".", ",") if comma else f"{h:02d}:{m:02d}:{s:06.3f}"
-            out += [ls[0], f"{fmt(a)} --> {fmt(b)}", "\n".join(ls[2:]), ""]
+        if not ls:
+            continue
+        if ls[0].strip().upper() == "WEBVTT":   # VTT header line - keep verbatim
+            out += [ls[0], ""]
+            continue
+        if len(ls) >= 2 and " --> " in ls[0]:
+            t0, t1 = ls[0].split(" --> ")       # VTT block: [timing, text...]
+        elif len(ls) >= 3:
+            t0, t1 = ls[1].split(" --> ")       # SRT block: [index, timing, text...]
+        else:
+            continue
+        def sec(ts):
+            h, m, s = ts.split(":"); return int(h) * 3600 + int(m) * 60 + float(s.replace(",", "."))
+        a, b = sec(t0) + off, sec(t1) + off
+        def fmt(t):
+            h = int(t // 3600); m = int((t % 3600) // 60); s = t % 60
+            return f"{h:02d}:{m:02d}:{s:06.3f}".replace(".", ",") if comma else f"{h:02d}:{m:02d}:{s:06.3f}"
+        out += [f"{fmt(a)} --> {fmt(b)}", "\n".join(ls[2:] if len(ls) >= 3 else ls[1:]), ""]
     open(dst_path, "w", encoding="utf-8-sig").write("\n".join(out))
 
 shift_srt(f"{P69}/v69_en.srt", f"{OUT}/v70_en.srt", OFFSET, comma=True)
